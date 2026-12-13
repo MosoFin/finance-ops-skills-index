@@ -4,7 +4,7 @@ origin: third-party
 authority: first-party
 stage: 0
 summary: Connect and troubleshoot QuickBooks for this plugin. Use when the QuickBooks tools
-  are unavailable, unauthenticated, or failing, when the user has just installed the QuickBooks
+  are unavailable, unauthenticated, or failing, when the user has just added the QuickBooks
   plugin, or when the user asks how to connect QuickBooks, sign in to QuickBooks, or fix a
   QuickBooks connection error.
 tiers:

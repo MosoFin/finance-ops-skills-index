@@ -21,7 +21,7 @@ How far Mosofin's own connector to this platform has got. This is separate from 
 
 | | |
 |---|---|
-| Status | code-complete — Built; blocked on credentials or review, not engineering |
+| Status | code-complete — Built; blocked on access approval or review, not engineering |
 | Sign-in | Three-legged OAuth — the merchant clicks Approve. A real connector. |
 | Account unit | Store — shop_domain |
 | Token | Never expires (STATIC) |

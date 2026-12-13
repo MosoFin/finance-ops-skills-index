@@ -43,7 +43,7 @@ outputs:
   dest: styled, offline-capable, with an embedded CSV export
 never:
 - Read the raw .jsonl transcripts directly — the miner has already extracted what matters,
-  and re-reading them would burn a large number of tokens to no benefit.
+  and re-reading them would cost a lot of processing to no benefit.
 upstream:
   repo: anthropics/claude-plugins-official
   path: plugins/receipts/skills/receipts
