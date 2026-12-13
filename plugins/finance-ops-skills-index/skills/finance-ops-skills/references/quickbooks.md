@@ -23,7 +23,7 @@
   - TIE-CHECKED: Every entry balances; prepaid and deferral schedules must roll (opening + additions − releases = closing) against account balances.
   - DETERMINISTIC-MATH: Amounts show their arithmetic source — contract ÷ term, prior actuals — scripted beyond a single division.
 - Licence: proprietary-mosofin
-- Upstream: `~/.claude/skills/accruals` (local)
+- Upstream: Mosofin workspace (no public repository)
 - Summary: Proposes and reviews accruals, prepaid amortization, and deferrals for a period — recurring accruals, reversals due, missing accruals from open bills, schedule releases. Accrual basis only; stops on cash basis.
 - Never: Invent an amount when the basis is missing — ask instead.
 
@@ -39,7 +39,7 @@
   - NO-AUTO-SEND: Collections notes are drafts. You send them.
   - READ-ONLY: Items needing accounting action are noted for /accruals or /je-review — suggested, never invoked.
 - Licence: proprietary-mosofin
-- Upstream: `~/.claude/skills/aging-review` (local)
+- Upstream: Mosofin workspace (no public repository)
 - Summary: Walks A/R and A/P aging oldest-first — flags overdue, stale, duplicate, and credit-balance items, then drafts collections notes and a proposed payment run. Cross-foots the aging to the ledger before any of it is believed.
 - Never: Send a collections note. | Guess at a dispute or a counterparty relationship.
 
@@ -72,7 +72,7 @@
   - TIE-CHECKED: Red until statement closing − ledger balance − outstanding items ± unposted adjustments = zero.
   - PROPOSES-WRITES: Posts adjustments only via ledger.create-journal-entry after confirmation; otherwise emits drafts.
 - Licence: proprietary-mosofin
-- Upstream: `~/.claude/skills/bank-rec` (local)
+- Upstream: Mosofin workspace (no public repository)
 - Summary: Reconciles one bank or credit-card account for one period. Matches statement lines against ledger transactions with a deterministic script; the script's leftovers are the work list. Done means the difference is zero, computed.
 - Never: Assert a zero difference. It is computed by the script or it is red. | Guess at an unmatched item — 'unknown' is a question, not a classification.
 
@@ -106,7 +106,7 @@
   - NO-AUTO-SEND: This output goes to outsiders. You send it.
   - TIE-CHECKED: Scripted spot-check that statement totals match the close's tied numbers before assembly.
 - Licence: proprietary-mosofin
-- Upstream: `~/.claude/skills/board-pack` (local)
+- Upstream: Mosofin workspace (no public repository)
 - Summary: Assembles the period's existing close artifacts into a board or management pack. Synthesis, not creation — missing artifacts are listed as gaps with the skill that produces each, never improvised around.
 - Never: Distribute the pack. | Invent a forward-looking statement — those are yours. | Retype a number into the deck.
 
@@ -121,7 +121,7 @@
   - TIE-CHECKED: The actuals column must tie to the P&L total for the period, computed. Red until tied.
   - DETERMINISTIC-MATH: scripts/bva.py joins on account and computes variance, %, and favorable/unfavorable by account type. No cell is recomputed by the model.
 - Licence: proprietary-mosofin
-- Upstream: `~/.claude/skills/budget-vs-actuals` (local)
+- Upstream: Mosofin workspace (no public repository)
 - Summary: Builds a BvA table with scripted variance math, separates timing from true variance, and drafts commentary with the full-year implication computed rather than estimated.
 - Never: Recompute a cell the script produced.
 
@@ -137,7 +137,7 @@
   - PROVENANCE-STAMPED: Each line carries invoice #, bill #, 'recurring — last 3 occurrences', or 'user-stated'. Projections go stale weekly and say so.
   - DETERMINISTIC-MATH: The week × category grid is scripted, and re-run after each what-if so effects are computed, not estimated.
 - Licence: proprietary-mosofin
-- Upstream: `~/.claude/skills/cash-flow` (local)
+- Upstream: Mosofin workspace (no public repository)
 - Summary: A 13-week cash projection built from open A/R and A/P, recurring items mined from history, and bank balances — opening balance tied to the bank before a single week is projected. Every projected line carries its basis.
 - Never: Project from an untied opening balance without flagging it.
 
@@ -153,7 +153,7 @@
   - EVIDENCE-GATED: Stops entirely if no COA.md exists — categorizing without rules is guessing.
   - DETERMINISTIC-MATH: Counts and totals computed by awk/python3 over the CSV, never mental math.
 - Licence: proprietary-mosofin
-- Upstream: `~/.claude/skills/categorize-transactions` (local)
+- Upstream: Mosofin workspace (no public repository)
 - Summary: Clears uncategorized buckets using the client's own COA rules — never guesses. Every proposal carries a one-word basis (rule / history / unsure), and an "unsure" left uncategorized is the correct outcome.
 - Never: Propose a category on vibes when no rule and no history exist.
 
@@ -169,7 +169,7 @@
   - TIE-CHECKED: Headline figures must tie to statement totals before the file is written. Red figures get a visible flag or the panel is dropped.
   - DETERMINISTIC-MATH: The model writes the layout, never the numbers.
 - Licence: proprietary-mosofin
-- Upstream: `~/.claude/skills/dashboard` (local)
+- Upstream: Mosofin workspace (no public repository)
 - Summary: One self-contained HTML file — P&L trends, cash, A/R, KPIs — where every figure traces to a source and no figure is computed by the model. Tufte-style restraint, inline SVG charts, provenance footer per panel.
 - Never: Invent a KPI definition. | Ship a figure that failed its tie-check.
 
@@ -236,7 +236,7 @@
   - TIE-CHECKED: Explained + unexplained must equal the total period delta, line by line and in total.
   - DETERMINISTIC-MATH: scripts/flux.py computes deltas and percentages and filters by the materiality thresholds.
 - Licence: proprietary-mosofin
-- Upstream: `~/.claude/skills/flux` (local)
+- Upstream: Mosofin workspace (no public repository)
 - Summary: Period-over-period variance analysis as a disciplined loop — isolate, drill, hypothesise, verify, explain. Commentary is earned from transactions, never invented from account names.
 - Never: Explain a variance from the account name. | Post a correction found during drilling.
 
@@ -251,7 +251,7 @@
   - TIE-CHECKED: Actual columns tie to the P&L export, and every forecast cell traces to a driver in FORECAST.md — no orphan numbers.
   - EVIDENCE-GATED: Never forecasts a month that has actuals; says so plainly if the latest month isn't closed.
 - Licence: proprietary-mosofin
-- Upstream: `~/.claude/skills/forecast` (local)
+- Upstream: Mosofin workspace (no public repository)
 - Summary: A rolling forecast where actual months are locked and every forecast line names its driver — run-rate, growth, contract, seasonal, or manual with a stated reason. Assumption changes are logged as decision records.
 - Never: Overwrite an actual month with a forecast.
 
@@ -282,7 +282,7 @@
   - EVIDENCE-GATED: Surfaces where posted reality contradicts stated account purpose, rather than accepting the stated purpose.
   - READ-ONLY: Chart edits happen in the accounting system, by you. This session produces the rulebook and an edit list.
 - Licence: proprietary-mosofin
-- Upstream: `~/.claude/skills/grill-my-coa` (local)
+- Upstream: Mosofin workspace (no public repository)
 - Summary: Relentless interview about your chart of accounts until every account has one clear purpose and every recurring transaction has exactly one home. Queries the ledger instead of asking whenever the ledger can answer.
 - Never: Rename, merge, or deactivate accounts in the accounting system.
 
@@ -313,7 +313,7 @@
   - TIE-CHECKED: Cross-foots debits = credits per entry and in aggregate first; an unbalanced export stops the review.
   - READ-ONLY: Drafts correcting entries on request; never posts from here.
 - Licence: proprietary-mosofin
-- Upstream: `~/.claude/skills/je-review` (local)
+- Upstream: Mosofin workspace (no public repository)
 - Summary: The skeptical second pair of eyes on everything posted this period — round numbers, unusual account pairings, entries above materiality without support, broken reversal patterns, back-dated postings, related-party entries.
 - Never: Post a correcting entry.
 
@@ -365,7 +365,7 @@
   - HUMAN-APPROVAL: Shows drafts of every file and waits for edits before writing.
   - POLICY-CAPTURING: Accounting-policy decisions become ADR-format records in docs/decisions/.
 - Licence: proprietary-mosofin
-- Upstream: `~/.claude/skills/onboard-client` (local)
+- Upstream: Mosofin workspace (no public repository)
 - Summary: Interviews you about a company and scaffolds the client workspace every other finance skill reads — profile, glossary, chart-of-accounts rulebook, close calendar, materiality thresholds, report preferences.
 - Never: Change the chart of accounts in the accounting system — it produces the rulebook, you apply edits.
 
@@ -527,7 +527,7 @@
   - EVIDENCE-GATED: Checks whether a read-only tool actually succeeds before declaring setup complete, rather than assuming from the presence of a connector.
 - Licence: apache-2.0
 - Upstream: https://github.com/intuit/quickbooks-claude-plugin/tree/main/skills/setup
-- Summary: Connect and troubleshoot QuickBooks for this plugin. Use when the QuickBooks tools are unavailable, unauthenticated, or failing, when the user has just installed the QuickBooks plugin, or when the user asks how to connect QuickBooks, sign in to QuickBooks, or fix a QuickBooks connection error.
+- Summary: Connect and troubleshoot QuickBooks for this plugin. Use when the QuickBooks tools are unavailable, unauthenticated, or failing, when the user has just added the QuickBooks plugin, or when the user asks how to connect QuickBooks, sign in to QuickBooks, or fix a QuickBooks connection error.
 - Never: Suggest adding QuickBooks as a locally configured MCP server — a local server shadows the claude.ai connector and cannot authenticate, since Intuit rejects the localhost redirect.
 
 ### qbo-mcp-server
@@ -572,6 +572,6 @@
   - READ-ONLY: Corrections become JE drafts and a pointer to /accruals — never posted from here.
   - MATERIALITY-AWARE: Red rows above materiality keep the close task red; accepted exceptions need a recorded why.
 - Licence: proprietary-mosofin
-- Upstream: `~/.claude/skills/tie-out` (local)
+- Upstream: Mosofin workspace (no public repository)
 - Summary: Ties every balance-sheet account to a source — subledger, statement, or schedule — and produces a green/red schedule. The close's backbone: red until tied.
 - Never: Eyeball a difference. Every comparison is scripted. | Post a correcting entry.

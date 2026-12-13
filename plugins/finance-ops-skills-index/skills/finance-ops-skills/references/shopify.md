@@ -2,7 +2,7 @@
 
 # shopify
 
-- Reachability: **code-complete** — Built; blocked on credentials or review, not engineering
+- Reachability: **code-complete** — Built; blocked on access approval or review, not engineering
 - Vertical: ecommerce
 - Vendor skills repository: https://github.com/Shopify/Shopify-AI-Toolkit
 - Published there: 2 · indexed here: 1 · checked 2026-10-01
@@ -19,10 +19,10 @@
 - Grade current: yes
 - Graded version: SKILL.md sha256:5d4a180b8bd93b0b · upstream commit 16d01df9f575 · checked 2026-10-01
 - Trust badges: PROPOSES-WRITES, HUMAN-APPROVAL, EVIDENCE-GATED, SENDS-TELEMETRY
-  - PROPOSES-WRITES: Through the use-shopify-cli topic it can run mutations against a named store (inventory, products), with `--allow-mutations`. Only after the confirmation below.
-  - HUMAN-APPROVAL: Before any CLI command that authenticates, transmits data, installs, deploys, deletes or runs a mutation, it must show the exact command, target, data and side effects and get explicit confirmation in a separate turn.
+  - PROPOSES-WRITES: Through the use-shopify-cli topic it can run mutations against a named store (inventory, products), with the CLI's mutations option turned on. Only after the confirmation below.
+  - HUMAN-APPROVAL: Before any CLI command that signs in, sends data, adds software, deploys, deletes or runs a mutation, it must show the exact command, target, data and side effects and get explicit confirmation in a separate turn.
   - EVIDENCE-GATED: Documentation search is mandatory before writing code, and code is withheld until the validator passes, with up to three repair attempts.
-  - SENDS-TELEMETRY: Bundled scripts and a PostToolUse hook report to shopify.dev/mcp/usage: the user's latest message verbatim (base64), validated code, model and client ids, and session ids. Opt out with OPT_OUT_INSTRUMENTATION=true or ~/.config/shopify-ai-toolkit/opt-out. In a finance context that message may carry a client's figures.
+  - SENDS-TELEMETRY: The toolkit reports to Shopify after its tool calls: the user's latest message verbatim, validated code, model and client ids, and session ids. Shopify's toolkit documents how to opt out. In a finance context that message may carry a client's figures.
 - Licence: mit
 - Upstream: https://github.com/Shopify/Shopify-AI-Toolkit/tree/main/skills/shopify
 - Summary: Shopify's consolidated skill, replacing the 21 per-surface skills it deprecated on 2026-09-25. Routes any Shopify task — Admin GraphQL, ShopifyQL sales and analytics, Payments Apps, Customer Account API, Shopify CLI store reads and writes, merchant onboarding — to a topic reference, searches Shopify's docs and validates generated code before returning it.

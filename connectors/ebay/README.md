@@ -13,7 +13,7 @@ eBay publishes its own read-only MCP server for its public APIs (eBay/npm-public
 ### From eBay
 
 - **[eBay API MCP Server](../../skills/ebay-api-mcp/README.md)** — MCP server · Only reads; changes nothing · needs eBay developer Client ID and Client Secret, plus a user token for seller data · [source](https://github.com/eBay/npm-public-api-mcp/tree/main)
-  eBay's own MCP server for its public REST and GraphQL APIs: discover endpoints and read marketplace and, with a user token, seller account data.
+  eBay's own MCP server for its public REST and GraphQL APIs: discover endpoints and read marketplace and, with the seller's authorisation, seller account data.
 
 ## Mosofin connection status
 

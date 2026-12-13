@@ -20,7 +20,7 @@
   - TIE-CHECKED: A task with a tie-check is only done when that check was green — 'ran it' is not 'tied'.
   - HUMAN-APPROVAL: Never invokes another skill. You pick and run every step.
 - Licence: proprietary-mosofin
-- Upstream: `~/.claude/skills/close` (local)
+- Upstream: Mosofin workspace (no public repository)
 - Summary: A stateful month-end checklist for one period. Generates tasks from the client's close calendar, tracks status across sessions, and names the skill that fits the next open task. Tracks and suggests — it runs nothing and posts nothing.
 - Never: Run another skill. | Post an entry.
 
@@ -52,7 +52,7 @@
   - DETERMINISTIC-MATH: Figures are quoted from the artifact or pull; any derived figure is computed, not estimated.
   - NO-AUTO-SEND: Drafts only. Never sends anything to a client.
 - Licence: proprietary-mosofin
-- Upstream: `~/.claude/skills/explain-to-client` (local)
+- Upstream: Mosofin workspace (no public repository)
 - Summary: Translates a result, statement, or decision into plain language pitched at the client's sophistication level, in the client's own vocabulary. Translation, not simplification — accurate at every level.
 - Never: Send anything to a client.
 
@@ -131,7 +131,7 @@
 - Licence: apache-2.0
 - Upstream: https://github.com/anthropics/claude-plugins-official/tree/main/plugins/receipts/skills/receipts
 - Summary: Anthropic's own plugin for turning receipts into structured records. The substantiation end of expense work, upstream of coding and posting.
-- Never: Read the raw .jsonl transcripts directly — the miner has already extracted what matters, and re-reading them would burn a large number of tokens to no benefit.
+- Never: Read the raw .jsonl transcripts directly — the miner has already extracted what matters, and re-reading them would cost a lot of processing to no benefit.
 
 ### skill-creator
 
@@ -147,7 +147,7 @@
 - Licence: proprietary-anthropic
 - Upstream: https://github.com/anthropics/skills/tree/main/skills/skill-creator
 - Summary: Guidance for authoring skills — structure, progressive disclosure, bundled resources. Listed because contributors to this index need it.
-- Never: Use jargon without reading the room — the skill notes plainly that its users range from computer-literate developers to people who have just googled how to install npm.
+- Never: Use jargon without reading the room — the skill notes plainly that its users range from computer-literate developers to people who are new to developer tools.
 
 ### xlsx
 

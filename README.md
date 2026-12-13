@@ -125,7 +125,7 @@ Ordered by when you need it, not alphabetically.
   Interviews you about a company and scaffolds the client workspace every other finance skill reads — profile, glossary, chart-of-accounts rulebook, close calendar, materiality thresholds, report preferences.
 - **[setup](skills/qb-setup/README.md)** — Third party  
   `GRADED` `READ-ONLY` `EVIDENCE-GATED`  
-  Connect and troubleshoot QuickBooks for this plugin. Use when the QuickBooks tools are unavailable, unauthenticated, or failing, when the user has just installed the QuickBooks plugin, or when the user asks how to connect QuickBooks, sign in to QuickBooks, or fix a QuickBooks connection error.
+  Connect and troubleshoot QuickBooks for this plugin. Use when the QuickBooks tools are unavailable, unauthenticated, or failing, when the user has just added the QuickBooks plugin, or when the user asks how to connect QuickBooks, sign in to QuickBooks, or fix a QuickBooks connection error.
 - **[Ramp CLI](skills/ramp-cli/README.md)** — Third party  
   `GRADED` `WRITES-DIRECT`  
   Ramp's own command-line tool for its developer API, built for agents: expenses, bills, reimbursements, requests, cards and travel. Can sign in read-only.
@@ -371,7 +371,7 @@ Ordered by when you need it, not alphabetically.
   Create, edit, and analyze Word documents with tracked changes and comments — the format most review notes and engagement letters still travel in.
 - **[eBay API MCP Server](skills/ebay-api-mcp/README.md)** — Third party  
   `GRADED` `READ-ONLY`  
-  eBay's own MCP server for its public REST and GraphQL APIs: discover endpoints and read marketplace and, with a user token, seller account data. Read-only.
+  eBay's own MCP server for its public REST and GraphQL APIs: discover endpoints and read marketplace and, with the seller's authorisation, seller account data. Read-only.
 - **[Expensify spend brief](skills/expensify-spend-brief/README.md)** — Third party  
   `GRADED` `READ-ONLY`  
   Expensify's own skill for a plain-English spend summary for a period: totals by category, person and vendor, with anomalies flagged.
@@ -469,7 +469,7 @@ reader to discover.
 - **`quickbooks`** — realm_id is not globally unique; uniqueness is (tenant, connector_key, external_datasource_id). Every other connector inherits this rule.
 - **`stripe`** — read_only scope needs Stripe approval; currently authorising read_write and never writing. Prod should launch on read_only.
 
-#### code-complete — Built; blocked on credentials or review, not engineering
+#### code-complete — Built; blocked on access approval or review, not engineering
 
 | Connector | Family | Auth | Entity | Token | Settlement | Lead time |
 |---|---|---|---|---|---|---|

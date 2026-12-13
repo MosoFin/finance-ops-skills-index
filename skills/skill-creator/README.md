@@ -42,7 +42,7 @@ Guidance for authoring skills — structure, progressive disclosure, bundled res
 
 ## What it will not do
 
-- Use jargon without reading the room — the skill notes plainly that its users range from computer-literate developers to people who have just googled how to install npm.
+- Use jargon without reading the room — the skill notes plainly that its users range from computer-literate developers to people who are new to developer tools.
 
 ## Mosofin connection status
 

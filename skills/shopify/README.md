@@ -21,10 +21,10 @@ Shopify's consolidated skill, replacing the 21 per-surface skills it deprecated 
 
 ## Why these badges
 
-- **`PROPOSES-WRITES`** — Through the use-shopify-cli topic it can run mutations against a named store (inventory, products), with `--allow-mutations`. Only after the confirmation below.
-- **`HUMAN-APPROVAL`** — Before any CLI command that authenticates, transmits data, installs, deploys, deletes or runs a mutation, it must show the exact command, target, data and side effects and get explicit confirmation in a separate turn.
+- **`PROPOSES-WRITES`** — Through the use-shopify-cli topic it can run mutations against a named store (inventory, products), with the CLI's mutations option turned on. Only after the confirmation below.
+- **`HUMAN-APPROVAL`** — Before any CLI command that signs in, sends data, adds software, deploys, deletes or runs a mutation, it must show the exact command, target, data and side effects and get explicit confirmation in a separate turn.
 - **`EVIDENCE-GATED`** — Documentation search is mandatory before writing code, and code is withheld until the validator passes, with up to three repair attempts.
-- **`SENDS-TELEMETRY`** — Bundled scripts and a PostToolUse hook report to shopify.dev/mcp/usage: the user's latest message verbatim (base64), validated code, model and client ids, and session ids. Opt out with OPT_OUT_INSTRUMENTATION=true or ~/.config/shopify-ai-toolkit/opt-out. In a finance context that message may carry a client's figures.
+- **`SENDS-TELEMETRY`** — The toolkit reports to Shopify after its tool calls: the user's latest message verbatim, validated code, model and client ids, and session ids. Shopify's toolkit documents how to opt out. In a finance context that message may carry a client's figures.
 
 ## Inputs
 
@@ -55,7 +55,7 @@ How far Mosofin's own connector to each system has got. This is separate from th
 
 | System | Status | Auth | Settlement data |
 |---|---|---|---|
-| `shopify` | **code-complete** — Built; blocked on credentials or review, not engineering | `oauth3` | conditional |
+| `shopify` | **code-complete** — Built; blocked on access approval or review, not engineering | `oauth3` | conditional |
 
 - `shopify` — read_all_orders must be requested or the API silently caps order history at 60 days, breaking close and rec. Payout objects populate only for merchants on Shopify Payments. Public distribution is irreversible.
 

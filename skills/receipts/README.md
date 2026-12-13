@@ -42,7 +42,7 @@ Anthropic's own plugin for turning receipts into structured records. The substan
 
 ## What it will not do
 
-- Read the raw .jsonl transcripts directly — the miner has already extracted what matters, and re-reading them would burn a large number of tokens to no benefit.
+- Read the raw .jsonl transcripts directly — the miner has already extracted what matters, and re-reading them would cost a lot of processing to no benefit.
 
 ## Mosofin connection status
 

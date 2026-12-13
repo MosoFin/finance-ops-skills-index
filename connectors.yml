@@ -36,7 +36,7 @@ auth_models:
 
 statuses:
   live: "Connected today"
-  code-complete: "Built; blocked on credentials or review, not engineering"
+  code-complete: "Built; blocked on access approval or review, not engineering"
   roadmap: "Committed — registration runbook written"
   candidate: "Evaluated, not yet committed"
   costly: "Reachable only at material cost"

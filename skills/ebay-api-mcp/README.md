@@ -4,7 +4,7 @@
 
 `GRADED` `READ-ONLY`
 
-eBay's own MCP server for its public REST and GraphQL APIs: discover endpoints and read marketplace and, with a user token, seller account data. Read-only.
+eBay's own MCP server for its public REST and GraphQL APIs: discover endpoints and read marketplace and, with the seller's authorisation, seller account data. Read-only.
 
 **What it can do:** Only reads; changes nothing.
 

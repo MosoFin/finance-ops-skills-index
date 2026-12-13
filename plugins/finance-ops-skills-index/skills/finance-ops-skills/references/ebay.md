@@ -21,5 +21,5 @@
   - READ-ONLY: "REST APIs: Only GET requests are supported (read operations only)." "Designed for safe, read-only access to production eBay data."
 - Licence: apache-2.0
 - Upstream: https://github.com/eBay/npm-public-api-mcp/tree/main
-- Summary: eBay's own MCP server for its public REST and GraphQL APIs: discover endpoints and read marketplace and, with a user token, seller account data. Read-only.
+- Summary: eBay's own MCP server for its public REST and GraphQL APIs: discover endpoints and read marketplace and, with the seller's authorisation, seller account data. Read-only.
 - Never: Create, change or delete anything on eBay.
