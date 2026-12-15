@@ -8,7 +8,7 @@
 - Published there: 5 · indexed here: 1 · checked 2026-10-27
 - Repository licence: apache-2.0
 - Note: Airwallex's own Claude plugin, AgentOS (beta), is indexed. It creates invoices, beneficiaries and cards after confirming each write, and reports cash and FX exposure. It refuses transfers and currency conversions; those stay in the Airwallex dashboard.
-- Vendor-hosted MCP server: https://mcp.airwallex.com/mcp (run by Airwallex, not on GitHub, so not tracked for changes). Airwallex's hosted MCP server; the AgentOS plugin runs on it.
+- Vendor-hosted MCP server: yes, run by Airwallex. Connect it from the vendor's own instructions. It is not on GitHub, so it is not tracked for changes. Airwallex's hosted MCP server; the AgentOS plugin runs on it.
 
 ## Indexed skills
 

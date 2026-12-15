@@ -3,8 +3,8 @@ title: crm-data-quality
 origin: third-party
 authority: first-party
 stage: 2
-summary: Find incomplete records, normalize field values in bulk, dedupe with `hubspot objects
-  merge`, and audit custom properties. Builds on `bulk- operations` for JSONL piping and dry-run/digest/confirm.
+summary: Find incomplete records, normalize field values in bulk, dedupe with the CLI's
+  merge command, and audit custom properties. Builds on `bulk- operations` for JSONL piping and dry-run/digest/confirm.
 tiers:
 - PROPOSES-WRITES
 - HUMAN-APPROVAL

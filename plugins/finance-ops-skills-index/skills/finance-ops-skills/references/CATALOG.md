@@ -61,9 +61,9 @@ _Before the books can be trusted_
 - `gl-coding-assistant` — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream https://github.com/MosoFin/mosofin-finance-skills/tree/main/skills/gl-coding-assistant
   Assigns GL accounts, expense categories, and tax codes against the real chart of accounts, grounding every suggestion in how this entity has actually coded the same vendor before. Outputs confidence ratings, reasoning, evidence.
 - `hs-bulk-operations` — runs on: hubspot · by HubSpot — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream https://github.com/HubSpot/agent-cli-skills/tree/main/bulk-operations
-  Foundation patterns for the `hubspot` CLI — JSONL piping, batch read, pagination, dry-run/digest/confirm for destructive ops, and `hubspot history` for recovery. Every other skill builds on this one.
+  Foundation patterns for the HubSpot CLI — JSONL piping, batch read, pagination, dry-run/digest/confirm for destructive ops, and the CLI's history command for recovery. Every other skill builds on this one.
 - `hs-crm-data-quality` — runs on: hubspot · by HubSpot — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream https://github.com/HubSpot/agent-cli-skills/tree/main/crm-data-quality
-  Find incomplete records, normalize field values in bulk, dedupe with `hubspot objects merge`, and audit custom properties. Builds on `bulk- operations` for JSONL piping and dry-run/digest/confirm.
+  Find incomplete records, normalize field values in bulk, dedupe with the CLI's merge command, and audit custom properties. Builds on `bulk- operations` for JSONL piping and dry-run/digest/confirm.
 - `hs-crm-lookup` — runs on: hubspot · by HubSpot — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/HubSpot/agent-cli-skills/tree/main/crm-lookup
   Find a specific CRM record by ID, email, domain, or name fragment, and traverse associations for the full account picture.
 - `invoice-data-extractor` — runs on: quickbooks, pdf · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream https://github.com/MosoFin/mosofin-finance-skills/tree/main/skills/invoice-data-extractor

@@ -8,7 +8,7 @@
 - Published there: 15 · indexed here: 8 · checked 2026-10-21
 - Repository licence: apache-2.0
 - Note: Seven are revenue operations. The rest are CRM workflow and support.
-- Vendor-hosted MCP server: https://mcp.hubspot.com (run by HubSpot, not on GitHub, so not tracked for changes). HubSpot's hosted MCP server, which its Sales plugin connects to.
+- Vendor-hosted MCP server: yes, run by HubSpot. Connect it from the vendor's own instructions. It is not on GitHub, so it is not tracked for changes. HubSpot's hosted MCP server, which its Sales plugin connects to.
 
 ## Indexed skills
 
@@ -22,12 +22,12 @@
 - Trust badges: PROPOSES-WRITES, HUMAN-APPROVAL, EVIDENCE-GATED, AUDIT-TRAIL
   - PROPOSES-WRITES: This is the foundation every other HubSpot skill builds on — the JSONL pipe through which creates, updates, upserts, deletes, merges and association writes all flow.
   - HUMAN-APPROVAL: It is where the dry-run, digest and confirm escalation for destructive operations is defined. The other HubSpot entries inherit their gating from here, which is why their grades depend on this file.
-  - AUDIT-TRAIL: `hubspot history` provides a recovery path after a bulk write.
-  - EVIDENCE-GATED: Instructs that `--help` is authoritative and that where this file contradicts it, `--help` wins and the user is told.
+  - AUDIT-TRAIL: The CLI's history command provides a recovery path after a bulk write.
+  - EVIDENCE-GATED: Instructs that the CLI's own help is authoritative and that where this file contradicts it, the CLI's help wins and the user is told.
 - Licence: apache-2.0
 - Upstream: https://github.com/HubSpot/agent-cli-skills/tree/main/bulk-operations
-- Summary: Foundation patterns for the `hubspot` CLI — JSONL piping, batch read, pagination, dry-run/digest/confirm for destructive ops, and `hubspot history` for recovery. Every other skill builds on this one.
-- Never: Spawn one CLI process per record — batch reads are native. | Run a destructive operation without the dry-run and confirm escalation. | Trust this file over `hubspot --help`.
+- Summary: Foundation patterns for the HubSpot CLI — JSONL piping, batch read, pagination, dry-run/digest/confirm for destructive ops, and the CLI's history command for recovery. Every other skill builds on this one.
+- Never: Spawn one CLI process per record — batch reads are native. | Run a destructive operation without the dry-run and confirm escalation. | Trust this file over the CLI's own help.
 
 ### hs-crm-data-quality
 
@@ -42,7 +42,7 @@
   - EVIDENCE-GATED: Property names are listed from the live schema rather than guessed.
 - Licence: apache-2.0
 - Upstream: https://github.com/HubSpot/agent-cli-skills/tree/main/crm-data-quality
-- Summary: Find incomplete records, normalize field values in bulk, dedupe with `hubspot objects merge`, and audit custom properties. Builds on `bulk- operations` for JSONL piping and dry-run/digest/confirm.
+- Summary: Find incomplete records, normalize field values in bulk, dedupe with the CLI's merge command, and audit custom properties. Builds on `bulk- operations` for JSONL piping and dry-run/digest/confirm.
 - Never: Merge without a dry run. | Guess a property name. | Skip the pagination loop above 100 results.
 
 ### hs-crm-lookup

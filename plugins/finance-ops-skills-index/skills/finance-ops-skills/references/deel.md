@@ -6,7 +6,7 @@
 - Vertical: payroll
 - **No vendor-published skills found** as of 2026-10-27.
 - Note: Deel runs its own hosted MCP server. On GitHub, letsdeel/deel-cli is a general command-line client for Deel's API with no agent skills, and deel-public/deel-public-mcp could not be confirmed as Deel's and can issue off-cycle payments, so neither is indexed.
-- Vendor-hosted MCP server: https://api.letsdeel.com/mcp (run by Deel, not on GitHub, so not tracked for changes). What it can change is not documented publicly.
+- Vendor-hosted MCP server: yes, run by Deel. Connect it from the vendor's own instructions. It is not on GitHub, so it is not tracked for changes. What it can change is not documented publicly.
 
 ## Indexed skills
 

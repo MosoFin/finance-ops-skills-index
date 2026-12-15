@@ -7,7 +7,7 @@
 - Vendor skills repository: https://github.com/MercuryTechnologies/mercury-skills
 - Published there: 9 · indexed here: 4 · checked 2026-10-27
 - Note: Mercury publishes nine agent skills and a command-line tool. Indexed: cash reconciliation, journal entry prep and transaction categorisation, which ask before any write, and the CLI, which can send payments with no confirmation step described. The skills repository has no licence file.
-- Vendor-hosted MCP server: https://mcp.mercury.com/mcp (run by Mercury, not on GitHub, so not tracked for changes). Payment and transfer requests need approval inside Mercury; category and transaction updates apply straight away.
+- Vendor-hosted MCP server: yes, run by Mercury. Connect it from the vendor's own instructions. It is not on GitHub, so it is not tracked for changes. Payment and transfer requests need approval inside Mercury; category and transaction updates apply straight away.
 
 ## Indexed skills
 

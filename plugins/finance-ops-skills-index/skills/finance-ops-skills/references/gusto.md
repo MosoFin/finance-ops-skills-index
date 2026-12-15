@@ -8,7 +8,7 @@
 - Published there: 3 · indexed here: 3 · checked 2026-10-27
 - Repository licence: apache-2.0
 - Note: Gusto's own command-line tool (Gusto/gusto-cli) bundles three skills, all indexed: payroll prep and timesheet sync, which stop at a draft payroll you approve in Gusto, and a read-only payroll cash forecast. Agent writes need --confirm.
-- Vendor-hosted MCP server: https://mcp.api.gusto.com (run by Gusto, not on GitHub, so not tracked for changes). Gusto's hosted MCP server.
+- Vendor-hosted MCP server: yes, run by Gusto. Connect it from the vendor's own instructions. It is not on GitHub, so it is not tracked for changes. Gusto's hosted MCP server.
 
 ## Indexed skills
 
