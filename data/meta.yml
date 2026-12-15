@@ -8,7 +8,7 @@ meta:
   tiers_doc: docs/TRUST-TIERS.md
 stages:
   0:
-    name: Setup
+    name: Getting connected
     note: Once per client, before any close
   1:
     name: Orchestration

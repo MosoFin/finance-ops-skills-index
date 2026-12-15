@@ -12,7 +12,7 @@ Ramp's own command-line tool for its developer API, built for agents: expenses, 
 |---|---|
 | Publisher | Ramp — the platform vendor's own |
 | Type | Developer toolkit |
-| Stage | 0 — Setup |
+| Stage | 0 — Getting connected |
 | Works with | [Ramp](../../connectors/ramp/README.md) |
 | Source | [`ramp-public/ramp-cli`](https://github.com/ramp-public/ramp-cli/tree/main) |
 | License | `mit` |

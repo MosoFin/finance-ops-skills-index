@@ -12,7 +12,7 @@ A community plugin of BigCommerce developer skills (REST and GraphQL APIs, order
 |---|---|
 | Publisher | OrcaQubits — third party, not the platform's vendor |
 | Type | Plugin — skills bundled with a connection |
-| Stage | 0 — Setup |
+| Stage | 0 — Getting connected |
 | Works with | [BigCommerce](../../connectors/bigcommerce/README.md) |
 | Source | [`OrcaQubits/agentic-commerce-skills-plugins/bigcommerce-commerce`](https://github.com/OrcaQubits/agentic-commerce-skills-plugins/tree/main/bigcommerce-commerce) |
 | License | `unclear` |

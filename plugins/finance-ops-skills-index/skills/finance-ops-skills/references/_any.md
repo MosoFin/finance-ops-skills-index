@@ -36,9 +36,9 @@
   - EVIDENCE-GATED: Requires rendering the result to images and actually looking at it, and validates the repacked file against the schema. When redlining it checks that every changed run is wrapped in a tracked-change element — an omission that is invisible in the accepted view and easy to make by accident.
   - AUDIT-TRAIL: Tracked changes and comments are first-class: insertions and deletions carry author, date and id, and comments are written across the six cross-linked files Word requires.
 - Licence: proprietary-anthropic
-- Upstream: https://github.com/anthropics/skills/tree/main/skills/docx
+- Upstream: GitHub repository anthropics/skills, folder skills/docx
 - Summary: Create, edit, and analyze Word documents with tracked changes and comments — the format most review notes and engagement letters still travel in.
-- Never: Treat a .docx from an external party as trusted — symlink entries are stripped before unpacking. | Reformat or pretty-print document.xml. | Report an emptied paragraph after accepting a deletion as a document defect — it is an artifact of the tool doing the accepting; check the XML.
+- Never: Treat a .docx from an external party as trusted — symlink entries are stripped before unpacking. | Reformat or pretty-print the document XML part. | Report an emptied paragraph after accepting a deletion as a document defect — it is an artifact of the tool doing the accepting; check the XML.
 
 ### explain-to-client
 
@@ -68,7 +68,7 @@
   - HUMAN-APPROVAL: The exception report is routed for controller sign-off.
   - INJECTION-AWARE: Custodian and counterparty statements are untrusted; their readers have no MCP access or write tools.
 - Licence: apache-2.0
-- Upstream: https://github.com/anthropics/financial-services/tree/main/plugins/agent-plugins/gl-reconciler
+- Upstream: GitHub repository anthropics/financial-services, folder plugins/agent-plugins/gl-reconciler
 - Summary: Anthropic's GL-to-subledger reconciliation agent: finds breaks over threshold, traces each to its cause, re-verifies, and drafts an exception report for sign-off. Reads through GL and subledger MCP servers you connect.
 - Never: Post a ledger adjustment.
 
@@ -84,7 +84,7 @@
   - HUMAN-APPROVAL: The close package is staged for controller sign-off.
   - INJECTION-AWARE: Supporting invoices and vendor statements are treated as untrusted; the workers that read them have no MCP access and no write tools.
 - Licence: apache-2.0
-- Upstream: https://github.com/anthropics/financial-services/tree/main/plugins/agent-plugins/month-end-closer
+- Upstream: GitHub repository anthropics/financial-services, folder plugins/agent-plugins/month-end-closer
 - Summary: Anthropic's month-end close agent: accrual schedules, roll-forwards tied to the GL, variance commentary, and a close package staged for controller sign-off. Reads the trial balance through a GL MCP server you connect.
 - Never: Post to the general ledger.
 
@@ -98,7 +98,7 @@
 - Trust badges: READ-ONLY
   - READ-ONLY: Reads, extracts, merges, splits, watermarks, fills, encrypts and OCRs PDF files. Local files only; no system of record.
 - Licence: proprietary-anthropic
-- Upstream: https://github.com/anthropics/skills/tree/main/skills/pdf
+- Upstream: GitHub repository anthropics/skills, folder skills/pdf
 - Summary: Extract text, tables, and metadata from PDFs; merge and annotate. Relevant wherever statements, bills, or lender documents arrive as PDFs.
 - Never: Reach for the reference material only when the task is advanced — FORMS.md is required reading before filling a form.
 
@@ -113,7 +113,7 @@
   - READ-ONLY: Creates, edits and reads presentations as local files.
   - EVIDENCE-GATED: Ships a schema, relationship, content-type and chart validator, and baselines it against the source template so the template's own errors are not misread as yours. Its gotcha list is unusually specific about silent corruption — several options corrupt the file rather than erroring, which is the failure mode a validator exists to catch.
 - Licence: proprietary-anthropic
-- Upstream: https://github.com/anthropics/skills/tree/main/skills/pptx
+- Upstream: GitHub repository anthropics/skills, folder skills/pptx
 - Summary: Read, generate, and adjust slides and layouts. Pairs with board-pack when report preferences call for a deck rather than a document.
 - Never: Prefix a hex colour with # or bake alpha into it — both corrupt the file. | Use a negative shadow offset, or outEnd labels on a stacked chart — both corrupt the file. | Share one options object across two calls; pptxgenjs mutates them in place. | Fall back to a rendered image for a chart PowerPoint can draw natively.
 
@@ -129,7 +129,7 @@
   - PII-MINIMISING: Stays on the machine — the transcripts are mined locally and the HTML receipt is built deterministically from the same data, with no extra API calls beyond one final write-up. It also forbids reading the raw transcript files directly, which keeps their contents out of the model's context.
   - PROVENANCE-STAMPED: The report is scoped to a stated period and project filter, and the exported CSV is embedded in the page so the underlying table travels with it.
 - Licence: apache-2.0
-- Upstream: https://github.com/anthropics/claude-plugins-official/tree/main/plugins/receipts/skills/receipts
+- Upstream: GitHub repository anthropics/claude-plugins-official, folder plugins/receipts/skills/receipts
 - Summary: Anthropic's own plugin for turning receipts into structured records. The substantiation end of expense work, upstream of coding and posting.
 - Never: Read the raw .jsonl transcripts directly — the miner has already extracted what matters, and re-reading them would cost a lot of processing to no benefit.
 
@@ -145,7 +145,7 @@
   - HUMAN-APPROVAL: Intent is captured and confirmed before a skill is written, and the user decides whether test cases are appropriate rather than having that imposed.
   - EVIDENCE-GATED: Pushes toward evals and variance analysis so a skill's triggering accuracy is measured rather than assumed — and is candid that subjective outputs such as writing style often should not be tested at all.
 - Licence: proprietary-anthropic
-- Upstream: https://github.com/anthropics/skills/tree/main/skills/skill-creator
+- Upstream: GitHub repository anthropics/skills, folder skills/skill-creator
 - Summary: Guidance for authoring skills — structure, progressive disclosure, bundled resources. Listed because contributors to this index need it.
 - Never: Use jargon without reading the room — the skill notes plainly that its users range from computer-literate developers to people who are new to developer tools.
 
@@ -158,11 +158,11 @@
 - Graded version: SKILL.md sha256:6712b39718fe8150 · upstream commit fa0fa64bdc96 · checked 2026-09-20
 - Trust badges: READ-ONLY, DETERMINISTIC-MATH, TIE-CHECKED, EVIDENCE-GATED, PROVENANCE-STAMPED
   - READ-ONLY: Produces and edits spreadsheet files. It touches no system of record.
-  - DETERMINISTIC-MATH: The same principle the Mosofin close skills hold: write the formula, never the Python-computed result, so the sheet recalculates when its inputs change. Every assumption gets its own labelled cell and is referenced, never inlined as a literal.
+  - DETERMINISTIC-MATH: The same principle the Mosofin close skills hold: write the formula, never the script-computed result, so the sheet recalculates when its inputs change. Every assumption gets its own labelled cell and is referenced, never inlined as a literal.
   - TIE-CHECKED: A mandatory recalculation through LibreOffice that must report no errors before the file ships. It also warns that `errors_found` exits zero, so a clean exit code is not a clean workbook.
   - EVIDENCE-GATED: States the limit of its own check plainly: a green recalc proves formulas evaluate, not that they are right, because an off-by-one range yields a clean file with wrong numbers. It advises writing two or three formulas and verifying them before building a grid.
   - PROVENANCE-STAMPED: Every assumption and hardcoded number is documented where the reader will see it, citing a real source when one exists and saying plainly when a figure came from the user.
 - Licence: proprietary-anthropic
-- Upstream: https://github.com/anthropics/skills/tree/main/skills/xlsx
+- Upstream: GitHub repository anthropics/skills, folder skills/xlsx
 - Summary: Spreadsheet creation and manipulation — formulas, charts, data transformations. The usual last mile when a close artifact has to leave as a workbook.
 - Never: Ship while the recalculation reports errors. | Hardcode a computed result where a formula belongs. | Use XLOOKUP, FILTER, SORT, UNIQUE or SEQUENCE — the runtime cannot evaluate them, and a truncated spill still reports zero errors. | Save a workbook loaded with data_only=True — it replaces every formula with a literal, permanently. | Add an example row to a file you were asked to edit.

@@ -12,7 +12,7 @@ Interviews you about a company and scaffolds the client workspace every other fi
 |---|---|
 | Publisher | Mosofin — independent, not the platform's vendor |
 | Type | Skill |
-| Stage | 0 — Setup |
+| Stage | 0 — Getting connected |
 | Works with | [QuickBooks](../../connectors/quickbooks/README.md), csv |
 | Source | `~/.claude/skills/onboard-client` (local) |
 | License | `proprietary-mosofin` |

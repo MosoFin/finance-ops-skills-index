@@ -4,9 +4,9 @@
 
 - Reachability: **candidate** — Evaluated, not yet committed
 - Vertical: ecommerce
-- Vendor skills repository: https://github.com/eBay/npm-public-api-mcp
+- Vendor skills repository: GitHub repository eBay's public API MCP repository (owner eBay)
 - Published there: 1 · indexed here: 1 · checked 2026-10-27
-- Note: eBay publishes its own read-only MCP server for its public APIs (eBay/npm-public-api-mcp), which is indexed. eBay/claudePlugins is developer tooling for eBay's own engineers, not seller data.
+- Note: eBay publishes its own read-only MCP server for its public APIs (eBay's public API MCP repository), which is indexed. eBay/claudePlugins is developer tooling for eBay's own engineers, not seller data.
 
 ## Indexed skills
 
@@ -20,6 +20,6 @@
 - Trust badges: READ-ONLY
   - READ-ONLY: "REST APIs: Only GET requests are supported (read operations only)." "Designed for safe, read-only access to production eBay data."
 - Licence: apache-2.0
-- Upstream: https://github.com/eBay/npm-public-api-mcp/tree/main
+- Upstream: GitHub repository eBay's public API MCP repository (owner eBay)
 - Summary: eBay's own MCP server for its public REST and GraphQL APIs: discover endpoints and read marketplace and, with the seller's authorisation, seller account data. Read-only.
 - Never: Create, change or delete anything on eBay.

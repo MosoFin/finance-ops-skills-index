@@ -12,7 +12,7 @@ Google's official Drive skill. Relevant wherever the workpaper archive, client s
 |---|---|
 | Publisher | Google — the platform vendor's own |
 | Type | Skill |
-| Stage | 0 — Setup |
+| Stage | 0 — Getting connected |
 | Works with | [Google Drive](../../connectors/google-drive/README.md) |
 | Source | [`googleworkspace/cli/skills/gws-drive`](https://github.com/googleworkspace/cli/tree/main/skills/gws-drive) |
 | License | `apache-2.0` |

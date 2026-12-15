@@ -12,7 +12,7 @@ Connect and troubleshoot QuickBooks for this plugin. Use when the QuickBooks too
 |---|---|
 | Publisher | Intuit — the platform vendor's own |
 | Type | Skill |
-| Stage | 0 — Setup |
+| Stage | 0 — Getting connected |
 | Works with | [QuickBooks](../../connectors/quickbooks/README.md) |
 | Source | [`intuit/quickbooks-claude-plugin/skills/setup`](https://github.com/intuit/quickbooks-claude-plugin/tree/main/skills/setup) |
 | License | `apache-2.0` |

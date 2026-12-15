@@ -12,7 +12,7 @@ WooCommerce's maintainer skill for reviewing stale pull requests in WooCommerce'
 |---|---|
 | Publisher | WooCommerce — the platform vendor's own |
 | Type | Skill |
-| Stage | 0 — Setup |
+| Stage | 0 — Getting connected |
 | Works with | [WooCommerce](../../connectors/woocommerce/README.md) |
 | Source | [`woocommerce/agent-skills/skills/woocommerce-stale-pr-audit`](https://github.com/woocommerce/agent-skills/tree/trunk/skills/woocommerce-stale-pr-audit) |
 | License | `gpl-2.0` |

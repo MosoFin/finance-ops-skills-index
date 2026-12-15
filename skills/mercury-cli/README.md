@@ -12,7 +12,7 @@ Mercury's own command-line tool for its API, usable by an agent: accounts, trans
 |---|---|
 | Publisher | Mercury — the platform vendor's own |
 | Type | Developer toolkit |
-| Stage | 0 — Setup |
+| Stage | 0 — Getting connected |
 | Works with | [Mercury](../../connectors/mercury/README.md) |
 | Source | [`MercuryTechnologies/mercury-cli`](https://github.com/MercuryTechnologies/mercury-cli/tree/main) |
 | License | `apache-2.0` |

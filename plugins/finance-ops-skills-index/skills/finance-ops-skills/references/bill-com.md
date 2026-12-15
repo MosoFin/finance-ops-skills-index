@@ -5,7 +5,7 @@
 - Reachability: **listed** — Listed for its AI agent tools; a Mosofin connection has not been assessed
 - Vertical: spend
 - **No vendor-published skills found** as of 2026-10-27.
-- Note: Nothing on GitHub from BILL (Bill.com). BILL's developer site lists an MCP server for searching its documentation; nothing that reads or pays bills.
+- Note: Nothing on GitHub from BILL. BILL's developer site lists an MCP server for searching its documentation; nothing that reads or pays bills.
 
 ## Indexed skills
 

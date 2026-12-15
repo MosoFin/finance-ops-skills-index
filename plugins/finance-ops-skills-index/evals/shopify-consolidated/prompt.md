@@ -5,4 +5,4 @@ allowed_tools: [Read, Glob, Grep, Skill]
 tags: [freshness]
 ---
 
-I want sales totals by channel from my Shopify store. Which Shopify skill should I install, and does it send anything back to Shopify?
+I want sales totals by channel from my Shopify store. Which Shopify skill should I use, and does it send anything back to Shopify?

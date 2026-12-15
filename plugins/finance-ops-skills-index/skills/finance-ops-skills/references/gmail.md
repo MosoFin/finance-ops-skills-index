@@ -4,7 +4,7 @@
 
 - Reachability: **not-recommended** — Assessed and advised against
 - Vertical: workspace
-- Vendor skills repository: https://github.com/googleworkspace/cli
+- Vendor skills repository: GitHub repository googleworkspace/cli
 - Published there: 95 · indexed here: 1 · checked 2026-09-20
 - Repository licence: apache-2.0
 - Note: Triage only — this connector is not recommended anyway.
@@ -21,6 +21,6 @@
 - Trust badges: READ-ONLY
   - READ-ONLY: States it plainly — never modifies the mailbox. It lists unread mail; it does not label, archive or reply.
 - Licence: apache-2.0
-- Upstream: https://github.com/googleworkspace/cli/tree/main/skills/gws-gmail-triage
+- Upstream: GitHub repository googleworkspace/cli, folder skills/gws-gmail-triage
 - Summary: Google's official Gmail triage skill. Pairs with aging-review, where the collections follow-up and the client's reply both arrive by mail.
 - Never: Modify the mailbox. | Auth and security rules live in ../gws-shared/SKILL.md, which is not indexed here. The grade covers this file only; the safety rules it defers to are unreviewed.

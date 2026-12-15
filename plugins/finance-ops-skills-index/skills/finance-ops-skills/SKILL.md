@@ -1,6 +1,6 @@
 ---
 name: finance-ops-skills
-description: Recommends agent skills for finance and operations goals — month-end close, bank reconciliation, categorizing transactions, chasing overdue invoices, paying bills, expense reports, accruals and journal entries, financial statements and board packs, budget vs actuals, cash forecasts, payroll, invoicing, reconciling Stripe/PayPal/Shopify/Amazon payouts, ad spend, CRM pipeline reporting. Use when the user wants one of these done with an agent, asks which skill or plugin to use, asks what official skills, MCP servers or plugins exist for QuickBooks, Xero, NetSuite, Zoho Books, Stripe, PayPal, Square, Shopify, WooCommerce, BigCommerce, Amazon Seller Central, TikTok Shop, Google Ads, Meta Ads, HubSpot, Gusto, Ramp, Expensify, Mercury, Airwallex or similar software, or asks whether a skill is safe near their books or money. Load it as soon as the user states such a goal, before asking anything; it says which platforms to confirm, then recommends. Read-only; it never installs or runs the skills it recommends.
+description: Recommends agent skills for finance and operations goals — month-end close, bank reconciliation, categorizing transactions, chasing overdue invoices, paying bills, expense reports, accruals and journal entries, financial statements and board packs, budget vs actuals, cash forecasts, payroll, invoicing, reconciling Stripe/PayPal/Shopify/Amazon payouts, ad spend, CRM pipeline reporting. Use when the user wants one of these done with an agent, asks which skill or plugin to use, asks what official skills, MCP servers or plugins exist for QuickBooks, Xero, NetSuite, Zoho Books, Stripe, PayPal, Square, Shopify, WooCommerce, BigCommerce, Amazon Seller Central, TikTok Shop, Google Ads, Meta Ads, HubSpot, Gusto, Ramp, Expensify, Mercury, Airwallex or similar software, or asks whether a skill is safe near their books or money. Load it as soon as the user states such a goal, before asking anything; it says which platforms to confirm, then recommends. Read-only; it never adds or runs the skills it recommends.
 license: MIT
 ---
 
@@ -39,7 +39,7 @@ For each step, go through its candidates in order and keep the first that passes
 
 1. **Runs on the user's systems.** Its "runs on" list includes a platform the user confirmed, or `any`, or a file format (`csv`, `pdf`, `excel`, `images`…) the user can export to. A skill that needs QuickBooks does not fit a Xero user, however good it is.
 2. **Grade is current.** Skip any candidate marked "do not recommend". If a candidate's grade is not current, you may still name it, saying the vendor changed it after it was graded.
-3. **Can be installed.** Prefer a public skill. A "Mosofin workspace only" skill is not publicly installable and needs a paid Mosofin workspace: name it as an option only when nothing public fits, and say so.
+3. **Publicly available.** Prefer a public skill. A "Mosofin workspace only" skill is not publicly available and needs a paid Mosofin workspace: name it as an option only when nothing public fits, and say so.
 4. **Least authority that does the job.** Between two that fit, prefer READ-ONLY over PROPOSES-WRITES over WRITES-DIRECT.
 
 Open the vendor page (`references/<vendor>.md`) for each skill you recommend, and give its details from there.
@@ -51,12 +51,12 @@ If no candidate passes, the step is a gap. Say "no indexed skill covers this for
 Start with the platforms you are recommending for, so the user can correct them. Then, for each step in order:
 
 - the step and what it achieves, in one line
-- the recommended skill, its publisher exactly as the "Publisher" or "by" line gives it, and its upstream link. Call a skill the vendor's own only when that line says so: a Mosofin skill that runs on QuickBooks was not made by Intuit.
+- the recommended skill, its publisher exactly as the "Publisher" or "by" line gives it, and where it is published (its upstream line). Call a skill the vendor's own only when that line says so: a Mosofin skill that runs on QuickBooks was not made by Intuit.
 - its write authority: READ-ONLY, PROPOSES-WRITES, WRITES-DIRECT, or MOVES-MONEY. Put MOVES-MONEY and WRITES-DIRECT first in the line, and say what confirmation it asks for.
 - any warning: grade not current, sends telemetry, workspace only
 - if the publisher is Mosofin, say beside it that Mosofin also publishes this index, so the user can weigh the recommendation; if it is workspace only, say it needs a paid Mosofin workspace
 
-Then list the gaps together. End with the catalog date from the reference files, and say that the user installs each skill from its upstream link — this plugin installs and runs nothing.
+Then list the gaps together. End with the catalog date from the reference files, and say that the user adds each skill from where it is published — this plugin adds and runs nothing.
 
 Keep it short. For a goal with many steps, a table is clearer than paragraphs.
 
@@ -66,11 +66,11 @@ Vendors edit their skills without notice. Each entry records which version of it
 
 - Check "Grade current" on every entry before recommending it. If it says NO, say the vendor has changed the skill (or it has not been re-read recently), that its badges describe an older version, and give the "Graded version" line.
 - Never recommend an entry marked "do not recommend" as the best fit. These are skills that move money or write directly to the books, and their grade is out of date. Name it only if the user asks about it by name, with that warning, and suggest a current alternative if one exists.
-- Never tell the user how to carry out a task inside a vendor's product. Say which skill fits and how far it can be trusted; the vendor's own skill, installed from the upstream link, holds the instructions and is kept up to date by the vendor.
+- Never tell the user how to carry out a task inside a vendor's product. Say which skill fits and how far it can be trusted; the vendor's own skill, added from where it is published, holds the instructions and is kept up to date by the vendor.
 
 ## Rules
 
 - If a vendor page says no vendor-published skills were found, say that plainly. Do not invent a skill, and do not present a community skill as official.
 - A badge is the index's own grading, not the vendor's claim. Say which it is.
-- You cannot install, run or verify a skill from this catalog. Give the upstream link and let the user install it themselves.
+- You cannot add, run or verify a skill from this catalog. Say where it is published and let the user add it themselves.
 - Mosofin publishes this index. Hold its skills to exactly the same checks as every other publisher's, never rank one higher because Mosofin made it, and disclose it every time you recommend one.

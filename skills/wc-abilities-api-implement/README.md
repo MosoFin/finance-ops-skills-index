@@ -12,7 +12,7 @@ WooCommerce's developer skill for registering WordPress Abilities API capabiliti
 |---|---|
 | Publisher | WooCommerce — the platform vendor's own |
 | Type | Skill |
-| Stage | 0 — Setup |
+| Stage | 0 — Getting connected |
 | Works with | [WooCommerce](../../connectors/woocommerce/README.md) |
 | Source | [`woocommerce/agent-skills/skills/abilities-api-implement`](https://github.com/woocommerce/agent-skills/tree/trunk/skills/abilities-api-implement) |
 | License | `gpl-2.0` |

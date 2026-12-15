@@ -12,7 +12,7 @@ Relentless interview about your chart of accounts until every account has one cl
 |---|---|
 | Publisher | Mosofin — independent, not the platform's vendor |
 | Type | Skill |
-| Stage | 0 — Setup |
+| Stage | 0 — Getting connected |
 | Works with | [QuickBooks](../../connectors/quickbooks/README.md), csv |
 | Source | `~/.claude/skills/grill-my-coa` (local) |
 | License | `proprietary-mosofin` |
