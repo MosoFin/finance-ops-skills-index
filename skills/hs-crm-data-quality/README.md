@@ -4,7 +4,7 @@
 
 `GRADED` `PROPOSES-WRITES` `HUMAN-APPROVAL` `EVIDENCE-GATED`
 
-Find incomplete records, normalize field values in bulk, dedupe with the CLI's merge command, and audit custom properties. Builds on `bulk- operations` for JSONL piping and dry-run/digest/confirm.
+Find incomplete records, normalize field values in bulk, dedupe with the CLI's merge command, and audit custom properties. Builds on hs-bulk-operations for JSONL piping and dry-run/digest/confirm.
 
 **What it can do:** Changes records only after you approve.
 

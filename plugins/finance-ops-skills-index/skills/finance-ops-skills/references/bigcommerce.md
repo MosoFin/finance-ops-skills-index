@@ -19,5 +19,5 @@
 - Trust badges: READ-ONLY
   - READ-ONLY: Developer guidance and code generation; its hooks check commands and secrets. It does not connect to a store by itself.
 - Licence: unclear
-- Upstream: https://github.com/OrcaQubits/agentic-commerce-skills-plugins/tree/main/bigcommerce-commerce
+- Upstream: GitHub OrcaQubits/agentic-commerce-skills-plugins, folder bigcommerce-commerce
 - Summary: A community plugin of BigCommerce developer skills (REST and GraphQL APIs, orders, payments, catalog, checkout, Stencil, app development). Not published by BigCommerce, which publishes no agent skills; listed by owner decision with 39 stars.

@@ -4,7 +4,7 @@
 
 - Reachability: **listed** — Listed for its AI agent tools; a Mosofin connection has not been assessed
 - Vertical: banking
-- Vendor skills repository: https://github.com/MercuryTechnologies/mercury-skills
+- Vendor skills repository: GitHub MercuryTechnologies/mercury-skills
 - Published there: 9 · indexed here: 4 · checked 2026-10-27
 - Note: Mercury publishes nine agent skills and a command-line tool. Indexed: cash reconciliation, journal entry prep and transaction categorisation, which ask before any write, and the CLI, which can send payments with no confirmation step described. The skills repository has no licence file.
 - Vendor-hosted MCP server: yes, run by Mercury. Connect it from the vendor's own instructions. It is not on GitHub, so it is not tracked for changes. Payment and transfer requests need approval inside Mercury; category and transaction updates apply straight away.
@@ -22,7 +22,7 @@
   - PROPOSES-WRITES: Writes categories to Mercury transactions, only from the organisation's own category list.
   - HUMAN-APPROVAL: "Updates are written one transaction at a time and always require user confirmation before any write."
 - Licence: none
-- Upstream: https://github.com/MercuryTechnologies/mercury-skills/tree/main/skills/mercury-autocategorize-transactions
+- Upstream: GitHub MercuryTechnologies/mercury-skills, folder skills/mercury-autocategorize-transactions
 - Summary: Mercury's own skill that suggests expense categories for uncategorized Mercury transactions and applies the ones you approve. The repository has no licence file.
 - Never: Invent a category or write without approval.
 
@@ -37,7 +37,7 @@
   - PROPOSES-WRITES: "Read-only by default." Its one write is an optional memo tag on aged items.
   - HUMAN-APPROVAL: The memo tag "only fires after explicit user confirmation."
 - Licence: none
-- Upstream: https://github.com/MercuryTechnologies/mercury-skills/tree/main/skills/mercury-cash-reconciliation
+- Upstream: GitHub MercuryTechnologies/mercury-skills, folder skills/mercury-cash-reconciliation
 - Summary: Mercury's own skill for the bank side of a cash GL reconciliation: pulls an account's period activity from Mercury and lays it out for a reconciliation workbook. The repository has no licence file.
 
 ### mercury-cli
@@ -51,7 +51,7 @@
   - MOVES-MONEY: "Send payments and transfer funds between accounts (mercury payments)". No confirmation step is described in the README.
   - WRITES-DIRECT: Updates transactions and manages cards, recipients, customers and invoices.
 - Licence: apache-2.0
-- Upstream: https://github.com/MercuryTechnologies/mercury-cli/tree/main
+- Upstream: GitHub MercuryTechnologies/mercury-cli
 - Summary: Mercury's own command-line tool for its API, usable by an agent: accounts, transactions, cards, recipients, invoices, statements and payments.
 
 ### mercury-journal-entry-prep
@@ -65,6 +65,6 @@
   - PROPOSES-WRITES: Produces entry data only: "NetSuite import, approval routing, and posting stay in your finance close process." Its one write is an optional memo tag in Mercury.
   - HUMAN-APPROVAL: The memo tag "only fires after explicit user confirmation."
 - Licence: none
-- Upstream: https://github.com/MercuryTechnologies/mercury-skills/tree/main/skills/mercury-journal-entry-prep
+- Upstream: GitHub MercuryTechnologies/mercury-skills, folder skills/mercury-journal-entry-prep
 - Summary: Mercury's own skill for AP accrual and cash-reclass entries sourced from Mercury transactions, laid out for a NetSuite journal import. Posting stays with you. The repository has no licence file.
 - Never: Post an entry to the ledger.

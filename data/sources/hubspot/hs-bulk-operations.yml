@@ -43,7 +43,7 @@ outputs:
   type: CLI
   dest: recovery after a bulk write
 never:
-- Spawn one CLI process per record — batch reads are native.
+- Run the CLI once for each record — batch reads are native.
 - Run a destructive operation without the dry-run and confirm escalation.
 - Trust this file over the CLI's own help.
 upstream:

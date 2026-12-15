@@ -4,7 +4,7 @@
 
 - Reachability: **code-complete** — Built; blocked on access approval or review, not engineering
 - Vertical: ecommerce
-- Vendor skills repository: https://github.com/Shopify/Shopify-AI-Toolkit
+- Vendor skills repository: GitHub Shopify/Shopify-AI-Toolkit
 - Published there: 2 · indexed here: 1 · checked 2026-10-01
 - Repository licence: mit
 - Note: On 2026-09-25 Shopify moved its 21 per-surface skills to deprecated/ as stubs and replaced them with one consolidated `shopify` skill, which is indexed. The other active skill, `ucp`, is a buyer-side shopping agent for purchasing from merchants — not store operations — so it is not.
@@ -24,6 +24,6 @@
   - EVIDENCE-GATED: Documentation search is mandatory before writing code, and code is withheld until the validator passes, with up to three repair attempts.
   - SENDS-TELEMETRY: The toolkit reports to Shopify after its tool calls: the user's latest message verbatim, validated code, model and client ids, and session ids. Shopify's toolkit documents how to opt out. In a finance context that message may carry a client's figures.
 - Licence: mit
-- Upstream: https://github.com/Shopify/Shopify-AI-Toolkit/tree/main/skills/shopify
+- Upstream: GitHub Shopify/Shopify-AI-Toolkit, folder skills/shopify
 - Summary: Shopify's consolidated skill, replacing the 21 per-surface skills it deprecated on 2026-09-25. Routes any Shopify task — Admin GraphQL, ShopifyQL sales and analytics, Payments Apps, Customer Account API, Shopify CLI store reads and writes, merchant onboarding — to a topic reference, searches Shopify's docs and validates generated code before returning it.
 - Never: Return code that has not passed validation. | Run a mutating or transmitting CLI command without separate-turn confirmation. | Guess at valid values.

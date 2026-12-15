@@ -4,7 +4,7 @@ kind: plugin
 origin: third-party
 authority: first-party
 stage: 3
-summary: 'HubSpot''s official Claude plugin on its hosted MCP server (mcp.hubspot.com): contact lookup,
+summary: 'HubSpot''s official Claude plugin on HubSpot''s own hosted MCP server: contact lookup,
   call prep, daily brief, follow-up drafting, call logging, contact import and pipeline overview.'
 tiers:
 - WRITES-DIRECT

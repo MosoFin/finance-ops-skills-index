@@ -43,7 +43,7 @@ Foundation patterns for the HubSpot CLI — JSONL piping, batch read, pagination
 
 ## What it will not do
 
-- Spawn one CLI process per record — batch reads are native.
+- Run the CLI once for each record — batch reads are native.
 - Run a destructive operation without the dry-run and confirm escalation.
 - Trust this file over the CLI's own help.
 

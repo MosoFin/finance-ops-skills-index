@@ -4,7 +4,7 @@
 
 `GRADED` `WRITES-DIRECT` `MOVES-MONEY`
 
-Square's official MCP server (beta), generated from Square's API: payments, refunds, orders, invoices, catalog, inventory, customers, disputes and more. Square recommends its hosted server at mcp.squareup.com/mcp with OAuth sign-in.
+Square's official MCP server (beta), generated from Square's API: payments, refunds, orders, invoices, catalog, inventory, customers, disputes and more. Square recommends its own hosted server, with OAuth sign-in.
 
 **What it can do:** Can move money; Changes records without asking first.
 

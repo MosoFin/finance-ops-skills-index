@@ -4,7 +4,7 @@
 
 `GRADED` `WRITES-DIRECT`
 
-HubSpot's official Claude plugin on its hosted MCP server (mcp.hubspot.com): contact lookup, call prep, daily brief, follow-up drafting, call logging, contact import and pipeline overview.
+HubSpot's official Claude plugin on HubSpot's own hosted MCP server: contact lookup, call prep, daily brief, follow-up drafting, call logging, contact import and pipeline overview.
 
 **What it can do:** Changes records without asking first.
 

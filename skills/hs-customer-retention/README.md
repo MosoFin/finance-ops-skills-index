@@ -4,7 +4,7 @@
 
 `GRADED` `PROPOSES-WRITES` `HUMAN-APPROVAL` `EVIDENCE-GATED`
 
-Identify inactive/at-risk customers via CRM filters and create follow-up tasks at scale. Builds on `bulk-operations`; defers activity-creation specifics to `sales-execution`.
+Identify inactive/at-risk customers via CRM filters and create follow-up tasks at scale. Builds on hs-bulk-operations; defers activity-creation specifics to the sales-execution skill.
 
 **What it can do:** Changes records only after you approve.
 

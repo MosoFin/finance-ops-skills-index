@@ -4,7 +4,7 @@
 
 - Reachability: **listed** — Listed for its AI agent tools; a Mosofin connection has not been assessed
 - Vertical: banking
-- Vendor skills repository: https://github.com/airwallex/airwallex-marketplace
+- Vendor skills repository: GitHub airwallex/airwallex-marketplace
 - Published there: 5 · indexed here: 1 · checked 2026-10-27
 - Repository licence: apache-2.0
 - Note: Airwallex's own Claude plugin, AgentOS (beta), is indexed. It creates invoices, beneficiaries and cards after confirming each write, and reports cash and FX exposure. It refuses transfers and currency conversions; those stay in the Airwallex dashboard.
@@ -23,6 +23,6 @@
   - PROPOSES-WRITES: Creates invoices, subscriptions, beneficiaries, cardholders and cards. Transfers, payouts and FX conversions are refused: "I can't execute ... through this tool — that needs to be done in the Airwallex Dashboard."
   - HUMAN-APPROVAL: Defaults to sandbox; "Show the full payload to the user and get confirmation before every write", and confirms the environment before any production write.
 - Licence: apache-2.0
-- Upstream: https://github.com/airwallex/airwallex-marketplace/tree/master/plugins/airwallex-agentos
+- Upstream: GitHub airwallex/airwallex-marketplace, branch master, folder plugins/airwallex-agentos
 - Summary: Airwallex's own Claude plugin (beta): creates invoices and subscriptions from contracts, sets up supplier beneficiaries from invoices, issues corporate cards, and reports multi-currency cash and FX exposure. It cannot send transfers or convert currency; those stay in the Airwallex dashboard.
 - Never: Send a transfer, payout or FX conversion.

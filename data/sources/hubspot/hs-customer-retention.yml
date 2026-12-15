@@ -4,7 +4,7 @@ origin: third-party
 authority: first-party
 stage: 7
 summary: Identify inactive/at-risk customers via CRM filters and create follow-up tasks at
-  scale. Builds on `bulk-operations`; defers activity-creation specifics to `sales-execution`.
+  scale. Builds on hs-bulk-operations; defers activity-creation specifics to the sales-execution skill.
 tiers:
 - PROPOSES-WRITES
 - HUMAN-APPROVAL

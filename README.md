@@ -134,7 +134,7 @@ Ordered by when you need it, not alphabetically.
   Guidance for authoring skills — structure, progressive disclosure, bundled resources. Listed because contributors to this index need it.
 - **[stripe-docs](skills/stripe-docs/README.md)** — Third party  
   `GRADED` `READ-ONLY`  
-  Use when the user or agent needs to read, search, or look up Stripe documentation or API reference. Prefer this over a plain web fetch for any docs.stripe.com content. Use to fetch gated documentation.
+  Use when the user or agent needs to read, search, or look up Stripe documentation or API reference. Prefer this over a plain web fetch for any page of Stripe's documentation site. Use to fetch gated documentation.
 - **[WooCommerce Abilities API implement](skills/wc-abilities-api-implement/README.md)** — Third party  
   `GRADED` `READ-ONLY`  
   WooCommerce's developer skill for registering WordPress Abilities API capabilities in a WooCommerce extension. For developers building store integrations, not for running a store's books.
@@ -186,7 +186,7 @@ Ordered by when you need it, not alphabetically.
   Foundation patterns for the HubSpot CLI — JSONL piping, batch read, pagination, dry-run/digest/confirm for destructive ops, and the CLI's history command for recovery. Every other skill builds on this one.
 - **[crm-data-quality](skills/hs-crm-data-quality/README.md)** — Third party  
   `GRADED` `PROPOSES-WRITES` `HUMAN-APPROVAL` `EVIDENCE-GATED`  
-  Find incomplete records, normalize field values in bulk, dedupe with the CLI's merge command, and audit custom properties. Builds on `bulk- operations` for JSONL piping and dry-run/digest/confirm.
+  Find incomplete records, normalize field values in bulk, dedupe with the CLI's merge command, and audit custom properties. Builds on hs-bulk-operations for JSONL piping and dry-run/digest/confirm.
 - **[crm-lookup](skills/hs-crm-lookup/README.md)** — Third party  
   `GRADED` `READ-ONLY` `EVIDENCE-GATED`  
   Find a specific CRM record by ID, email, domain, or name fragment, and traverse associations for the full account picture.
@@ -245,7 +245,7 @@ Ordered by when you need it, not alphabetically.
   Build the product catalog, assemble quotes (line items + associations to deals), and track invoices and subscriptions through to revenue.
 - **[HubSpot Sales plugin](skills/hubspot-sales-plugin/README.md)** — Third party  
   `GRADED` `WRITES-DIRECT`  
-  HubSpot's official Claude plugin on its hosted MCP server (mcp.hubspot.com): contact lookup, call prep, daily brief, follow-up drafting, call logging, contact import and pipeline overview.
+  HubSpot's official Claude plugin on HubSpot's own hosted MCP server: contact lookup, call prep, daily brief, follow-up drafting, call logging, contact import and pipeline overview.
 - **[Mercury cash reconciliation](skills/mercury-cash-reconciliation/README.md)** — Third party  
   `GRADED` `PROPOSES-WRITES` `HUMAN-APPROVAL`  
   Mercury's own skill for the bank side of a cash GL reconciliation: pulls an account's period activity from Mercury and lays it out for a reconciliation workbook. The repository has no licence file.
@@ -269,7 +269,7 @@ Ordered by when you need it, not alphabetically.
   Intuit's official MCP server for QuickBooks Online: 145 tools to get, search, create, update and delete 29 entity types (invoices, bills, bill payments, payments, journal entries, transfers and more) plus 11 financial reports.
 - **[Square MCP Server](skills/square-mcp-server/README.md)** — Third party  
   `GRADED` `WRITES-DIRECT` `MOVES-MONEY`  
-  Square's official MCP server (beta), generated from Square's API: payments, refunds, orders, invoices, catalog, inventory, customers, disputes and more. Square recommends its hosted server at mcp.squareup.com/mcp with OAuth sign-in.
+  Square's official MCP server (beta), generated from Square's API: payments, refunds, orders, invoices, catalog, inventory, customers, disputes and more. Square recommends its own hosted server, with OAuth sign-in.
 - **[stripe-best-practices](skills/stripe-best-practices/README.md)** — Third party  
   `GRADED` `READ-ONLY` `EVIDENCE-GATED`  
   Stripe's integration guide: Checkout Sessions vs PaymentIntents, Connect, billing and subscriptions, Stripe Tax registrations, Treasury financial accounts, deprecated-API migration and key handling. Routes each question to a Stripe-hosted reference file before any code is written.
@@ -436,7 +436,7 @@ Ordered by when you need it, not alphabetically.
   Gusto's own skill projecting upcoming payroll cash needs from past payrolls, the general ledger and the pay schedule, split into wages, taxes, benefits and bank debits.
 - **[customer-retention](skills/hs-customer-retention/README.md)** — Third party  
   `GRADED` `PROPOSES-WRITES` `HUMAN-APPROVAL` `EVIDENCE-GATED`  
-  Identify inactive/at-risk customers via CRM filters and create follow-up tasks at scale. Builds on `bulk-operations`; defers activity-creation specifics to `sales-execution`.
+  Identify inactive/at-risk customers via CRM filters and create follow-up tasks at scale. Builds on hs-bulk-operations; defers activity-creation specifics to the sales-execution skill.
 - **[Metronome billing](skills/metronome/README.md)** — Third party  
   `GRADED` `READ-ONLY` `EVIDENCE-GATED`  
   Usage-based billing through Stripe's official toolkit. Where revenue is metered rather than invoiced, this is upstream of every revenue number.

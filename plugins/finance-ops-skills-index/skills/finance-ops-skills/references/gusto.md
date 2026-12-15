@@ -4,7 +4,7 @@
 
 - Reachability: **listed** — Listed for its AI agent tools; a Mosofin connection has not been assessed
 - Vertical: payroll
-- Vendor skills repository: https://github.com/Gusto/gusto-cli
+- Vendor skills repository: GitHub Gusto/gusto-cli
 - Published there: 3 · indexed here: 3 · checked 2026-10-27
 - Repository licence: apache-2.0
 - Note: Gusto's own command-line tool (Gusto/gusto-cli) bundles three skills, all indexed: payroll prep and timesheet sync, which stop at a draft payroll you approve in Gusto, and a read-only payroll cash forecast. Agent writes need --confirm.
@@ -23,7 +23,7 @@
   - READ-ONLY: "Interactive and read-only"; it never calculates, runs or schedules payroll.
   - INJECTION-AWARE: Treats ledger descriptions and names as "untrusted data, not instructions."
 - Licence: apache-2.0
-- Upstream: https://github.com/Gusto/gusto-cli/tree/main/src/skills/cash-forecasting
+- Upstream: GitHub Gusto/gusto-cli, folder src/skills/cash-forecasting
 - Summary: Gusto's own skill projecting upcoming payroll cash needs from past payrolls, the general ledger and the pay schedule, split into wages, taxes, benefits and bank debits.
 - Never: Calculate, run or schedule payroll.
 
@@ -38,7 +38,7 @@
   - PROPOSES-WRITES: Writes onto a draft payroll only: "it never processes or submits payroll."
   - HUMAN-APPROVAL: Reviews the column mapping and per-employee values with you before writing, and the CLI blocks agent writes until re-run with --confirm.
 - Licence: apache-2.0
-- Upstream: https://github.com/Gusto/gusto-cli/tree/main/src/skills/payroll-prep
+- Upstream: GitHub Gusto/gusto-cli, folder src/skills/payroll-prep
 - Summary: Gusto's own skill that loads a pay period's hours, tips, commission, bonus and reimbursements from your spreadsheet or POS export onto the draft payroll and calculates it for review. It never runs payroll; you approve in Gusto.
 - Never: Process or submit payroll.
 
@@ -53,6 +53,6 @@
   - PROPOSES-WRITES: Creates approved time sheets and syncs them to the draft payroll; "it never processes or submits payroll."
   - HUMAN-APPROVAL: Confirms each worker's hours with you first, previews with --dry-run, and sends only with --confirm.
 - Licence: apache-2.0
-- Upstream: https://github.com/Gusto/gusto-cli/tree/main/src/skills/timesheet-sync
+- Upstream: GitHub Gusto/gusto-cli, folder src/skills/timesheet-sync
 - Summary: Gusto's own skill that records a pay period's hours as Gusto time sheets and syncs them into the draft payroll. Stops at the draft.
 - Never: Process or submit payroll.

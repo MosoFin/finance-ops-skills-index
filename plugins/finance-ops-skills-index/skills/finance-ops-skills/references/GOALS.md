@@ -9,65 +9,65 @@ Catalog as of 2026-10-27. Each goal is broken into steps; each step lists the in
 Asked as: "close September" · "run my month-end close" · "get the books ready for the board"
 
 1. **Track the close** — Generate the period's checklist and see what is open, blocked or done.
-   - `month-end-close-checklist` — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream https://github.com/MosoFin/mosofin-finance-skills/tree/main/skills/month-end-close-checklist
-   - `fs-month-end-closer` — runs on: any · by Anthropic · PROPOSES-WRITES · grade current · public — upstream https://github.com/anthropics/financial-services/tree/main/plugins/agent-plugins/month-end-closer
-   - `close` — runs on: any · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
-   - `netsuite-suiteskills-finance` — runs on: netsuite · by Oracle NetSuite — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream https://github.com/oracle/netsuite-suitecloud-sdk/tree/master/packages/ai-plugins/common/skills/suiteskills/netsuite-suiteskills-finance
+   - **month-end-close-checklist** — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream: GitHub MosoFin/mosofin-finance-skills, folder skills/month-end-close-checklist
+   - **fs-month-end-closer** — runs on: any · by Anthropic · PROPOSES-WRITES · grade current · public — upstream: GitHub anthropics/financial-services, folder plugins/agent-plugins/month-end-closer
+   - **close** — runs on: any · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
+   - **netsuite-suiteskills-finance** — runs on: netsuite · by Oracle NetSuite — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream: GitHub oracle/netsuite-suitecloud-sdk, branch master, folder packages/ai-plugins/common/skills/suiteskills/netsuite-suiteskills-finance
 2. **Clean up uncategorized and miscoded transactions** — Clear suspense and uncategorized buckets before anything is reconciled.
-   - `categorize-transactions` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · PROPOSES-WRITES · grade current · Mosofin workspace only — not public
-   - `gl-coding-assistant` — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream https://github.com/MosoFin/mosofin-finance-skills/tree/main/skills/gl-coding-assistant
-   - `mercury-autocategorize-transactions` — runs on: mercury · by Mercury — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream https://github.com/MercuryTechnologies/mercury-skills/tree/main/skills/mercury-autocategorize-transactions
+   - **categorize-transactions** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · PROPOSES-WRITES · grade current · Mosofin workspace only — not public
+   - **gl-coding-assistant** — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream: GitHub MosoFin/mosofin-finance-skills, folder skills/gl-coding-assistant
+   - **mercury-autocategorize-transactions** — runs on: mercury · by Mercury — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream: GitHub MercuryTechnologies/mercury-skills, folder skills/mercury-autocategorize-transactions
 3. **Reconcile every bank and card account** — Tie each cash and card account to its statement for the period.
-   - `bank-reconciliation` — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream https://github.com/MosoFin/mosofin-finance-skills/tree/main/skills/bank-reconciliation
-   - `bank-rec` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · PROPOSES-WRITES · grade current · Mosofin workspace only — not public
+   - **bank-reconciliation** — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream: GitHub MosoFin/mosofin-finance-skills, folder skills/bank-reconciliation
+   - **bank-rec** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · PROPOSES-WRITES · grade current · Mosofin workspace only — not public
 4. **Review receivables and payables** — Walk A/R and A/P aging for stale, duplicate and credit-balance items.
-   - `ar-aging-and-collections` — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream https://github.com/MosoFin/mosofin-finance-skills/tree/main/skills/ar-aging-and-collections
-   - `aging-review` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
-   - `duplicate-invoice-detection` — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream https://github.com/MosoFin/mosofin-finance-skills/tree/main/skills/duplicate-invoice-detection
+   - **ar-aging-and-collections** — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream: GitHub MosoFin/mosofin-finance-skills, folder skills/ar-aging-and-collections
+   - **aging-review** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
+   - **duplicate-invoice-detection** — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream: GitHub MosoFin/mosofin-finance-skills, folder skills/duplicate-invoice-detection
 5. **Book accruals and adjusting entries** — Move expenses and revenue into the period they belong to.
-   - `accruals` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · PROPOSES-WRITES · grade current · Mosofin workspace only — not public
-   - `journal-entry-builder` — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream https://github.com/MosoFin/mosofin-finance-skills/tree/main/skills/journal-entry-builder
+   - **accruals** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · PROPOSES-WRITES · grade current · Mosofin workspace only — not public
+   - **journal-entry-builder** — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream: GitHub MosoFin/mosofin-finance-skills, folder skills/journal-entry-builder
 6. **Review what was posted** — A skeptical second pass over the period's entries and balances.
-   - `je-review` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
-   - `fs-gl-reconciler` — runs on: any · by Anthropic · READ-ONLY · grade current · public — upstream https://github.com/anthropics/financial-services/tree/main/plugins/agent-plugins/gl-reconciler
-   - `tie-out` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
-   - `flux` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
-   - `netsuite-finance-analyst` — runs on: netsuite · by Oracle NetSuite — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream https://github.com/oracle/netsuite-suitecloud-sdk/tree/master/packages/agent-skills/netsuite-finance-analyst
+   - **je-review** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
+   - **fs-gl-reconciler** — runs on: any · by Anthropic · READ-ONLY · grade current · public — upstream: GitHub anthropics/financial-services, folder plugins/agent-plugins/gl-reconciler
+   - **tie-out** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
+   - **flux** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
+   - **netsuite-finance-analyst** — runs on: netsuite · by Oracle NetSuite — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream: GitHub oracle/netsuite-suitecloud-sdk, branch master, folder packages/agent-skills/netsuite-finance-analyst
 7. **Produce the statements** — Balance sheet, income statement and cash flow with comparatives.
-   - `financial-statement-builder` — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream https://github.com/MosoFin/mosofin-finance-skills/tree/main/skills/financial-statement-builder
-   - `board-pack` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
+   - **financial-statement-builder** — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream: GitHub MosoFin/mosofin-finance-skills, folder skills/financial-statement-builder
+   - **board-pack** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
 
 ## bank-reconciliation: Reconcile a bank or credit-card account
 
 Asked as: "reconcile my bank account" · "my bank balance doesn't match the books" · "reconcile the Amex for August"
 
 1. **Get the statement into a readable form** — Extract statement lines from a PDF when there is no bank feed.
-   - `pdf` — runs on: pdf · by Anthropic · READ-ONLY · grade current · public — upstream https://github.com/anthropics/skills/tree/main/skills/pdf
+   - **pdf** — runs on: pdf · by Anthropic · READ-ONLY · grade current · public — upstream: GitHub anthropics/skills, folder skills/pdf
 2. **Match statement lines to the ledger** — Match, list what is unmatched on each side, and prove the reconciled balance.
-   - `bank-reconciliation` — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream https://github.com/MosoFin/mosofin-finance-skills/tree/main/skills/bank-reconciliation
-   - `bank-rec` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · PROPOSES-WRITES · grade current · Mosofin workspace only — not public
-   - `mercury-cash-reconciliation` — runs on: mercury · by Mercury — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream https://github.com/MercuryTechnologies/mercury-skills/tree/main/skills/mercury-cash-reconciliation
+   - **bank-reconciliation** — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream: GitHub MosoFin/mosofin-finance-skills, folder skills/bank-reconciliation
+   - **bank-rec** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · PROPOSES-WRITES · grade current · Mosofin workspace only — not public
+   - **mercury-cash-reconciliation** — runs on: mercury · by Mercury — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream: GitHub MercuryTechnologies/mercury-skills, folder skills/mercury-cash-reconciliation
 3. **Fix what does not match** — Draft the correcting entries for review before anything is posted.
-   - `journal-entry-builder` — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream https://github.com/MosoFin/mosofin-finance-skills/tree/main/skills/journal-entry-builder
+   - **journal-entry-builder** — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream: GitHub MosoFin/mosofin-finance-skills, folder skills/journal-entry-builder
 
 ## processor-payouts: Reconcile Stripe, PayPal or Shopify payouts to the books
 
 Asked as: "reconcile Stripe payouts" · "my Shopify deposits don't match sales" · "book PayPal fees correctly"
 
 1. **Understand how the processor reports money** — Learn which object holds gross, fees, refunds and the net payout, before matching anything.
-   - `stripe-best-practices` — runs on: stripe · by Stripe — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/stripe/ai/tree/main/providers/claude/plugin/skills/stripe-best-practices
-   - `stripe-docs` — runs on: stripe · by Stripe — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/stripe/ai/tree/main/providers/claude/plugin/skills/stripe-docs
-   - `paypal-best-practices` — runs on: paypal · by PayPal — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/paypal/AI-Toolkit/tree/main/skills/paypal-best-practices
-   - `shopify` — runs on: shopify · by Shopify — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream https://github.com/Shopify/Shopify-AI-Toolkit/tree/main/skills/shopify
+   - **stripe-best-practices** — runs on: stripe · by Stripe — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub stripe/ai, folder providers/claude/plugin/skills/stripe-best-practices
+   - **stripe-docs** — runs on: stripe · by Stripe — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub stripe/ai, folder providers/claude/plugin/skills/stripe-docs
+   - **paypal-best-practices** — runs on: paypal · by PayPal — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub paypal/AI-Toolkit, folder skills/paypal-best-practices
+   - **shopify** — runs on: shopify · by Shopify — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream: GitHub Shopify/Shopify-AI-Toolkit, folder skills/shopify
 2. **Match payouts to bank deposits** — Tie each net payout to the deposit that landed in the bank.
-   - `bank-reconciliation` — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream https://github.com/MosoFin/mosofin-finance-skills/tree/main/skills/bank-reconciliation
-   - `bank-rec` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · PROPOSES-WRITES · grade current · Mosofin workspace only — not public
+   - **bank-reconciliation** — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream: GitHub MosoFin/mosofin-finance-skills, folder skills/bank-reconciliation
+   - **bank-rec** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · PROPOSES-WRITES · grade current · Mosofin workspace only — not public
 3. **Gross up sales and book fees** — Record gross sales, processor fees and refunds rather than the net deposit.
-   - `journal-entry-builder` — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream https://github.com/MosoFin/mosofin-finance-skills/tree/main/skills/journal-entry-builder
+   - **journal-entry-builder** — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream: GitHub MosoFin/mosofin-finance-skills, folder skills/journal-entry-builder
 4. **Reach store data on other platforms** — Orders and payouts from stores without a vendor skill.
-   - `amz-finance-month-end-closer` — runs on: amazon-sp · by Amazon — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/amzn/selling-partner-agentic-toolkit/tree/main/skills/finance-month-end-closer
-   - `woocommerce-for-claude` — runs on: woocommerce · by WooCommerce — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/woocommerce/woocommerce-claude/tree/trunk
-   - `square-mcp-server` — runs on: square · by Square — the platform vendor's own · MOVES-MONEY · grade current · public — upstream https://github.com/square/square-mcp-server/tree/main
+   - **amz-finance-month-end-closer** — runs on: amazon-sp · by Amazon — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub amzn/selling-partner-agentic-toolkit, folder skills/finance-month-end-closer
+   - **woocommerce-for-claude** — runs on: woocommerce · by WooCommerce — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub woocommerce/woocommerce-claude, branch trunk
+   - **square-mcp-server** — runs on: square · by Square — the platform vendor's own · MOVES-MONEY · grade current · public — upstream: GitHub square/square-mcp-server
    - Gap: No official skill or MCP server reaches BigCommerce store data; Mosofin's gateway connects it (docs.mosofin.com).
 
 ## ad-spend: Check what ad spend is returning
@@ -75,56 +75,56 @@ Asked as: "reconcile Stripe payouts" · "my Shopify deposits don't match sales" 
 Asked as: "are my Google ads paying off" · "how much did we spend on ads last month" · "what's my return on ad spend"
 
 1. **Pull spend and results** — Read campaign spend, clicks and conversions from the ad platform.
-   - `google-ads-mcp` — runs on: google-ads · by Google — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/googleads/google-ads-mcp/tree/main
+   - **google-ads-mcp** — runs on: google-ads · by Google — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub googleads/google-ads-mcp
    - Gap: No official, trackable Meta Ads or TikTok Ads server is indexed yet; Meta's official server is hosted only.
 2. **Tie spend to the books** — Compare ad spend against what was billed and booked to the advertising account.
-   - `budget-vs-actuals` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
-   - `flux` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
+   - **budget-vs-actuals** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
+   - **flux** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
 3. **Tie spend to sales** — Set spend against the orders it drove on the store.
-   - `amz-seller-analytics` — runs on: amazon-sp · by Amazon — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/amzn/selling-partner-agentic-toolkit/tree/main/skills/seller-analytics
-   - `woocommerce-for-claude` — runs on: woocommerce · by WooCommerce — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/woocommerce/woocommerce-claude/tree/trunk
+   - **amz-seller-analytics** — runs on: amazon-sp · by Amazon — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub amzn/selling-partner-agentic-toolkit, folder skills/seller-analytics
+   - **woocommerce-for-claude** — runs on: woocommerce · by WooCommerce — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub woocommerce/woocommerce-claude, branch trunk
 
 ## categorize-transactions: Catch up on bookkeeping and categorize transactions
 
 Asked as: "categorize my transactions" · "clean up uncategorized expenses" · "I'm three months behind on bookkeeping"
 
 1. **Settle the chart of accounts first** — Give every account one purpose so each transaction has one right home.
-   - `grill-my-coa` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
+   - **grill-my-coa** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
 2. **Categorize** — Propose an account for each transaction, grounded in the entity's own history and rules.
-   - `categorize-transactions` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · PROPOSES-WRITES · grade current · Mosofin workspace only — not public
-   - `gl-coding-assistant` — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream https://github.com/MosoFin/mosofin-finance-skills/tree/main/skills/gl-coding-assistant
-   - `mercury-autocategorize-transactions` — runs on: mercury · by Mercury — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream https://github.com/MercuryTechnologies/mercury-skills/tree/main/skills/mercury-autocategorize-transactions
+   - **categorize-transactions** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · PROPOSES-WRITES · grade current · Mosofin workspace only — not public
+   - **gl-coding-assistant** — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream: GitHub MosoFin/mosofin-finance-skills, folder skills/gl-coding-assistant
+   - **mercury-autocategorize-transactions** — runs on: mercury · by Mercury — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream: GitHub MercuryTechnologies/mercury-skills, folder skills/mercury-autocategorize-transactions
 3. **Review the result** — Check what was coded this period for unusual pairings and round numbers.
-   - `je-review` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
+   - **je-review** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
 
 ## collect-receivables: Collect overdue invoices
 
 Asked as: "chase overdue invoices" · "who owes me money" · "reduce my DSO"
 
 1. **Build the aging** — See who owes what, how late, and which balances are disputed or duplicated.
-   - `ar-aging-and-collections` — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream https://github.com/MosoFin/mosofin-finance-skills/tree/main/skills/ar-aging-and-collections
-   - `aging-review` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
+   - **ar-aging-and-collections** — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream: GitHub MosoFin/mosofin-finance-skills, folder skills/ar-aging-and-collections
+   - **aging-review** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
 2. **Send reminders** — Remind customers with tone matched to how late they are. Check what it sends and when before using it.
-   - `qb-chase-overdue-invoices` — runs on: quickbooks · by Intuit — the platform vendor's own · SENDS-EXTERNALLY · grade current · public — upstream https://github.com/intuit/quickbooks-claude-plugin/tree/main/skills/chase-overdue-invoices
+   - **qb-chase-overdue-invoices** — runs on: quickbooks · by Intuit — the platform vendor's own · SENDS-EXTERNALLY · grade current · public — upstream: GitHub intuit/quickbooks-claude-plugin, folder skills/chase-overdue-invoices
 3. **Follow up from the inbox** — Find customer replies and promises to pay in email.
-   - `gws-gmail-triage` — runs on: gmail · by Google — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/googleworkspace/cli/tree/main/skills/gws-gmail-triage
+   - **gws-gmail-triage** — runs on: gmail · by Google — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub googleworkspace/cli, folder skills/gws-gmail-triage
 
 ## pay-bills: Process and review bills before paying them
 
 Asked as: "process vendor invoices" · "make sure we're not paying a bill twice" · "AP review before the payment run"
 
 1. **Capture invoices** — Pull vendor, amount, dates and lines out of invoice PDFs and validate them against the vendor master.
-   - `invoice-data-extractor` — runs on: quickbooks, pdf · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream https://github.com/MosoFin/mosofin-finance-skills/tree/main/skills/invoice-data-extractor
-   - `pdf` — runs on: pdf · by Anthropic · READ-ONLY · grade current · public — upstream https://github.com/anthropics/skills/tree/main/skills/pdf
+   - **invoice-data-extractor** — runs on: quickbooks, pdf · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream: GitHub MosoFin/mosofin-finance-skills, folder skills/invoice-data-extractor
+   - **pdf** — runs on: pdf · by Anthropic · READ-ONLY · grade current · public — upstream: GitHub anthropics/skills, folder skills/pdf
 2. **Code them** — Assign GL accounts and tax codes grounded in how this vendor was coded before.
-   - `gl-coding-assistant` — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream https://github.com/MosoFin/mosofin-finance-skills/tree/main/skills/gl-coding-assistant
+   - **gl-coding-assistant** — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream: GitHub MosoFin/mosofin-finance-skills, folder skills/gl-coding-assistant
 3. **Check before paying** — Catch duplicates and invoices that do not match their purchase order and receipt.
-   - `duplicate-invoice-detection` — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream https://github.com/MosoFin/mosofin-finance-skills/tree/main/skills/duplicate-invoice-detection
-   - `three-way-match` — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream https://github.com/MosoFin/mosofin-finance-skills/tree/main/skills/three-way-match
-   - `ramp-manage-bills` — runs on: ramp · by Ramp — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/ramp-public/skills/tree/main/skills/ramp-manage-bills
+   - **duplicate-invoice-detection** — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream: GitHub MosoFin/mosofin-finance-skills, folder skills/duplicate-invoice-detection
+   - **three-way-match** — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream: GitHub MosoFin/mosofin-finance-skills, folder skills/three-way-match
+   - **ramp-manage-bills** — runs on: ramp · by Ramp — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub ramp-public/skills, folder skills/ramp-manage-bills
 4. **Pay** — Send the payment. This moves real money — confirm every transfer.
-   - `stripe-pay` — runs on: stripe · by Stripe — the platform vendor's own · MOVES-MONEY · grade current · public — upstream https://github.com/stripe/ai/tree/main/providers/claude/plugin/skills/stripe-pay
-   - `stripe-directory` — runs on: stripe · by Stripe — the platform vendor's own · MOVES-MONEY · grade current · public — upstream https://github.com/stripe/ai/tree/main/providers/claude/plugin/skills/stripe-directory
+   - **stripe-pay** — runs on: stripe · by Stripe — the platform vendor's own · MOVES-MONEY · grade current · public — upstream: GitHub stripe/ai, folder providers/claude/plugin/skills/stripe-pay
+   - **stripe-directory** — runs on: stripe · by Stripe — the platform vendor's own · MOVES-MONEY · grade current · public — upstream: GitHub stripe/ai, folder providers/claude/plugin/skills/stripe-directory
    - Gap: No indexed skill pays bills through QuickBooks, Bill.com or a bank.
 
 ## expenses: Process expense reports and receipts
@@ -132,97 +132,97 @@ Asked as: "process vendor invoices" · "make sure we're not paying a bill twice"
 Asked as: "process expense reports" · "match receipts to card transactions" · "code employee expenses"
 
 1. **Capture receipts** — Turn receipts into structured records.
-   - `receipts` — runs on: pdf, images · by Anthropic · READ-ONLY · grade current · public — upstream https://github.com/anthropics/claude-plugins-official/tree/main/plugins/receipts/skills/receipts
-   - `pdf` — runs on: pdf · by Anthropic · READ-ONLY · grade current · public — upstream https://github.com/anthropics/skills/tree/main/skills/pdf
-   - `ramp-complete-expenses` — runs on: ramp · by Ramp — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream https://github.com/ramp-public/skills/tree/main/skills/ramp-complete-expenses
+   - **receipts** — runs on: pdf, images · by Anthropic · READ-ONLY · grade current · public — upstream: GitHub anthropics/claude-plugins-official, folder plugins/receipts/skills/receipts
+   - **pdf** — runs on: pdf · by Anthropic · READ-ONLY · grade current · public — upstream: GitHub anthropics/skills, folder skills/pdf
+   - **ramp-complete-expenses** — runs on: ramp · by Ramp — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream: GitHub ramp-public/skills, folder skills/ramp-complete-expenses
 2. **Process the report** — Code claims, match them to posted card transactions, and check reimbursement and clearing balances.
-   - `expense-report-processor` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream https://github.com/MosoFin/mosofin-finance-skills/tree/main/skills/expense-report-processor
-   - `gl-coding-assistant` — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream https://github.com/MosoFin/mosofin-finance-skills/tree/main/skills/gl-coding-assistant
-   - `ramp-complete-expenses` — runs on: ramp · by Ramp — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream https://github.com/ramp-public/skills/tree/main/skills/ramp-complete-expenses
+   - **expense-report-processor** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream: GitHub MosoFin/mosofin-finance-skills, folder skills/expense-report-processor
+   - **gl-coding-assistant** — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream: GitHub MosoFin/mosofin-finance-skills, folder skills/gl-coding-assistant
+   - **ramp-complete-expenses** — runs on: ramp · by Ramp — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream: GitHub ramp-public/skills, folder skills/ramp-complete-expenses
 
 ## accruals-and-adjustments: Book accruals and journal entries
 
 Asked as: "book month-end accruals" · "amortize prepaid insurance" · "write a journal entry for this"
 
 1. **Work out what to accrue** — Recurring accruals, reversals, prepaid amortization and deferrals for the period.
-   - `accruals` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · PROPOSES-WRITES · grade current · Mosofin workspace only — not public
+   - **accruals** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · PROPOSES-WRITES · grade current · Mosofin workspace only — not public
 2. **Build the entry** — Construct and validate the entry against the real chart of accounts before it is posted.
-   - `journal-entry-builder` — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream https://github.com/MosoFin/mosofin-finance-skills/tree/main/skills/journal-entry-builder
-   - `mercury-journal-entry-prep` — runs on: mercury · by Mercury — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream https://github.com/MercuryTechnologies/mercury-skills/tree/main/skills/mercury-journal-entry-prep
+   - **journal-entry-builder** — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream: GitHub MosoFin/mosofin-finance-skills, folder skills/journal-entry-builder
+   - **mercury-journal-entry-prep** — runs on: mercury · by Mercury — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream: GitHub MercuryTechnologies/mercury-skills, folder skills/mercury-journal-entry-prep
 3. **Review it** — Second pass over what was posted.
-   - `je-review` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
+   - **je-review** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
 
 ## financial-statements: Produce financial statements or a board pack
 
 Asked as: "build a P&L and balance sheet" · "prepare the board pack" · "explain the numbers to my client"
 
 1. **Make sure the balances tie** — Tie every balance-sheet account to a source before anything is published.
-   - `tie-out` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
+   - **tie-out** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
 2. **Build the statements** — Balance sheet, income statement and cash flow with comparatives.
-   - `financial-statement-builder` — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream https://github.com/MosoFin/mosofin-finance-skills/tree/main/skills/financial-statement-builder
+   - **financial-statement-builder** — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream: GitHub MosoFin/mosofin-finance-skills, folder skills/financial-statement-builder
 3. **Explain the movements** — Variance commentary that names its driver.
-   - `flux` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
-   - `budget-vs-actuals` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
+   - **flux** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
+   - **budget-vs-actuals** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
 4. **Package it** — Assemble into the format the reader wants.
-   - `board-pack` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
-   - `dashboard` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
-   - `xlsx` — runs on: excel · by Anthropic · READ-ONLY · grade current · public — upstream https://github.com/anthropics/skills/tree/main/skills/xlsx
-   - `pptx` — runs on: powerpoint · by Anthropic · READ-ONLY · grade current · public — upstream https://github.com/anthropics/skills/tree/main/skills/pptx
-   - `docx` — runs on: word · by Anthropic · READ-ONLY · grade current · public — upstream https://github.com/anthropics/skills/tree/main/skills/docx
+   - **board-pack** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
+   - **dashboard** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
+   - **xlsx** — runs on: excel · by Anthropic · READ-ONLY · grade current · public — upstream: GitHub anthropics/skills, folder skills/xlsx
+   - **pptx** — runs on: powerpoint · by Anthropic · READ-ONLY · grade current · public — upstream: GitHub anthropics/skills, folder skills/pptx
+   - **docx** — runs on: word · by Anthropic · READ-ONLY · grade current · public — upstream: GitHub anthropics/skills, folder skills/docx
 5. **Say it plainly** — Translate the result for a non-accountant.
-   - `explain-to-client` — runs on: any · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
+   - **explain-to-client** — runs on: any · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
 
 ## budget-vs-actuals: Compare actuals to budget and explain variances
 
 Asked as: "budget vs actuals" · "why are expenses up this month" · "variance analysis"
 
 1. **Get the budget** — Read the budget from wherever it is kept.
-   - `gws-sheets-read` — runs on: google-sheets · by Google — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/googleworkspace/cli/tree/main/skills/gws-sheets-read
-   - `xlsx` — runs on: excel · by Anthropic · READ-ONLY · grade current · public — upstream https://github.com/anthropics/skills/tree/main/skills/xlsx
+   - **gws-sheets-read** — runs on: google-sheets · by Google — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub googleworkspace/cli, folder skills/gws-sheets-read
+   - **xlsx** — runs on: excel · by Anthropic · READ-ONLY · grade current · public — upstream: GitHub anthropics/skills, folder skills/xlsx
 2. **Compare and explain** — Variance table with timing separated from true variance, and commentary.
-   - `budget-vs-actuals` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
-   - `flux` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
-   - `expensify-flux-analysis` — runs on: expensify · by Expensify — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/Expensify/expensify-plugin/tree/main/skills/flux-analysis
-   - `ramp-spend-analysis` — runs on: ramp · by Ramp — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/ramp-public/skills/tree/main/skills/ramp-spend-analysis
+   - **budget-vs-actuals** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
+   - **flux** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
+   - **expensify-flux-analysis** — runs on: expensify · by Expensify — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub Expensify/expensify-plugin, folder skills/flux-analysis
+   - **ramp-spend-analysis** — runs on: ramp · by Ramp — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub ramp-public/skills, folder skills/ramp-spend-analysis
 
 ## cash-forecast: Forecast cash
 
 Asked as: "13-week cash flow" · "will we run out of cash" · "build a forecast"
 
 1. **Project cash** — Week-by-week cash from open A/R, A/P, recurring items and bank balances.
-   - `cash-flow` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
-   - `gusto-cash-forecasting` — runs on: gusto · by Gusto — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/Gusto/gusto-cli/tree/main/src/skills/cash-forecasting
+   - **cash-flow** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
+   - **gusto-cash-forecasting** — runs on: gusto · by Gusto — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub Gusto/gusto-cli, folder src/skills/cash-forecasting
 2. **Forecast the P&L** — Rolling forecast where every line names its driver.
-   - `forecast` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
+   - **forecast** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
 3. **Look at financing if cash runs short** — QuickBooks Capital loan and credit options.
-   - `qb-lending` — runs on: quickbooks · by Intuit — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/intuit/quickbooks-claude-plugin/tree/main/skills/lending
+   - **qb-lending** — runs on: quickbooks · by Intuit — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub intuit/quickbooks-claude-plugin, folder skills/lending
 
 ## business-health: Check how the business is doing
 
 Asked as: "how is my business doing" · "compare us to our industry" · "give me a dashboard"
 
 1. **Health briefing** — Summary across the main reports.
-   - `qb-business-health-check` — runs on: quickbooks · by Intuit — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/intuit/quickbooks-claude-plugin/tree/main/skills/business-health-check
-   - `dashboard` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
+   - **qb-business-health-check** — runs on: quickbooks · by Intuit — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub intuit/quickbooks-claude-plugin, folder skills/business-health-check
+   - **dashboard** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
 2. **Benchmark** — Compare against industry peers.
-   - `qb-industry-benchmark` — runs on: quickbooks · by Intuit — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/intuit/quickbooks-claude-plugin/tree/main/skills/industry-benchmark
+   - **qb-industry-benchmark** — runs on: quickbooks · by Intuit — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub intuit/quickbooks-claude-plugin, folder skills/industry-benchmark
 
 ## payroll: Run payroll tasks
 
 Asked as: "add a new employee to payroll" · "give someone a raise" · "why did payroll cost go up"
 
 1. **Prepare this period's payroll** — Load hours, tips, commission and bonus onto the draft payroll and calculate it for review. Payroll is approved in the payroll system, never by the skill.
-   - `gusto-payroll-prep` — runs on: gusto · by Gusto — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream https://github.com/Gusto/gusto-cli/tree/main/src/skills/payroll-prep
-   - `gusto-timesheet-sync` — runs on: gusto · by Gusto — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream https://github.com/Gusto/gusto-cli/tree/main/src/skills/timesheet-sync
+   - **gusto-payroll-prep** — runs on: gusto · by Gusto — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream: GitHub Gusto/gusto-cli, folder src/skills/payroll-prep
+   - **gusto-timesheet-sync** — runs on: gusto · by Gusto — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream: GitHub Gusto/gusto-cli, folder src/skills/timesheet-sync
 2. **Onboard a new hire** — Set the employee up in payroll from their offer details.
-   - `qb-payroll-employee-onboarding` — runs on: quickbooks · by Intuit — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream https://github.com/intuit/quickbooks-claude-plugin/tree/main/skills/payroll-employee-onboarding
+   - **qb-payroll-employee-onboarding** — runs on: quickbooks · by Intuit — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream: GitHub intuit/quickbooks-claude-plugin, folder skills/payroll-employee-onboarding
 3. **Change pay** — View or change base pay.
-   - `qb-set-base-pay` — runs on: quickbooks · by Intuit — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream https://github.com/intuit/quickbooks-claude-plugin/tree/main/skills/set-base-pay
+   - **qb-set-base-pay** — runs on: quickbooks · by Intuit — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream: GitHub intuit/quickbooks-claude-plugin, folder skills/set-base-pay
 4. **Answer payroll questions** — Look up payroll setup and history.
-   - `qb-payroll-help` — runs on: quickbooks · by Intuit — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/intuit/quickbooks-claude-plugin/tree/main/skills/payroll-help
+   - **qb-payroll-help** — runs on: quickbooks · by Intuit — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub intuit/quickbooks-claude-plugin, folder skills/payroll-help
 5. **Analyse payroll cost** — What drove a change in payroll spend.
-   - `qb-analyze-payroll-cost` — runs on: quickbooks · by Intuit — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/intuit/quickbooks-claude-plugin/tree/main/skills/analyze-payroll-cost
-   - `gusto-cash-forecasting` — runs on: gusto · by Gusto — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/Gusto/gusto-cli/tree/main/src/skills/cash-forecasting
+   - **qb-analyze-payroll-cost** — runs on: quickbooks · by Intuit — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub intuit/quickbooks-claude-plugin, folder skills/analyze-payroll-cost
+   - **gusto-cash-forecasting** — runs on: gusto · by Gusto — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub Gusto/gusto-cli, folder src/skills/cash-forecasting
 
 Gap: Payroll skills are indexed for QuickBooks Payroll and Gusto only. ADP, Paychex and Rippling publish none; Deel and Rippling run hosted servers.
 
@@ -231,36 +231,36 @@ Gap: Payroll skills are indexed for QuickBooks Payroll and Gusto only. ADP, Payc
 Asked as: "turn this email into an invoice" · "create a quote" · "set up subscriptions billing"
 
 1. **Quote or invoice from a request** — Turn a customer's email or a deal into an estimate, quote or invoice for review.
-   - `qb-email-to-estimate-invoice` — runs on: quickbooks · by Intuit — the platform vendor's own · SENDS-EXTERNALLY · grade current · public — upstream https://github.com/intuit/quickbooks-claude-plugin/tree/main/skills/email-to-estimate-invoice
-   - `hs-quote-to-cash` — runs on: hubspot · by HubSpot — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream https://github.com/HubSpot/agent-cli-skills/tree/main/quote-to-cash
+   - **qb-email-to-estimate-invoice** — runs on: quickbooks · by Intuit — the platform vendor's own · SENDS-EXTERNALLY · grade current · public — upstream: GitHub intuit/quickbooks-claude-plugin, folder skills/email-to-estimate-invoice
+   - **hs-quote-to-cash** — runs on: hubspot · by HubSpot — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream: GitHub HubSpot/agent-cli-skills, folder quote-to-cash
 2. **Bill on usage or subscription** — Metered and subscription billing design.
-   - `metronome` — runs on: stripe · by Stripe — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/stripe/ai/tree/main/providers/claude/plugin/skills/metronome
-   - `stripe-best-practices` — runs on: stripe · by Stripe — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/stripe/ai/tree/main/providers/claude/plugin/skills/stripe-best-practices
+   - **metronome** — runs on: stripe · by Stripe — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub stripe/ai, folder providers/claude/plugin/skills/metronome
+   - **stripe-best-practices** — runs on: stripe · by Stripe — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub stripe/ai, folder providers/claude/plugin/skills/stripe-best-practices
 
 ## new-client-setup: Set up books for a new client or company
 
 Asked as: "onboard a new client" · "set up my chart of accounts" · "connect QuickBooks"
 
 1. **Connect the ledger** — Get the accounting system connected and working.
-   - `qb-setup` — runs on: quickbooks · by Intuit — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/intuit/quickbooks-claude-plugin/tree/main/skills/setup
-   - `qbo-mcp-server` — runs on: quickbooks · by Intuit — the platform vendor's own · WRITES-DIRECT · grade current · public — upstream https://github.com/intuit/quickbooks-online-mcp-server/tree/main
-   - `xero-mcp-server` — runs on: xero · by Xero — the platform vendor's own · WRITES-DIRECT · grade current · public — upstream https://github.com/XeroAPI/xero-mcp-server/tree/main
+   - **qb-setup** — runs on: quickbooks · by Intuit — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub intuit/quickbooks-claude-plugin, folder skills/setup
+   - **qbo-mcp-server** — runs on: quickbooks · by Intuit — the platform vendor's own · WRITES-DIRECT · grade current · public — upstream: GitHub intuit/quickbooks-online-mcp-server
+   - **xero-mcp-server** — runs on: xero · by Xero — the platform vendor's own · WRITES-DIRECT · grade current · public — upstream: GitHub XeroAPI/xero-mcp-server
 2. **Capture how the client works** — Profile, close calendar, materiality and reporting preferences.
-   - `onboard-client` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
+   - **onboard-client** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
 3. **Settle the chart of accounts** — One clear purpose per account before the first close.
-   - `grill-my-coa` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
+   - **grill-my-coa** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
 4. **Set up the document archive** — Where statements, workpapers and client documents live.
-   - `gws-drive` — runs on: google-drive · by Google — the platform vendor's own · WRITES-DIRECT · grade current · public — upstream https://github.com/googleworkspace/cli/tree/main/skills/gws-drive
+   - **gws-drive** — runs on: google-drive · by Google — the platform vendor's own · WRITES-DIRECT · grade current · public — upstream: GitHub googleworkspace/cli, folder skills/gws-drive
 
 ## sales-pipeline: Report on the sales pipeline and customers
 
 Asked as: "pipeline report" · "which customers are at risk" · "clean up the CRM"
 
 1. **Clean the data** — Fix incomplete and duplicate records before reporting on them.
-   - `hs-crm-data-quality` — runs on: hubspot · by HubSpot — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream https://github.com/HubSpot/agent-cli-skills/tree/main/crm-data-quality
-   - `hs-bulk-operations` — runs on: hubspot · by HubSpot — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream https://github.com/HubSpot/agent-cli-skills/tree/main/bulk-operations
+   - **hs-crm-data-quality** — runs on: hubspot · by HubSpot — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream: GitHub HubSpot/agent-cli-skills, folder crm-data-quality
+   - **hs-bulk-operations** — runs on: hubspot · by HubSpot — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream: GitHub HubSpot/agent-cli-skills, folder bulk-operations
 2. **Report** — Pipeline snapshots and win/loss.
-   - `hs-sales-reporting` — runs on: hubspot · by HubSpot — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/HubSpot/agent-cli-skills/tree/main/sales-reporting
-   - `hs-deal-management` — runs on: hubspot · by HubSpot — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream https://github.com/HubSpot/agent-cli-skills/tree/main/deal-management
+   - **hs-sales-reporting** — runs on: hubspot · by HubSpot — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub HubSpot/agent-cli-skills, folder sales-reporting
+   - **hs-deal-management** — runs on: hubspot · by HubSpot — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream: GitHub HubSpot/agent-cli-skills, folder deal-management
 3. **Retain customers** — Find inactive and at-risk customers and set follow-ups.
-   - `hs-customer-retention` — runs on: hubspot · by HubSpot — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream https://github.com/HubSpot/agent-cli-skills/tree/main/customer-retention
+   - **hs-customer-retention** — runs on: hubspot · by HubSpot — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream: GitHub HubSpot/agent-cli-skills, folder customer-retention

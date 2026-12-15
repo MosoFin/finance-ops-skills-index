@@ -4,7 +4,7 @@
 
 - Reachability: **listed** — Listed for its AI agent tools; a Mosofin connection has not been assessed
 - Vertical: spend
-- Vendor skills repository: https://github.com/ramp-public/skills
+- Vendor skills repository: GitHub ramp-public/skills
 - Published there: 29 · indexed here: 5 · checked 2026-10-27
 - Repository licence: mit
 - Note: Ramp publishes 29 agent skills (ramp-public/skills) and a command-line tool. Indexed: spend analysis, spend audit, bill review, expense completion, and the CLI. The skills ask before changing anything; the CLI can approve bills and reimbursements, and can sign in read-only. Travel booking and agent-purchase skills are not indexed.
@@ -22,7 +22,7 @@
 - Trust badges: WRITES-DIRECT
   - WRITES-DIRECT: Commands include bills approve, reimbursements approve, requests approve and transactions edit. A read-only sign-in is available (ramp auth login --read-only).
 - Licence: mit
-- Upstream: https://github.com/ramp-public/ramp-cli/tree/main
+- Upstream: GitHub ramp-public/ramp-cli
 - Summary: Ramp's own command-line tool for its developer API, built for agents: expenses, bills, reimbursements, requests, cards and travel. Can sign in read-only.
 
 ### ramp-complete-expenses
@@ -36,7 +36,7 @@
   - PROPOSES-WRITES: Edits transactions and uploads receipts in Ramp.
   - HUMAN-APPROVAL: "Show the transaction details before editing. Never blind-edit." "For bulk edits or receipt sweeps, present the plan and confirm before executing."
 - Licence: mit
-- Upstream: https://github.com/ramp-public/skills/tree/main/skills/ramp-complete-expenses
+- Upstream: GitHub ramp-public/skills, folder skills/ramp-complete-expenses
 - Summary: Ramp's own skill for fixing expenses that need receipts, memos, accounting categories or attendees, including requested revisions.
 - Never: Upload a receipt without confirming the match.
 
@@ -50,7 +50,7 @@
 - Trust badges: READ-ONLY
   - READ-ONLY: "These are read-only commands. For approvals, use ramp-approval-dashboard."
 - Licence: mit
-- Upstream: https://github.com/ramp-public/skills/tree/main/skills/ramp-manage-bills
+- Upstream: GitHub ramp-public/skills, folder skills/ramp-manage-bills
 - Summary: Ramp's own skill for finding and inspecting vendor bills (draft, submitted, awaiting approval). Approving and paying stay elsewhere.
 - Never: Approve or pay a bill.
 
@@ -65,7 +65,7 @@
   - READ-ONLY: Searches and reads transactions and bills; it changes nothing.
   - EVIDENCE-GATED: "Never treat a search result's bill amount as paid-in-period spend"; paid totals need payment-allocation evidence.
 - Licence: mit
-- Upstream: https://github.com/ramp-public/skills/tree/main/skills/ramp-spend-analysis
+- Upstream: GitHub ramp-public/skills, folder skills/ramp-spend-analysis
 - Summary: Ramp's own skill for spend by vendor, category or team over a date range, with card and bill spend kept separate.
 
 ### ramp-spend-audit
@@ -79,6 +79,6 @@
   - PROPOSES-WRITES: Can change fund limits and locks once approved; it makes no vendor-side changes.
   - HUMAN-APPROVAL: "Start read-only. Do not create, update, lock, unlock, or otherwise change a fund until the customer approves the exact change."
 - Licence: mit
-- Upstream: https://github.com/ramp-public/skills/tree/main/skills/ramp-spend-audit
+- Upstream: GitHub ramp-public/skills, folder skills/ramp-spend-audit
 - Summary: Ramp's own skill for finding duplicate software, fragmented vendor payments, unused funds and oversized limits in Ramp.
 - Never: Cancel a subscription or change anything at a vendor.

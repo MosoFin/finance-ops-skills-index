@@ -4,7 +4,7 @@
 
 - Reachability: **listed** — Listed for its AI agent tools; a Mosofin connection has not been assessed
 - Vertical: accounting
-- Vendor skills repository: https://github.com/zoho/zohobooks-antigravity-plugin
+- Vendor skills repository: GitHub zoho/zohobooks-antigravity-plugin
 - Published there: 17 · indexed here: 1 · checked 2026-10-27
 - Repository licence: proprietary
 - Note: Zoho publishes its own Zoho Books plugin, built for Google Antigravity rather than Claude; it is indexed because it shows what the hosted server can do. In Claude, connect Zoho's hosted Books server directly. The plugin confirms every create, update, email and match with you first.
@@ -23,5 +23,5 @@
   - PROPOSES-WRITES: Creates invoices, bills, journals and bank matches, and records customer and vendor payments in the books.
   - HUMAN-APPROVAL: "Create/update/email/match actions are confirmed with you before they run. Delete actions always require explicit confirmation of the named record."
 - Licence: proprietary
-- Upstream: https://github.com/zoho/zohobooks-antigravity-plugin/tree/main
+- Upstream: GitHub zoho/zohobooks-antigravity-plugin
 - Summary: Zoho's own plugin for Zoho Books: 17 skills and 7 agents covering invoicing, bills, banking, journals, vendor payments and credits, on Zoho's hosted Books MCP server. Built for Google Antigravity, not Claude; in Claude, connect the same hosted server.

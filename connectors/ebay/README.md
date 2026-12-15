@@ -6,7 +6,7 @@ Stores and marketplaces · options checked 2026-10-27 · [how sources are chosen
 
 **eBay publishes its own tools for AI agents. Start with those.**
 
-eBay publishes its own read-only MCP server for its public APIs (eBay/npm-public-api-mcp), which is indexed. eBay/claudePlugins is developer tooling for eBay's own engineers, not seller data.
+eBay publishes its own read-only MCP server for its public APIs, which is indexed. eBay/claudePlugins is developer tooling for eBay's own engineers, not seller data.
 
 ## What to use
 

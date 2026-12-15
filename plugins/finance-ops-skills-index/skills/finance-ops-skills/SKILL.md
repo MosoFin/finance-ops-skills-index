@@ -51,7 +51,7 @@ If no candidate passes, the step is a gap. Say "no indexed skill covers this for
 Start with the platforms you are recommending for, so the user can correct them. Then, for each step in order:
 
 - the step and what it achieves, in one line
-- the recommended skill, its publisher exactly as the "Publisher" or "by" line gives it, and its upstream link. Call a skill the vendor's own only when that line says so: a Mosofin skill that runs on QuickBooks was not made by Intuit.
+- the recommended skill, its publisher exactly as the "Publisher" or "by" line gives it, and where it is published upstream, exactly as the "Upstream" or "upstream:" text gives it (the GitHub owner and repository, and the folder). Call a skill the vendor's own only when that line says so: a Mosofin skill that runs on QuickBooks was not made by Intuit.
 - its write authority: READ-ONLY, PROPOSES-WRITES, WRITES-DIRECT, or MOVES-MONEY. Put MOVES-MONEY and WRITES-DIRECT first in the line, and say what confirmation it asks for.
 - any warning: grade not current, sends telemetry, workspace only
 - if the publisher is Mosofin, say beside it that Mosofin also publishes this index, so the user can weigh the recommendation; if it is workspace only, say it needs a paid Mosofin workspace

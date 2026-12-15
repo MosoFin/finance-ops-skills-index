@@ -8,240 +8,240 @@ Catalog as of 2026-10-27. Use this when the user's goal is not in GOALS.md. Full
 
 _Once per client, before any close_
 
-- `bigcommerce-commerce` — runs on: bigcommerce · by OrcaQubits — third party, not the platform's vendor · READ-ONLY · grade current · public — upstream https://github.com/OrcaQubits/agentic-commerce-skills-plugins/tree/main/bigcommerce-commerce
+- **bigcommerce-commerce** — runs on: bigcommerce · by OrcaQubits — third party, not the platform's vendor · READ-ONLY · grade current · public — upstream: GitHub OrcaQubits/agentic-commerce-skills-plugins, folder bigcommerce-commerce
   A community plugin of BigCommerce developer skills (REST and GraphQL APIs, orders, payments, catalog, checkout, Stencil, app development). Not published by BigCommerce, which publishes no agent skills; listed by owner decision with 39 stars.
-- `grill-my-coa` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
+- **grill-my-coa** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
   Relentless interview about your chart of accounts until every account has one clear purpose and every recurring transaction has exactly one home. Queries the ledger instead of asking whenever the ledger can answer.
-- `gws-drive` — runs on: google-drive · by Google — the platform vendor's own · WRITES-DIRECT · grade current · public — upstream https://github.com/googleworkspace/cli/tree/main/skills/gws-drive
+- **gws-drive** — runs on: google-drive · by Google — the platform vendor's own · WRITES-DIRECT · grade current · public — upstream: GitHub googleworkspace/cli, folder skills/gws-drive
   Google's official Drive skill. Relevant wherever the workpaper archive, client statements and PBC documents live outside the ledger.
-- `mercury-cli` — runs on: mercury · by Mercury — the platform vendor's own · MOVES-MONEY · grade current · public — upstream https://github.com/MercuryTechnologies/mercury-cli/tree/main
+- **mercury-cli** — runs on: mercury · by Mercury — the platform vendor's own · MOVES-MONEY · grade current · public — upstream: GitHub MercuryTechnologies/mercury-cli
   Mercury's own command-line tool for its API, usable by an agent: accounts, transactions, cards, recipients, invoices, statements and payments.
-- `onboard-client` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
+- **onboard-client** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
   Interviews you about a company and scaffolds the client workspace every other finance skill reads — profile, glossary, chart-of-accounts rulebook, close calendar, materiality thresholds, report preferences.
-- `qb-setup` — runs on: quickbooks · by Intuit — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/intuit/quickbooks-claude-plugin/tree/main/skills/setup
+- **qb-setup** — runs on: quickbooks · by Intuit — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub intuit/quickbooks-claude-plugin, folder skills/setup
   Connect and troubleshoot QuickBooks for this plugin. Use when the QuickBooks tools are unavailable, unauthenticated, or failing, when the user has just added the QuickBooks plugin, or when the user asks how to connect QuickBooks, sign in to QuickBooks, or fix a QuickBooks connection error.
-- `ramp-cli` — runs on: ramp · by Ramp — the platform vendor's own · WRITES-DIRECT · grade current · public — upstream https://github.com/ramp-public/ramp-cli/tree/main
+- **ramp-cli** — runs on: ramp · by Ramp — the platform vendor's own · WRITES-DIRECT · grade current · public — upstream: GitHub ramp-public/ramp-cli
   Ramp's own command-line tool for its developer API, built for agents: expenses, bills, reimbursements, requests, cards and travel. Can sign in read-only.
-- `skill-creator` — runs on: any · by Anthropic · READ-ONLY · grade current · public — upstream https://github.com/anthropics/skills/tree/main/skills/skill-creator
+- **skill-creator** — runs on: any · by Anthropic · READ-ONLY · grade current · public — upstream: GitHub anthropics/skills, folder skills/skill-creator
   Guidance for authoring skills — structure, progressive disclosure, bundled resources. Listed because contributors to this index need it.
-- `stripe-docs` — runs on: stripe · by Stripe — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/stripe/ai/tree/main/providers/claude/plugin/skills/stripe-docs
-  Use when the user or agent needs to read, search, or look up Stripe documentation or API reference. Prefer this over a plain web fetch for any docs.stripe.com content. Use to fetch gated documentation.
-- `wc-abilities-api-implement` — runs on: woocommerce · by WooCommerce — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/woocommerce/agent-skills/tree/trunk/skills/abilities-api-implement
+- **stripe-docs** — runs on: stripe · by Stripe — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub stripe/ai, folder providers/claude/plugin/skills/stripe-docs
+  Use when the user or agent needs to read, search, or look up Stripe documentation or API reference. Prefer this over a plain web fetch for any page of Stripe's documentation site. Use to fetch gated documentation.
+- **wc-abilities-api-implement** — runs on: woocommerce · by WooCommerce — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub woocommerce/agent-skills, branch trunk, folder skills/abilities-api-implement
   WooCommerce's developer skill for registering WordPress Abilities API capabilities in a WooCommerce extension. For developers building store integrations, not for running a store's books.
-- `wc-stale-pr-audit` — runs on: woocommerce · by WooCommerce — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/woocommerce/agent-skills/tree/trunk/skills/woocommerce-stale-pr-audit
+- **wc-stale-pr-audit** — runs on: woocommerce · by WooCommerce — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub woocommerce/agent-skills, branch trunk, folder skills/woocommerce-stale-pr-audit
   WooCommerce's maintainer skill for reviewing stale pull requests in WooCommerce's own repository. Listed because WooCommerce publishes it; it is not a store-operations skill.
-- `wordpress-mcp-adapter` — runs on: woocommerce · by WordPress — the platform vendor's own · WRITES-DIRECT · grade current · public — upstream https://github.com/WordPress/mcp-adapter/tree/trunk
+- **wordpress-mcp-adapter** — runs on: woocommerce · by WordPress — the platform vendor's own · WRITES-DIRECT · grade current · public — upstream: GitHub WordPress/mcp-adapter, branch trunk
   The official WordPress package that exposes a site's registered abilities as MCP tools. WooCommerce for Claude builds on the same layer; what it can do depends entirely on which abilities a site makes public.
-- `xero-agent-toolkit` — runs on: xero · by Xero — the platform vendor's own · WRITES-DIRECT · grade current · public — upstream https://github.com/XeroAPI/xero-agent-toolkit/tree/main
+- **xero-agent-toolkit** — runs on: xero · by Xero — the platform vendor's own · WRITES-DIRECT · grade current · public — upstream: GitHub XeroAPI/xero-agent-toolkit
   Xero's example agents (LangChain, OpenAI Agents SDK, Google ADK) built on the Xero MCP Server. For developers building their own Xero agent.
 
 ## 1 · Orchestration
 
 _Tracks the period, runs nothing itself_
 
-- `airwallex-agentos` — runs on: airwallex · by Airwallex — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream https://github.com/airwallex/airwallex-marketplace/tree/master/plugins/airwallex-agentos
+- **airwallex-agentos** — runs on: airwallex · by Airwallex — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream: GitHub airwallex/airwallex-marketplace, branch master, folder plugins/airwallex-agentos
   Airwallex's own Claude plugin (beta): creates invoices and subscriptions from contracts, sets up supplier beneficiaries from invoices, issues corporate cards, and reports multi-currency cash and FX exposure. It cannot send transfers or convert currency; those stay in the Airwallex dashboard.
-- `close` — runs on: any · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
+- **close** — runs on: any · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
   A stateful month-end checklist for one period. Generates tasks from the client's close calendar, tracks status across sessions, and names the skill that fits the next open task. Tracks and suggests — it runs nothing and posts nothing.
-- `fs-month-end-closer` — runs on: any · by Anthropic · PROPOSES-WRITES · grade current · public — upstream https://github.com/anthropics/financial-services/tree/main/plugins/agent-plugins/month-end-closer
+- **fs-month-end-closer** — runs on: any · by Anthropic · PROPOSES-WRITES · grade current · public — upstream: GitHub anthropics/financial-services, folder plugins/agent-plugins/month-end-closer
   Anthropic's month-end close agent: accrual schedules, roll-forwards tied to the GL, variance commentary, and a close package staged for controller sign-off. Reads the trial balance through a GL MCP server you connect.
-- `month-end-close-checklist` — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream https://github.com/MosoFin/mosofin-finance-skills/tree/main/skills/month-end-close-checklist
+- **month-end-close-checklist** — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream: GitHub MosoFin/mosofin-finance-skills, folder skills/month-end-close-checklist
   Plans, runs, or audits a monthly close against a Mosofin workspace — scopes the checklist from the entity's actual chart of accounts, pre-populates the status of every task that leaves ledger evidence, and runs a final tie-out including inter-period continuity.
-- `zoho-books-plugin` — runs on: zoho-books · by Zoho — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream https://github.com/zoho/zohobooks-antigravity-plugin/tree/main
+- **zoho-books-plugin** — runs on: zoho-books · by Zoho — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream: GitHub zoho/zohobooks-antigravity-plugin
   Zoho's own plugin for Zoho Books: 17 skills and 7 agents covering invoicing, bills, banking, journals, vendor payments and credits, on Zoho's hosted Books MCP server. Built for Google Antigravity, not Claude; in Claude, connect the same hosted server.
 
 ## 2 · Data hygiene
 
 _Before the books can be trusted_
 
-- `categorize-transactions` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · PROPOSES-WRITES · grade current · Mosofin workspace only — not public
+- **categorize-transactions** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · PROPOSES-WRITES · grade current · Mosofin workspace only — not public
   Clears uncategorized buckets using the client's own COA rules — never guesses. Every proposal carries a one-word basis (rule / history / unsure), and an "unsure" left uncategorized is the correct outcome.
-- `expense-report-processor` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream https://github.com/MosoFin/mosofin-finance-skills/tree/main/skills/expense-report-processor
+- **expense-report-processor** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream: GitHub MosoFin/mosofin-finance-skills, folder skills/expense-report-processor
   Processes T&E expense reports from Concur, Expensify, Brex, Pleo and others — codes against the real chart of accounts, matches claims against already-posted transactions, and checks reimbursement and card-clearing balances.
-- `gl-coding-assistant` — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream https://github.com/MosoFin/mosofin-finance-skills/tree/main/skills/gl-coding-assistant
+- **gl-coding-assistant** — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream: GitHub MosoFin/mosofin-finance-skills, folder skills/gl-coding-assistant
   Assigns GL accounts, expense categories, and tax codes against the real chart of accounts, grounding every suggestion in how this entity has actually coded the same vendor before. Outputs confidence ratings, reasoning, evidence.
-- `hs-bulk-operations` — runs on: hubspot · by HubSpot — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream https://github.com/HubSpot/agent-cli-skills/tree/main/bulk-operations
+- **hs-bulk-operations** — runs on: hubspot · by HubSpot — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream: GitHub HubSpot/agent-cli-skills, folder bulk-operations
   Foundation patterns for the HubSpot CLI — JSONL piping, batch read, pagination, dry-run/digest/confirm for destructive ops, and the CLI's history command for recovery. Every other skill builds on this one.
-- `hs-crm-data-quality` — runs on: hubspot · by HubSpot — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream https://github.com/HubSpot/agent-cli-skills/tree/main/crm-data-quality
-  Find incomplete records, normalize field values in bulk, dedupe with the CLI's merge command, and audit custom properties. Builds on `bulk- operations` for JSONL piping and dry-run/digest/confirm.
-- `hs-crm-lookup` — runs on: hubspot · by HubSpot — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/HubSpot/agent-cli-skills/tree/main/crm-lookup
+- **hs-crm-data-quality** — runs on: hubspot · by HubSpot — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream: GitHub HubSpot/agent-cli-skills, folder crm-data-quality
+  Find incomplete records, normalize field values in bulk, dedupe with the CLI's merge command, and audit custom properties. Builds on hs-bulk-operations for JSONL piping and dry-run/digest/confirm.
+- **hs-crm-lookup** — runs on: hubspot · by HubSpot — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub HubSpot/agent-cli-skills, folder crm-lookup
   Find a specific CRM record by ID, email, domain, or name fragment, and traverse associations for the full account picture.
-- `invoice-data-extractor` — runs on: quickbooks, pdf · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream https://github.com/MosoFin/mosofin-finance-skills/tree/main/skills/invoice-data-extractor
+- **invoice-data-extractor** — runs on: quickbooks, pdf · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream: GitHub MosoFin/mosofin-finance-skills, folder skills/invoice-data-extractor
   Extracts structured fields from vendor invoice PDFs and images, then validates each against the vendor master, posted transaction history, and the Bill-To entity — catching duplicates before they are paid.
-- `mercury-autocategorize-transactions` — runs on: mercury · by Mercury — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream https://github.com/MercuryTechnologies/mercury-skills/tree/main/skills/mercury-autocategorize-transactions
+- **mercury-autocategorize-transactions** — runs on: mercury · by Mercury — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream: GitHub MercuryTechnologies/mercury-skills, folder skills/mercury-autocategorize-transactions
   Mercury's own skill that suggests expense categories for uncategorized Mercury transactions and applies the ones you approve. The repository has no licence file.
-- `pdf` — runs on: pdf · by Anthropic · READ-ONLY · grade current · public — upstream https://github.com/anthropics/skills/tree/main/skills/pdf
+- **pdf** — runs on: pdf · by Anthropic · READ-ONLY · grade current · public — upstream: GitHub anthropics/skills, folder skills/pdf
   Extract text, tables, and metadata from PDFs; merge and annotate. Relevant wherever statements, bills, or lender documents arrive as PDFs.
-- `qb-email-to-estimate-invoice` — runs on: quickbooks · by Intuit — the platform vendor's own · SENDS-EXTERNALLY · grade current · public — upstream https://github.com/intuit/quickbooks-claude-plugin/tree/main/skills/email-to-estimate-invoice
+- **qb-email-to-estimate-invoice** — runs on: quickbooks · by Intuit — the platform vendor's own · SENDS-EXTERNALLY · grade current · public — upstream: GitHub intuit/quickbooks-claude-plugin, folder skills/email-to-estimate-invoice
   Turn a customer email thread into a ready-to-send QuickBooks estimate or invoice. Use when the user asks to "create an invoice from my email thread", "draft an estimate based on what I quoted this customer over email", "bill this customer for the work we discussed and send it to them", "turn this email into an invoice", "make an estimate from this thread", or wants to go from an email conversation to a QuickBooks sales document without re-keying line items.
-- `ramp-complete-expenses` — runs on: ramp · by Ramp — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream https://github.com/ramp-public/skills/tree/main/skills/ramp-complete-expenses
+- **ramp-complete-expenses** — runs on: ramp · by Ramp — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream: GitHub ramp-public/skills, folder skills/ramp-complete-expenses
   Ramp's own skill for fixing expenses that need receipts, memos, accounting categories or attendees, including requested revisions.
-- `receipts` — runs on: pdf, images · by Anthropic · READ-ONLY · grade current · public — upstream https://github.com/anthropics/claude-plugins-official/tree/main/plugins/receipts/skills/receipts
+- **receipts** — runs on: pdf, images · by Anthropic · READ-ONLY · grade current · public — upstream: GitHub anthropics/claude-plugins-official, folder plugins/receipts/skills/receipts
   Anthropic's own plugin for turning receipts into structured records. The substantiation end of expense work, upstream of coding and posting.
-- `shopify` — runs on: shopify · by Shopify — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream https://github.com/Shopify/Shopify-AI-Toolkit/tree/main/skills/shopify
+- **shopify** — runs on: shopify · by Shopify — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream: GitHub Shopify/Shopify-AI-Toolkit, folder skills/shopify
   Shopify's consolidated skill, replacing the 21 per-surface skills it deprecated on 2026-09-25. Routes any Shopify task — Admin GraphQL, ShopifyQL sales and analytics, Payments Apps, Customer Account API, Shopify CLI store reads and writes, merchant onboarding — to a topic reference, searches Shopify's docs and validates generated code before returning it.
 
 ## 3 · Reconcile
 
 _Tie the books to the outside world_
 
-- `aging-review` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
+- **aging-review** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
   Walks A/R and A/P aging oldest-first — flags overdue, stale, duplicate, and credit-balance items, then drafts collections notes and a proposed payment run. Cross-foots the aging to the ledger before any of it is believed.
-- `amz-finance-month-end-closer` — runs on: amazon-sp · by Amazon — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/amzn/selling-partner-agentic-toolkit/tree/main/skills/finance-month-end-closer
+- **amz-finance-month-end-closer** — runs on: amazon-sp · by Amazon — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub amzn/selling-partner-agentic-toolkit, folder skills/finance-month-end-closer
   Amazon's own skill for closing a seller's Amazon month: pulls the month's activity, overlapping settlements, carried balances and payout statuses, reconciles them, checks payouts against bank deposits the seller pastes in, and writes an accountant-ready summary.
-- `ar-aging-and-collections` — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream https://github.com/MosoFin/mosofin-finance-skills/tree/main/skills/ar-aging-and-collections
+- **ar-aging-and-collections** — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream: GitHub MosoFin/mosofin-finance-skills, folder skills/ar-aging-and-collections
   Pulls live A/R, builds and reconciles an aging, prioritizes collections, calculates receivables metrics (DSO), and drafts review-only reminders. Not for cash application, write-offs, invoice creation, or sending.
-- `bank-rec` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · PROPOSES-WRITES · grade current · Mosofin workspace only — not public
+- **bank-rec** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · PROPOSES-WRITES · grade current · Mosofin workspace only — not public
   Reconciles one bank or credit-card account for one period. Matches statement lines against ledger transactions with a deterministic script; the script's leftovers are the work list. Done means the difference is zero, computed.
-- `bank-reconciliation` — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream https://github.com/MosoFin/mosofin-finance-skills/tree/main/skills/bank-reconciliation
+- **bank-reconciliation** — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream: GitHub MosoFin/mosofin-finance-skills, folder skills/bank-reconciliation
   Reconciles a cash GL to bank statements for a period. Builds the complete book side from live ledger data and prepares the bridge, while stating plainly that the statement sits outside any accounting datasource and must be supplied.
-- `fs-gl-reconciler` — runs on: any · by Anthropic · READ-ONLY · grade current · public — upstream https://github.com/anthropics/financial-services/tree/main/plugins/agent-plugins/gl-reconciler
+- **fs-gl-reconciler** — runs on: any · by Anthropic · READ-ONLY · grade current · public — upstream: GitHub anthropics/financial-services, folder plugins/agent-plugins/gl-reconciler
   Anthropic's GL-to-subledger reconciliation agent: finds breaks over threshold, traces each to its cause, re-verifies, and drafts an exception report for sign-off. Reads through GL and subledger MCP servers you connect.
-- `gws-gmail-triage` — runs on: gmail · by Google — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/googleworkspace/cli/tree/main/skills/gws-gmail-triage
+- **gws-gmail-triage** — runs on: gmail · by Google — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub googleworkspace/cli, folder skills/gws-gmail-triage
   Google's official Gmail triage skill. Pairs with aging-review, where the collections follow-up and the client's reply both arrive by mail.
-- `hs-deal-management` — runs on: hubspot · by HubSpot — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream https://github.com/HubSpot/agent-cli-skills/tree/main/deal-management
+- **hs-deal-management** — runs on: hubspot · by HubSpot — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream: GitHub HubSpot/agent-cli-skills, folder deal-management
   Run the full deal lifecycle from CLI — discover pipelines/stages, qualify MQLs into deals with associations, advance/reassign in bulk, hunt stalled deals, and close.
-- `hs-quote-to-cash` — runs on: hubspot · by HubSpot — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream https://github.com/HubSpot/agent-cli-skills/tree/main/quote-to-cash
+- **hs-quote-to-cash** — runs on: hubspot · by HubSpot — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream: GitHub HubSpot/agent-cli-skills, folder quote-to-cash
   Build the product catalog, assemble quotes (line items + associations to deals), and track invoices and subscriptions through to revenue.
-- `hubspot-sales-plugin` — runs on: hubspot · by HubSpot — the platform vendor's own · WRITES-DIRECT · grade current · public — upstream https://github.com/HubSpot/hubspot-mcp-plugins/tree/main/HubSpot-Sales
-  HubSpot's official Claude plugin on its hosted MCP server (mcp.hubspot.com): contact lookup, call prep, daily brief, follow-up drafting, call logging, contact import and pipeline overview.
-- `mercury-cash-reconciliation` — runs on: mercury · by Mercury — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream https://github.com/MercuryTechnologies/mercury-skills/tree/main/skills/mercury-cash-reconciliation
+- **hubspot-sales-plugin** — runs on: hubspot · by HubSpot — the platform vendor's own · WRITES-DIRECT · grade current · public — upstream: GitHub HubSpot/hubspot-mcp-plugins, folder HubSpot-Sales
+  HubSpot's official Claude plugin on HubSpot's own hosted MCP server: contact lookup, call prep, daily brief, follow-up drafting, call logging, contact import and pipeline overview.
+- **mercury-cash-reconciliation** — runs on: mercury · by Mercury — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream: GitHub MercuryTechnologies/mercury-skills, folder skills/mercury-cash-reconciliation
   Mercury's own skill for the bank side of a cash GL reconciliation: pulls an account's period activity from Mercury and lays it out for a reconciliation workbook. The repository has no licence file.
-- `paypal-agent-toolkit` — runs on: paypal · by PayPal — the platform vendor's own · MOVES-MONEY · grade current · public — upstream https://github.com/paypal/agent-toolkit/tree/main
+- **paypal-agent-toolkit** — runs on: paypal · by PayPal — the platform vendor's own · MOVES-MONEY · grade current · public — upstream: GitHub paypal/agent-toolkit
   PayPal's SDK for agent frameworks (OpenAI Agents SDK, LangChain, Vercel AI SDK, MCP): invoices, orders, payments, refunds, subscriptions, products and shipment tracking as callable tools.
-- `paypal-best-practices` — runs on: paypal · by PayPal — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/paypal/AI-Toolkit/tree/main/skills/paypal-best-practices
+- **paypal-best-practices** — runs on: paypal · by PayPal — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub paypal/AI-Toolkit, folder skills/paypal-best-practices
   PayPal integration guidance, code examples, and best practices. Use for checkout, card fields, BNPL, Pay Later, Venmo, subscriptions, invoicing, disputes, payouts, webhooks, APMs, JS SDK v5, JS SDK v6, createInstance, payment sessions, web components, Fastlane, payment links, donations, 3D Secure, vaulting, iDEAL, bank redirects, agentic commerce, or any PayPal architecture decision or code generation question.
-- `paypal-mcp-server` — runs on: paypal · by PayPal — the platform vendor's own · MOVES-MONEY · grade current · public — upstream https://github.com/paypal/paypal-mcp-server/tree/main
+- **paypal-mcp-server** — runs on: paypal · by PayPal — the platform vendor's own · MOVES-MONEY · grade current · public — upstream: GitHub paypal/paypal-mcp-server
   PayPal's MCP server: invoices, orders, payments, refunds, disputes, subscriptions, products and shipment tracking. Last updated October 2025; PayPal's AI-Toolkit plugin is its newer route.
-- `paypal-routing` — runs on: paypal · by PayPal — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/paypal/AI-Toolkit/tree/main/skills/paypal-routing
+- **paypal-routing** — runs on: paypal · by PayPal — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub paypal/AI-Toolkit, folder skills/paypal-routing
   PayPal payments, subscriptions, checkout, invoices, disputes, webhooks, BNPL, Venmo, SDK, v5, v6, Fastlane, Braintree Fastlane, braintree-web, accelerated guest checkout. Routes PayPal developer questions to the right command or reference file.
-- `qb-chase-overdue-invoices` — runs on: quickbooks · by Intuit — the platform vendor's own · SENDS-EXTERNALLY · grade current · public — upstream https://github.com/intuit/quickbooks-claude-plugin/tree/main/skills/chase-overdue-invoices
+- **qb-chase-overdue-invoices** — runs on: quickbooks · by Intuit — the platform vendor's own · SENDS-EXTERNALLY · grade current · public — upstream: GitHub intuit/quickbooks-claude-plugin, folder skills/chase-overdue-invoices
   Send payment reminders for invoices with tone matched to aging. ALWAYS use this skill when the user asks to "send a reminder", "send reminder to invoice", "remind about invoice", "send a reminder to invoice 1234", "remind them about 4574", "send a firmer reminder for invoice 1042", "who owes me money", "show me overdue invoices", "chase down overdue invoices", "follow up on unpaid invoices", or "nudge customers who haven't paid". This skill MUST be loaded before calling qbo_sales_send_invoice_reminder to ensure confirmation and tone- matching.
-- `qbo-mcp-server` — runs on: quickbooks · by Intuit — the platform vendor's own · WRITES-DIRECT · grade current · public — upstream https://github.com/intuit/quickbooks-online-mcp-server/tree/main
+- **qbo-mcp-server** — runs on: quickbooks · by Intuit — the platform vendor's own · WRITES-DIRECT · grade current · public — upstream: GitHub intuit/quickbooks-online-mcp-server
   Intuit's official MCP server for QuickBooks Online: 145 tools to get, search, create, update and delete 29 entity types (invoices, bills, bill payments, payments, journal entries, transfers and more) plus 11 financial reports.
-- `square-mcp-server` — runs on: square · by Square — the platform vendor's own · MOVES-MONEY · grade current · public — upstream https://github.com/square/square-mcp-server/tree/main
-  Square's official MCP server (beta), generated from Square's API: payments, refunds, orders, invoices, catalog, inventory, customers, disputes and more. Square recommends its hosted server at mcp.squareup.com/mcp with OAuth sign-in.
-- `stripe-best-practices` — runs on: stripe · by Stripe — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/stripe/ai/tree/main/providers/claude/plugin/skills/stripe-best-practices
+- **square-mcp-server** — runs on: square · by Square — the platform vendor's own · MOVES-MONEY · grade current · public — upstream: GitHub square/square-mcp-server
+  Square's official MCP server (beta), generated from Square's API: payments, refunds, orders, invoices, catalog, inventory, customers, disputes and more. Square recommends its own hosted server, with OAuth sign-in.
+- **stripe-best-practices** — runs on: stripe · by Stripe — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub stripe/ai, folder providers/claude/plugin/skills/stripe-best-practices
   Stripe's integration guide: Checkout Sessions vs PaymentIntents, Connect, billing and subscriptions, Stripe Tax registrations, Treasury financial accounts, deprecated-API migration and key handling. Routes each question to a Stripe-hosted reference file before any code is written.
-- `stripe-connect-recommend` — runs on: stripe · by Stripe — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/stripe/ai/tree/main/providers/claude/plugin/skills/connect-recommend
+- **stripe-connect-recommend** — runs on: stripe · by Stripe — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub stripe/ai, folder providers/claude/plugin/skills/connect-recommend
   Use this skill when the user asks about Stripe Connect configuration, charge patterns, Dashboard access, or how to get started with Connect, is building a marketplace, platform, multi-vendor store, gig platform, or subscription platform, needs to pay out sellers, vendors, or providers, mentions split payments, revenue sharing, multi-party payments, or similar payment distribution concepts, provides a company URL or business description for a recommendation, builds SaaS that routes money between parties (for example, POS, booking, invoicing — not operational SaaS without payment routing), asks about onboarding or KYC for merchants, sellers, and vendors, mentions connected account Dashboard or responsibility configurations, or asks about payment flows, white-label payments, or embedded payments.
-- `stripe-connect-verification` — runs on: stripe · by Stripe — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/stripe/ai/tree/main/providers/claude/plugin/skills/connect-required-verification-information
+- **stripe-connect-verification** — runs on: stripe · by Stripe — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub stripe/ai, folder providers/claude/plugin/skills/connect-required-verification-information
   Use this skill when the user asks what information a Stripe Connect connected account must provide for verification, onboarding, KYC, or account requirements; when they need to compare requirements between connected-account setups; or when they ask which verification fields, documents, or business details are required for a particular platform country, account country, business type, dashboard, service agreement, or capability.
-- `stripe-pay` — runs on: stripe · by Stripe — the platform vendor's own · MOVES-MONEY · grade current · public — upstream https://github.com/stripe/ai/tree/main/providers/claude/plugin/skills/stripe-pay
+- **stripe-pay** — runs on: stripe · by Stripe — the platform vendor's own · MOVES-MONEY · grade current · public — upstream: GitHub stripe/ai, folder providers/claude/plugin/skills/stripe-pay
   Stripe's own skill for payment flows. The merchant-side counterpart to reconciling Stripe settlements and fees against the ledger.
-- `xero-mcp-server` — runs on: xero · by Xero — the platform vendor's own · WRITES-DIRECT · grade current · public — upstream https://github.com/XeroAPI/xero-mcp-server/tree/main
+- **xero-mcp-server** — runs on: xero · by Xero — the platform vendor's own · WRITES-DIRECT · grade current · public — upstream: GitHub XeroAPI/xero-mcp-server
   Xero's official MCP server: 51 tools over invoices, contacts, payments, bank transactions, manual journals, payroll timesheets and reports (P&L, balance sheet, trial balance, aged receivables and payables).
 
 ## 4 · Adjust
 
 _Move amounts into the period they belong to_
 
-- `accruals` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · PROPOSES-WRITES · grade current · Mosofin workspace only — not public
+- **accruals** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · PROPOSES-WRITES · grade current · Mosofin workspace only — not public
   Proposes and reviews accruals, prepaid amortization, and deferrals for a period — recurring accruals, reversals due, missing accruals from open bills, schedule releases. Accrual basis only; stops on cash basis.
-- `gusto-payroll-prep` — runs on: gusto · by Gusto — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream https://github.com/Gusto/gusto-cli/tree/main/src/skills/payroll-prep
+- **gusto-payroll-prep** — runs on: gusto · by Gusto — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream: GitHub Gusto/gusto-cli, folder src/skills/payroll-prep
   Gusto's own skill that loads a pay period's hours, tips, commission, bonus and reimbursements from your spreadsheet or POS export onto the draft payroll and calculates it for review. It never runs payroll; you approve in Gusto.
-- `gusto-timesheet-sync` — runs on: gusto · by Gusto — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream https://github.com/Gusto/gusto-cli/tree/main/src/skills/timesheet-sync
+- **gusto-timesheet-sync** — runs on: gusto · by Gusto — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream: GitHub Gusto/gusto-cli, folder src/skills/timesheet-sync
   Gusto's own skill that records a pay period's hours as Gusto time sheets and syncs them into the draft payroll. Stops at the draft.
-- `journal-entry-builder` — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream https://github.com/MosoFin/mosofin-finance-skills/tree/main/skills/journal-entry-builder
+- **journal-entry-builder** — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream: GitHub MosoFin/mosofin-finance-skills, folder skills/journal-entry-builder
   Constructs, formats, and validates journal entries against the real chart of accounts — checks accounts exist, signs match account types, the period is open, and no prior accrual already covers the item. Mosofin never posts.
-- `mercury-journal-entry-prep` — runs on: mercury · by Mercury — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream https://github.com/MercuryTechnologies/mercury-skills/tree/main/skills/mercury-journal-entry-prep
+- **mercury-journal-entry-prep** — runs on: mercury · by Mercury — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream: GitHub MercuryTechnologies/mercury-skills, folder skills/mercury-journal-entry-prep
   Mercury's own skill for AP accrual and cash-reclass entries sourced from Mercury transactions, laid out for a NetSuite journal import. Posting stays with you. The repository has no licence file.
-- `qb-payroll-employee-onboarding` — runs on: quickbooks · by Intuit — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream https://github.com/intuit/quickbooks-claude-plugin/tree/main/skills/payroll-employee-onboarding
+- **qb-payroll-employee-onboarding** — runs on: quickbooks · by Intuit — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream: GitHub intuit/quickbooks-claude-plugin, folder skills/payroll-employee-onboarding
   Onboard a new hire into QuickBooks Payroll from user-provided details or onboarding source files such as offer letters and employee rosters. Use when the user wants to add a new payroll employee, onboard a new employee so they can be paid, deduplicate a new hire before creation, assign an existing payroll work location, set initial contract/base pay during onboarding, or review payroll-readiness gaps. Requires confirmation before write actions and reports remaining setup to finish in QuickBooks Payroll. Do not use for existing-employee pay changes outside onboarding, payroll runs, taxes, direct deposit, benefits, deductions, time off, or compliance advice.
-- `qb-payroll-help` — runs on: quickbooks · by Intuit — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/intuit/quickbooks-claude-plugin/tree/main/skills/payroll-help
+- **qb-payroll-help** — runs on: quickbooks · by Intuit — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub intuit/quickbooks-claude-plugin, folder skills/payroll-help
   Answer read-only QuickBooks Payroll lookup and setup questions using connected company payroll data. Use for employee roster or lookup, company payroll setup, last payroll run, payslips or paycheck details, pay types, deductions/contributions, and time-off policies. Do not use for payroll cost-driver, spend-reduction, or cost-change analysis; use analyze-payroll-cost when the question asks why payroll cost changed or how to reduce it, including questions involving benefits, employer taxes/SUI, overtime, headcount, pay rates, or pay items. Use only available payroll tools; do not provide unsupported procedural, tax, filing, payment, legal, or compliance guidance.
-- `qb-set-base-pay` — runs on: quickbooks · by Intuit — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream https://github.com/intuit/quickbooks-claude-plugin/tree/main/skills/set-base-pay
+- **qb-set-base-pay** — runs on: quickbooks · by Intuit — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream: GitHub intuit/quickbooks-claude-plugin, folder skills/set-base-pay
   Set, view, or change employee base pay (salary or hourly rate) in QuickBooks Payroll. Use when the user asks to see current pay, give a raise (absolute, increment, or percentage), reduce or adjust pay, switch between salary and hourly, change pay frequency, or update weekly contracted time for one or more named employees. Reads the current contract first, requires explicit confirmation before writing, then verifies the change using qbo_payroll_search_employee, qbo_payroll_get_employee_contract_details, and qbo_payroll_save_employee_contract_details.
 
 ## 5 · Review
 
 _The skeptical second pass_
 
-- `duplicate-invoice-detection` — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream https://github.com/MosoFin/mosofin-finance-skills/tree/main/skills/duplicate-invoice-detection
+- **duplicate-invoice-detection** — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream: GitHub MosoFin/mosofin-finance-skills, folder skills/duplicate-invoice-detection
   Ten detection rules for duplicate and fraudulent AP invoices run against live bills, payments, and the vendor master. Nine are pure queries; the bank-account rule cannot run because Mosofin deliberately does not expose vendor bank details.
-- `expensify-flux-analysis` — runs on: expensify · by Expensify — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/Expensify/expensify-plugin/tree/main/skills/flux-analysis
+- **expensify-flux-analysis** — runs on: expensify · by Expensify — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub Expensify/expensify-plugin, folder skills/flux-analysis
   Expensify's own skill comparing spend across two periods, naming the biggest movers by category and vendor.
-- `flux` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
+- **flux** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
   Period-over-period variance analysis as a disciplined loop — isolate, drill, hypothesise, verify, explain. Commentary is earned from transactions, never invented from account names.
-- `je-review` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
+- **je-review** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
   The skeptical second pair of eyes on everything posted this period — round numbers, unusual account pairings, entries above materiality without support, broken reversal patterns, back-dated postings, related-party entries.
-- `netsuite-suiteskills-finance` — runs on: netsuite · by Oracle NetSuite — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream https://github.com/oracle/netsuite-suitecloud-sdk/tree/master/packages/ai-plugins/common/skills/suiteskills/netsuite-suiteskills-finance
+- **netsuite-suiteskills-finance** — runs on: netsuite · by Oracle NetSuite — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream: GitHub oracle/netsuite-suitecloud-sdk, branch master, folder packages/ai-plugins/common/skills/suiteskills/netsuite-suiteskills-finance
   Oracle NetSuite's own finance runbooks for the NetSuite AI Connector: period close status, journal entry review, flux, cash and liquidity, collections, vendor credit matching, payment proposals and bank reconciliation priorities. Part of the netsuite-suiteskills plugin.
-- `qb-analyze-payroll-cost` — runs on: quickbooks · by Intuit — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/intuit/quickbooks-claude-plugin/tree/main/skills/analyze-payroll-cost
+- **qb-analyze-payroll-cost** — runs on: quickbooks · by Intuit — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub intuit/quickbooks-claude-plugin, folder skills/analyze-payroll-cost
   Analyze QuickBooks Payroll cost, payroll spend changes, top-paid employees, pay item drivers, and practical payroll cost-control ideas using connected payroll run, employee, payslip, paycheck, and company context data. Use when the user asks why payroll expense increased or decreased, who was paid the most, what drove payroll spend, how to reduce payroll spend, how current payroll compares with a prior period, or whether overtime, headcount, pay rates, employer taxes such as SUI, benefits, employer contributions, reimbursements, bonuses, commissions, allowances, or pay-item mix affected payroll cost. Read only; use available payroll tools and do not invent payroll facts.
-- `ramp-manage-bills` — runs on: ramp · by Ramp — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/ramp-public/skills/tree/main/skills/ramp-manage-bills
+- **ramp-manage-bills** — runs on: ramp · by Ramp — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub ramp-public/skills, folder skills/ramp-manage-bills
   Ramp's own skill for finding and inspecting vendor bills (draft, submitted, awaiting approval). Approving and paying stay elsewhere.
-- `ramp-spend-audit` — runs on: ramp · by Ramp — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream https://github.com/ramp-public/skills/tree/main/skills/ramp-spend-audit
+- **ramp-spend-audit** — runs on: ramp · by Ramp — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream: GitHub ramp-public/skills, folder skills/ramp-spend-audit
   Ramp's own skill for finding duplicate software, fragmented vendor payments, unused funds and oversized limits in Ramp.
-- `three-way-match` — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream https://github.com/MosoFin/mosofin-finance-skills/tree/main/skills/three-way-match
+- **three-way-match** — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream: GitHub MosoFin/mosofin-finance-skills, folder skills/three-way-match
   Matches purchase orders, goods receipts, and vendor invoices line by line across the full population where the workspace holds POs and item receipts. Proposes only — pays nothing, releases nothing.
-- `tie-out` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
+- **tie-out** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
   Ties every balance-sheet account to a source — subledger, statement, or schedule — and produces a green/red schedule. The close's backbone: red until tied.
 
 ## 6 · Report
 
 _Make the close legible to someone else_
 
-- `amz-seller-analytics` — runs on: amazon-sp · by Amazon — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/amzn/selling-partner-agentic-toolkit/tree/main/skills/seller-analytics
+- **amz-seller-analytics** — runs on: amazon-sp · by Amazon — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub amzn/selling-partner-agentic-toolkit, folder skills/seller-analytics
   Amazon's own skill for a seller's sales, traffic and inventory-health questions, answered from the Selling Partner connector's analytics tools in plain language.
-- `board-pack` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
+- **board-pack** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
   Assembles the period's existing close artifacts into a board or management pack. Synthesis, not creation — missing artifacts are listed as gaps with the skill that produces each, never improvised around.
-- `budget-vs-actuals` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
+- **budget-vs-actuals** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
   Builds a BvA table with scripted variance math, separates timing from true variance, and drafts commentary with the full-year implication computed rather than estimated.
-- `dashboard` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
+- **dashboard** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
   One self-contained HTML file — P&L trends, cash, A/R, KPIs — where every figure traces to a source and no figure is computed by the model. Tufte-style restraint, inline SVG charts, provenance footer per panel.
-- `docx` — runs on: word · by Anthropic · READ-ONLY · grade current · public — upstream https://github.com/anthropics/skills/tree/main/skills/docx
+- **docx** — runs on: word · by Anthropic · READ-ONLY · grade current · public — upstream: GitHub anthropics/skills, folder skills/docx
   Create, edit, and analyze Word documents with tracked changes and comments — the format most review notes and engagement letters still travel in.
-- `ebay-api-mcp` — runs on: ebay · by eBay — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/eBay/npm-public-api-mcp/tree/main
+- **ebay-api-mcp** — runs on: ebay · by eBay — the platform vendor's own · READ-ONLY · grade current · public — upstream: eBay's public API MCP server repository (GitHub owner eBay)
   eBay's own MCP server for its public REST and GraphQL APIs: discover endpoints and read marketplace and, with the seller's authorisation, seller account data. Read-only.
-- `expensify-spend-brief` — runs on: expensify · by Expensify — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/Expensify/expensify-plugin/tree/main/skills/spend-brief
+- **expensify-spend-brief** — runs on: expensify · by Expensify — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub Expensify/expensify-plugin, folder skills/spend-brief
   Expensify's own skill for a plain-English spend summary for a period: totals by category, person and vendor, with anomalies flagged.
-- `explain-to-client` — runs on: any · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
+- **explain-to-client** — runs on: any · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
   Translates a result, statement, or decision into plain language pitched at the client's sophistication level, in the client's own vocabulary. Translation, not simplification — accurate at every level.
-- `financial-statement-builder` — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream https://github.com/MosoFin/mosofin-finance-skills/tree/main/skills/financial-statement-builder
+- **financial-statement-builder** — runs on: quickbooks · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · public — upstream: GitHub MosoFin/mosofin-finance-skills, folder skills/financial-statement-builder
   Builds Balance Sheet, Income Statement, and Statement of Cash Flows with comparatives from the live trial balance, reclassifies into framework presentation, and proves seven cross-statement tie-outs.
-- `google-ads-mcp` — runs on: google-ads · by Google — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/googleads/google-ads-mcp/tree/main
+- **google-ads-mcp** — runs on: google-ads · by Google — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub googleads/google-ads-mcp
   Google's official MCP server for the Google Ads API: query campaigns, spend and performance with Google Ads Query Language, read resource metadata, and list accessible accounts. Read-only; it changes no campaigns or budgets.
-- `gws-sheets` — runs on: google-sheets · by Google — the platform vendor's own · WRITES-DIRECT · grade current · public — upstream https://github.com/googleworkspace/cli/tree/main/skills/gws-sheets
+- **gws-sheets** — runs on: google-sheets · by Google — the platform vendor's own · WRITES-DIRECT · grade current · public — upstream: GitHub googleworkspace/cli, folder skills/gws-sheets
   Google's official Workspace CLI skill for Sheets. Where most schedules, tie-out workpapers and hand-built budgets actually live.
-- `gws-sheets-append` — runs on: google-sheets · by Google — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream https://github.com/googleworkspace/cli/tree/main/skills/gws-sheets-append
+- **gws-sheets-append** — runs on: google-sheets · by Google — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream: GitHub googleworkspace/cli, folder skills/gws-sheets-append
   Append rows to a sheet without rewriting it — the safe write for logging close artifacts, categorization decisions, or a running schedule.
-- `gws-sheets-read` — runs on: google-sheets · by Google — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/googleworkspace/cli/tree/main/skills/gws-sheets-read
+- **gws-sheets-read** — runs on: google-sheets · by Google — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub googleworkspace/cli, folder skills/gws-sheets-read
   Google Sheets: Read values from a spreadsheet.
-- `hs-sales-reporting` — runs on: hubspot · by HubSpot — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/HubSpot/agent-cli-skills/tree/main/sales-reporting
+- **hs-sales-reporting** — runs on: hubspot · by HubSpot — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub HubSpot/agent-cli-skills, folder sales-reporting
   Daily briefings, pipeline snapshots, and win/loss analysis from the terminal — closing-this-week, open pipeline by stage/owner, and closed- won vs closed-lost over a period.
-- `netsuite-finance-analyst` — runs on: netsuite · by Oracle NetSuite — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream https://github.com/oracle/netsuite-suitecloud-sdk/tree/master/packages/agent-skills/netsuite-finance-analyst
+- **netsuite-finance-analyst** — runs on: netsuite · by Oracle NetSuite — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream: GitHub oracle/netsuite-suitecloud-sdk, branch master, folder packages/agent-skills/netsuite-finance-analyst
   Oracle NetSuite's own finance-analysis skill: statements, budget versus actuals, AR and AP aging, close status, journal entry review and board or CFO summaries from NetSuite data. Read-only unless you explicitly ask for a change.
-- `pptx` — runs on: powerpoint · by Anthropic · READ-ONLY · grade current · public — upstream https://github.com/anthropics/skills/tree/main/skills/pptx
+- **pptx** — runs on: powerpoint · by Anthropic · READ-ONLY · grade current · public — upstream: GitHub anthropics/skills, folder skills/pptx
   Read, generate, and adjust slides and layouts. Pairs with board-pack when report preferences call for a deck rather than a document.
-- `qb-business-health-check` — runs on: quickbooks · by Intuit — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/intuit/quickbooks-claude-plugin/tree/main/skills/business-health-check
+- **qb-business-health-check** — runs on: quickbooks · by Intuit — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub intuit/quickbooks-claude-plugin, folder skills/business-health-check
   synthesize a QuickBooks business health briefing from multiple Intuit QuickBooks app reports. Use when the user asks broad questions such as "how's my business doing?", "give me the big picture", "what should I be worried about?", "summarize my financials", "anything unusual this month?", or wants one conversational view of profit and loss, cash flow, balance sheet, receivables aging, and sales performance without opening separate reports.
-- `qb-industry-benchmark` — runs on: quickbooks · by Intuit — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/intuit/quickbooks-claude-plugin/tree/main/skills/industry-benchmark
+- **qb-industry-benchmark** — runs on: quickbooks · by Intuit — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub intuit/quickbooks-claude-plugin, folder skills/industry-benchmark
   benchmark the user's CONNECTED QuickBooks company against industry peers using their QuickBooks financial data. Use only when the numbers come from the user's connected QuickBooks account — "how does my business compare to similar businesses", "are my margins healthy", "am I spending too much", "benchmark my QuickBooks company". Do NOT use for industry research, for questions about which industries are most profitable in a location, for expected profit for a business type, or when the user supplies their own figures — those are answered by the Intuit QuickBooks benchmarking tools directly.
-- `ramp-spend-analysis` — runs on: ramp · by Ramp — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/ramp-public/skills/tree/main/skills/ramp-spend-analysis
+- **ramp-spend-analysis** — runs on: ramp · by Ramp — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub ramp-public/skills, folder skills/ramp-spend-analysis
   Ramp's own skill for spend by vendor, category or team over a date range, with card and bill spend kept separate.
-- `woocommerce-for-claude` — runs on: woocommerce · by WooCommerce — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/woocommerce/woocommerce-claude/tree/trunk
+- **woocommerce-for-claude** — runs on: woocommerce · by WooCommerce — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub woocommerce/woocommerce-claude, branch trunk
   WooCommerce's own plugin that turns a store into an MCP endpoint for Claude: revenue, orders, refunds, coupons, tax and product analytics from WooCommerce's analytics tables, plus workflow skills such as failed-order triage and payment-method review.
-- `xlsx` — runs on: excel · by Anthropic · READ-ONLY · grade current · public — upstream https://github.com/anthropics/skills/tree/main/skills/xlsx
+- **xlsx** — runs on: excel · by Anthropic · READ-ONLY · grade current · public — upstream: GitHub anthropics/skills, folder skills/xlsx
   Spreadsheet creation and manipulation — formulas, charts, data transformations. The usual last mile when a close artifact has to leave as a workbook.
 
 ## 7 · Forward-looking
 
 _After the period is shut_
 
-- `amz-stockout-prevention` — runs on: amazon-sp · by Amazon — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream https://github.com/amzn/selling-partner-agentic-toolkit/tree/main/skills/stockout-prevention
+- **amz-stockout-prevention** — runs on: amazon-sp · by Amazon — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream: GitHub amzn/selling-partner-agentic-toolkit, folder skills/stockout-prevention
   Amazon's own skill for FBA inventory health: days of cover from sales velocity, inbound-shipment gaps and restocking, with any price change drafted for the seller to approve.
-- `cash-flow` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
+- **cash-flow** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
   A 13-week cash projection built from open A/R and A/P, recurring items mined from history, and bank balances — opening balance tied to the bank before a single week is projected. Every projected line carries its basis.
-- `forecast` — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
+- **forecast** — runs on: quickbooks, csv · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
   A rolling forecast where actual months are locked and every forecast line names its driver — run-rate, growth, contract, seasonal, or manual with a stated reason. Assumption changes are logged as decision records.
-- `gusto-cash-forecasting` — runs on: gusto · by Gusto — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/Gusto/gusto-cli/tree/main/src/skills/cash-forecasting
+- **gusto-cash-forecasting** — runs on: gusto · by Gusto — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub Gusto/gusto-cli, folder src/skills/cash-forecasting
   Gusto's own skill projecting upcoming payroll cash needs from past payrolls, the general ledger and the pay schedule, split into wages, taxes, benefits and bank debits.
-- `hs-customer-retention` — runs on: hubspot · by HubSpot — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream https://github.com/HubSpot/agent-cli-skills/tree/main/customer-retention
-  Identify inactive/at-risk customers via CRM filters and create follow-up tasks at scale. Builds on `bulk-operations`; defers activity-creation specifics to `sales-execution`.
-- `metronome` — runs on: stripe · by Stripe — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/stripe/ai/tree/main/providers/claude/plugin/skills/metronome
+- **hs-customer-retention** — runs on: hubspot · by HubSpot — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream: GitHub HubSpot/agent-cli-skills, folder customer-retention
+  Identify inactive/at-risk customers via CRM filters and create follow-up tasks at scale. Builds on hs-bulk-operations; defers activity-creation specifics to the sales-execution skill.
+- **metronome** — runs on: stripe · by Stripe — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub stripe/ai, folder providers/claude/plugin/skills/metronome
   Usage-based billing through Stripe's official toolkit. Where revenue is metered rather than invoiced, this is upstream of every revenue number.
-- `qb-lending` — runs on: quickbooks · by Intuit — the platform vendor's own · READ-ONLY · grade current · public — upstream https://github.com/intuit/quickbooks-claude-plugin/tree/main/skills/lending
+- **qb-lending** — runs on: quickbooks · by Intuit — the platform vendor's own · READ-ONLY · grade current · public — upstream: GitHub intuit/quickbooks-claude-plugin, folder skills/lending
   QuickBooks Capital small-business financing: QuickBooks Term Loan, Line of Credit, Intuit Business Credit Card (issued by WebBank), and the QuickBooks Business Loan Marketplace. Use to explain how these products work (eligibility, rates, fees, terms), compare or choose between them, estimate loan payments (weekly/monthly payment, total interest, total repayment), and answer questions about the signed-in user's own QuickBooks Capital loans and lines of credit (balance, APR, repayment schedule, payoff, available credit), plus what similar businesses have borrowed. Use proactively when a funding need surfaces from payroll, cash-flow, or invoicing work to check for a drawable line of credit and, with consent, peer offers. Read-only guidance only: never makes payments, draws, or loan changes, and never gives a loan offer, rate, credit limit, or approval decision. Not for loan application status or non-QuickBooks-Capital products (SBA, invoice factoring, merchant cash advances, consumer loans).
-- `stripe-directory` — runs on: stripe · by Stripe — the platform vendor's own · MOVES-MONEY · grade current · public — upstream https://github.com/stripe/ai/tree/main/providers/claude/plugin/skills/stripe-directory
+- **stripe-directory** — runs on: stripe · by Stripe — the platform vendor's own · MOVES-MONEY · grade current · public — upstream: GitHub stripe/ai, folder providers/claude/plugin/skills/stripe-directory
   Resolves an external provider, merchant or nonprofit and its documented way to be engaged — pay, donate, subscribe, book or provision — through the Stripe CLI's Directory plugin. Pairs with stripe-pay when the engagement is a payment, such as paying a vendor's bill.

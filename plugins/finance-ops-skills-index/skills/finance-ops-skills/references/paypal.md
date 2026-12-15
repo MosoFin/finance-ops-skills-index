@@ -4,7 +4,7 @@
 
 - Reachability: **roadmap** — Committed — registration runbook written
 - Vertical: payments
-- Vendor skills repository: https://github.com/paypal/AI-Toolkit
+- Vendor skills repository: GitHub paypal/AI-Toolkit
 - Published there: 2 · indexed here: 4 · checked 2026-10-21
 - Repository licence: apache-2.0
 - Note: Both indexed, plus PayPal's agent-toolkit SDK and its older paypal-mcp-server. Both of those can process payments and refunds.
@@ -22,7 +22,7 @@
   - WRITES-DIRECT: Create, update and delete tools are switched on per category in code, with no confirmation step described.
   - MOVES-MONEY: pay_order processes payment for an order and create_refund refunds a captured payment.
 - Licence: apache-2.0
-- Upstream: https://github.com/paypal/agent-toolkit/tree/main
+- Upstream: GitHub paypal/agent-toolkit
 - Summary: PayPal's SDK for agent frameworks (OpenAI Agents SDK, LangChain, Vercel AI SDK, MCP): invoices, orders, payments, refunds, subscriptions, products and shipment tracking as callable tools.
 
 ### paypal-best-practices
@@ -36,7 +36,7 @@
   - READ-ONLY: Architecture and code guidance. Live operations are explicitly handed to the PayPal MCP server rather than performed here.
   - EVIDENCE-GATED: Requires reading the matching reference file before answering, and asks which SDK version is in use rather than assuming. Where three Fastlane variants exist it refuses to generate code until the user picks one.
 - Licence: apache-2.0
-- Upstream: https://github.com/paypal/AI-Toolkit/tree/main/skills/paypal-best-practices
+- Upstream: GitHub paypal/AI-Toolkit, folder skills/paypal-best-practices
 - Summary: PayPal integration guidance, code examples, and best practices. Use for checkout, card fields, BNPL, Pay Later, Venmo, subscriptions, invoicing, disputes, payouts, webhooks, APMs, JS SDK v5, JS SDK v6, createInstance, payment sessions, web components, Fastlane, payment links, donations, 3D Secure, vaulting, iDEAL, bank redirects, agentic commerce, or any PayPal architecture decision or code generation question.
 - Never: Hardcode credentials in generated code. | Mix the three Fastlane variants. | Recommend NVP/SOAP, v1/payments, Hosted Fields or Adaptive Payments. | Create orders client-side. | Execute API calls the MCP tools should handle.
 
@@ -51,7 +51,7 @@
   - WRITES-DIRECT: Tools such as create_invoice, update_subscription and create_product run without a described confirmation step.
   - MOVES-MONEY: pay_order processes payment and create_refund refunds a captured payment.
 - Licence: unclear
-- Upstream: https://github.com/paypal/paypal-mcp-server/tree/main
+- Upstream: GitHub paypal/paypal-mcp-server
 - Summary: PayPal's MCP server: invoices, orders, payments, refunds, disputes, subscriptions, products and shipment tracking. Last updated October 2025; PayPal's AI-Toolkit plugin is its newer route.
 
 ### paypal-routing
@@ -65,6 +65,6 @@
   - READ-ONLY: A routing table. It dispatches to commands and reference files and performs no operation itself; it is not user-invocable.
   - EVIDENCE-GATED: Requires generating code strictly from the fetched language snippet rather than falling back on training knowledge, and states that reference files override what the model already believes.
 - Licence: apache-2.0
-- Upstream: https://github.com/paypal/AI-Toolkit/tree/main/skills/paypal-routing
+- Upstream: GitHub paypal/AI-Toolkit, folder skills/paypal-routing
 - Summary: PayPal payments, subscriptions, checkout, invoices, disputes, webhooks, BNPL, Venmo, SDK, v5, v6, Fastlane, Braintree Fastlane, braintree-web, accelerated guest checkout. Routes PayPal developer questions to the right command or reference file.
 - Never: Fall back to training knowledge for implementation patterns when a snippet was fetched. | Load both Fastlane variants — the v5 and v6 component APIs differ.

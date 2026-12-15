@@ -4,7 +4,7 @@
 
 - Reachability: **roadmap** — Committed — registration runbook written
 - Vertical: crm
-- Vendor skills repository: https://github.com/HubSpot/agent-cli-skills
+- Vendor skills repository: GitHub HubSpot/agent-cli-skills
 - Published there: 15 · indexed here: 8 · checked 2026-10-21
 - Repository licence: apache-2.0
 - Note: Seven are revenue operations. The rest are CRM workflow and support.
@@ -25,9 +25,9 @@
   - AUDIT-TRAIL: The CLI's history command provides a recovery path after a bulk write.
   - EVIDENCE-GATED: Instructs that the CLI's own help is authoritative and that where this file contradicts it, the CLI's help wins and the user is told.
 - Licence: apache-2.0
-- Upstream: https://github.com/HubSpot/agent-cli-skills/tree/main/bulk-operations
+- Upstream: GitHub HubSpot/agent-cli-skills, folder bulk-operations
 - Summary: Foundation patterns for the HubSpot CLI — JSONL piping, batch read, pagination, dry-run/digest/confirm for destructive ops, and the CLI's history command for recovery. Every other skill builds on this one.
-- Never: Spawn one CLI process per record — batch reads are native. | Run a destructive operation without the dry-run and confirm escalation. | Trust this file over the CLI's own help.
+- Never: Run the CLI once for each record — batch reads are native. | Run a destructive operation without the dry-run and confirm escalation. | Trust this file over the CLI's own help.
 
 ### hs-crm-data-quality
 
@@ -41,8 +41,8 @@
   - HUMAN-APPROVAL: Always dry-run first; Destructive operations are gated by the dry-run, digest and confirm flow in hs-bulk-operations, which this skill requires reading first. That dependency is indexed here.
   - EVIDENCE-GATED: Property names are listed from the live schema rather than guessed.
 - Licence: apache-2.0
-- Upstream: https://github.com/HubSpot/agent-cli-skills/tree/main/crm-data-quality
-- Summary: Find incomplete records, normalize field values in bulk, dedupe with the CLI's merge command, and audit custom properties. Builds on `bulk- operations` for JSONL piping and dry-run/digest/confirm.
+- Upstream: GitHub HubSpot/agent-cli-skills, folder crm-data-quality
+- Summary: Find incomplete records, normalize field values in bulk, dedupe with the CLI's merge command, and audit custom properties. Builds on hs-bulk-operations for JSONL piping and dry-run/digest/confirm.
 - Never: Merge without a dry run. | Guess a property name. | Skip the pagination loop above 100 results.
 
 ### hs-crm-lookup
@@ -56,7 +56,7 @@
   - READ-ONLY: States it outright. Any write that follows a lookup is gated by hs-bulk-operations.
   - EVIDENCE-GATED: Schemas drift, so properties are read from the live schema rather than a hardcoded table.
 - Licence: apache-2.0
-- Upstream: https://github.com/HubSpot/agent-cli-skills/tree/main/crm-lookup
+- Upstream: GitHub HubSpot/agent-cli-skills, folder crm-lookup
 - Summary: Find a specific CRM record by ID, email, domain, or name fragment, and traverse associations for the full account picture.
 - Never: Write. Any write belongs to the gated flow in hs-bulk-operations. | Hardcode a property table across portals.
 
@@ -72,8 +72,8 @@
   - EVIDENCE-GATED: Schema is portal-specific, so every churn-signal property is verified before it is filtered on.
   - HUMAN-APPROVAL: Destructive operations are gated by the dry-run, digest and confirm flow in hs-bulk-operations, which this skill requires reading first. That dependency is indexed here.
 - Licence: apache-2.0
-- Upstream: https://github.com/HubSpot/agent-cli-skills/tree/main/customer-retention
-- Summary: Identify inactive/at-risk customers via CRM filters and create follow-up tasks at scale. Builds on `bulk-operations`; defers activity-creation specifics to `sales-execution`.
+- Upstream: GitHub HubSpot/agent-cli-skills, folder customer-retention
+- Summary: Identify inactive/at-risk customers via CRM filters and create follow-up tasks at scale. Builds on hs-bulk-operations; defers activity-creation specifics to the sales-execution skill.
 - Never: Filter on a property without verifying it exists in this portal. | Create tasks in bulk without the dry-run and confirm flow.
 
 ### hs-deal-management
@@ -88,7 +88,7 @@
   - HUMAN-APPROVAL: Destructive operations are gated by the dry-run, digest and confirm flow in hs-bulk-operations, which this skill requires reading first. That dependency is indexed here.
   - EVIDENCE-GATED: Pipeline and stage IDs are portal-specific and must be discovered at runtime, never hardcoded across portals.
 - Licence: apache-2.0
-- Upstream: https://github.com/HubSpot/agent-cli-skills/tree/main/deal-management
+- Upstream: GitHub HubSpot/agent-cli-skills, folder deal-management
 - Summary: Run the full deal lifecycle from CLI — discover pipelines/stages, qualify MQLs into deals with associations, advance/reassign in bulk, hunt stalled deals, and close.
 - Never: Hardcode a pipeline or stage ID. | Run a bulk write without the dry-run and confirm flow.
 
@@ -104,7 +104,7 @@
   - EVIDENCE-GATED: Every enum value is verified against the live schema before being written, rather than assumed.
   - HUMAN-APPROVAL: Destructive operations are gated by the dry-run, digest and confirm flow in hs-bulk-operations, which this skill requires reading first. That dependency is indexed here.
 - Licence: apache-2.0
-- Upstream: https://github.com/HubSpot/agent-cli-skills/tree/main/quote-to-cash
+- Upstream: GitHub HubSpot/agent-cli-skills, folder quote-to-cash
 - Summary: Build the product catalog, assemble quotes (line items + associations to deals), and track invoices and subscriptions through to revenue.
 - Never: Hardcode a property table. | Write an enum value without verifying it first. | Imply a CLI-created quote is anything but a draft — approval routing, share links, PDF generation and invoice creation need the HubSpot UI.
 
@@ -119,7 +119,7 @@
   - READ-ONLY: Briefings, pipeline snapshots and win/loss analysis. Reads only.
   - EVIDENCE-GATED: Carries the correctness rule that matters most for reporting: search and list cap at 100 rows, and a result of exactly 100 is almost always truncated, so it must be paginated before aggregating. It also warns that every CRM value returns as a string — amounts must be converted before arithmetic and booleans compared as strings — which is exactly how a silently wrong total gets produced.
 - Licence: apache-2.0
-- Upstream: https://github.com/HubSpot/agent-cli-skills/tree/main/sales-reporting
+- Upstream: GitHub HubSpot/agent-cli-skills, folder sales-reporting
 - Summary: Daily briefings, pipeline snapshots, and win/loss analysis from the terminal — closing-this-week, open pipeline by stage/owner, and closed- won vs closed-lost over a period.
 - Never: Aggregate a result of exactly 100 rows without paginating first. | Do arithmetic on a property value without converting it from string. | Hardcode portal-specific stage IDs.
 
@@ -133,6 +133,6 @@
 - Trust badges: WRITES-DIRECT
   - WRITES-DIRECT: The main skill makes quick field updates and reports the change afterwards. Contact import and call logging show a confirmation before writing.
 - Licence: unclear
-- Upstream: https://github.com/HubSpot/hubspot-mcp-plugins/tree/main/HubSpot-Sales
-- Summary: HubSpot's official Claude plugin on its hosted MCP server (mcp.hubspot.com): contact lookup, call prep, daily brief, follow-up drafting, call logging, contact import and pipeline overview.
+- Upstream: GitHub HubSpot/hubspot-mcp-plugins, folder HubSpot-Sales
+- Summary: HubSpot's official Claude plugin on HubSpot's own hosted MCP server: contact lookup, call prep, daily brief, follow-up drafting, call logging, contact import and pipeline overview.
 - Never: Guess a deal stage when more than one could fit; it asks instead.

@@ -18,7 +18,7 @@ Seven are revenue operations. The rest are CRM workflow and support.
 ### From HubSpot
 
 - **[HubSpot Sales plugin](../../skills/hubspot-sales-plugin/README.md)** — Plugin · Changes records without asking first · needs HubSpot account sign-in · [source](https://github.com/HubSpot/hubspot-mcp-plugins/tree/main/HubSpot-Sales)
-  HubSpot's official Claude plugin on its hosted MCP server (mcp.hubspot.com): contact lookup, call prep, daily brief, follow-up drafting, call logging, contact import and pipeline overview.
+  HubSpot's official Claude plugin on HubSpot's own hosted MCP server: contact lookup, call prep, daily brief, follow-up drafting, call logging, contact import and pipeline overview.
 - **[bulk-operations](../../skills/hs-bulk-operations/README.md)** — Skill · Changes records only after you approve · needs object types in this portal · [source](https://github.com/HubSpot/agent-cli-skills/tree/main/bulk-operations)
   Foundation patterns for the HubSpot CLI — JSONL piping, batch read, pagination, dry-run/digest/confirm for destructive ops, and the CLI's history command for recovery.
 - **[crm-data-quality](../../skills/hs-crm-data-quality/README.md)** — Skill · Changes records only after you approve · needs live property schema · [source](https://github.com/HubSpot/agent-cli-skills/tree/main/crm-data-quality)

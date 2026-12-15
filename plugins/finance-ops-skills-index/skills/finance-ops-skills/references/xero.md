@@ -4,7 +4,7 @@
 
 - Reachability: **roadmap** — Committed — registration runbook written
 - Vertical: accounting
-- Vendor skills repository: https://github.com/XeroAPI/xero-mcp-server
+- Vendor skills repository: GitHub XeroAPI/xero-mcp-server
 - Published there: 0 · indexed here: 2 · checked 2026-10-21
 - Note: No vendor-published skills. Xero publishes an official MCP server (51 tools, including create-payment and manual journals, no confirmation step) and example agents (xero-agent-toolkit); both indexed.
 
@@ -20,7 +20,7 @@
 - Trust badges: WRITES-DIRECT
   - WRITES-DIRECT: The examples connect to the Xero MCP Server and inherit its write tools, which have no confirmation step.
 - Licence: mit
-- Upstream: https://github.com/XeroAPI/xero-agent-toolkit/tree/main
+- Upstream: GitHub XeroAPI/xero-agent-toolkit
 - Summary: Xero's example agents (LangChain, OpenAI Agents SDK, Google ADK) built on the Xero MCP Server. For developers building their own Xero agent.
 
 ### xero-mcp-server
@@ -33,5 +33,5 @@
 - Trust badges: WRITES-DIRECT
   - WRITES-DIRECT: 25 of its tools create, update, delete or approve records, among them create-payment, create-bank-transaction, create-manual-journal and approve-payroll-timesheet. The README describes no confirmation step before a write.
 - Licence: mit
-- Upstream: https://github.com/XeroAPI/xero-mcp-server/tree/main
+- Upstream: GitHub XeroAPI/xero-mcp-server
 - Summary: Xero's official MCP server: 51 tools over invoices, contacts, payments, bank transactions, manual journals, payroll timesheets and reports (P&L, balance sheet, trial balance, aged receivables and payables).
