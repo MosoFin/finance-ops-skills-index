@@ -5,7 +5,7 @@
 - Reachability: **candidate** — Evaluated, not yet committed
 - Vertical: ecommerce
 - **No vendor-published skills found** as of 2026-10-21.
-- Note: No vendor-published skills or MCP server. One community developer plugin is indexed by owner decision (OrcaQubits bigcommerce-commerce, 39 stars). Store data is reached through the Mosofin gateway: see docs.mosofin.com for the BigCommerce configuration.
+- Note: No vendor-published skills or MCP server. One community developer plugin is indexed by owner decision (OrcaQubits bigcommerce-commerce, 39 stars). Store data is reached through the Mosofin gateway: see Mosofin's documentation for the BigCommerce configuration.
 
 ## Indexed skills
 
@@ -17,7 +17,7 @@
 - Grade current: yes
 - Graded version: SKILL.md sha256:e57cb469e0e14f93 · upstream commit 30cd25c74c8a · checked 2026-10-21
 - Trust badges: READ-ONLY
-  - READ-ONLY: Developer guidance and code generation; its hooks check commands and secrets. It does not connect to a store by itself.
+  - READ-ONLY: Developer guidance and code generation; its hooks check commands and private keys. It does not connect to a store by itself.
 - Licence: unclear
-- Upstream: https://github.com/OrcaQubits/agentic-commerce-skills-plugins/tree/main/bigcommerce-commerce
+- Upstream: GitHub repository OrcaQubits/agentic-commerce-skills-plugins, folder bigcommerce-commerce
 - Summary: A community plugin of BigCommerce developer skills (REST and GraphQL APIs, orders, payments, catalog, checkout, Stencil, app development). Not published by BigCommerce, which publishes no agent skills; listed by owner decision with 39 stars.

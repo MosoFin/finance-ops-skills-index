@@ -4,9 +4,9 @@
 
 - Reachability: **roadmap** — Committed — registration runbook written
 - Vertical: payments
-- Vendor skills repository: https://github.com/square/square-mcp-server
+- Vendor skills repository: GitHub repository square/square-mcp-server
 - Published there: 0 · indexed here: 1 · checked 2026-10-21
-- Note: No skills, but Square publishes an official MCP server (square/square-mcp-server, beta) and runs a hosted one at mcp.squareup.com/mcp, which it recommends. Indexed as square-mcp-server.
+- Note: No skills, but Square publishes an official MCP server (square/square-mcp-server, beta) and runs a hosted one, which it recommends. Indexed as square-mcp-server.
 - Vendor-hosted MCP server: yes, run by Square. Connect it from the vendor's own instructions. It is not on GitHub, so it is not tracked for changes. Square's hosted server with OAuth sign-in, which Square recommends over running square-mcp-server yourself.
 
 ## Indexed skills
@@ -22,5 +22,5 @@
   - WRITES-DIRECT: Write calls are allowed unless DISALLOW_WRITES=true is set; no confirmation step is described.
   - MOVES-MONEY: Covers the payments, refunds and checkout APIs, so it can take payments and issue refunds.
 - Licence: apache-2.0
-- Upstream: https://github.com/square/square-mcp-server/tree/main
-- Summary: Square's official MCP server (beta), generated from Square's API: payments, refunds, orders, invoices, catalog, inventory, customers, disputes and more. Square recommends its hosted server at mcp.squareup.com/mcp with OAuth sign-in.
+- Upstream: GitHub repository square/square-mcp-server
+- Summary: Square's official MCP server (beta), generated from Square's API: payments, refunds, orders, invoices, catalog, inventory, customers, disputes and more. Square recommends its hosted server with OAuth sign-in.

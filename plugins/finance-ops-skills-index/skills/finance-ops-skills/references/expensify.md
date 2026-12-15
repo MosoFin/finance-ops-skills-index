@@ -4,7 +4,7 @@
 
 - Reachability: **listed** — Listed for its AI agent tools; a Mosofin connection has not been assessed
 - Vertical: spend
-- Vendor skills repository: https://github.com/Expensify/expensify-plugin
+- Vendor skills repository: GitHub repository Expensify/expensify-plugin
 - Published there: 2 · indexed here: 2 · checked 2026-10-27
 - Repository licence: mit
 - Note: Expensify's own Claude plugin (Expensify/expensify-plugin) has two read-only skills, both indexed: a spend brief and a flux analysis. They run on Expensify's hosted server, which is also read-only.
@@ -22,7 +22,7 @@
 - Trust badges: READ-ONLY
   - READ-ONLY: Reads spend through Expensify's MCP server and reports; it changes nothing.
 - Licence: mit
-- Upstream: https://github.com/Expensify/expensify-plugin/tree/main/skills/flux-analysis
+- Upstream: GitHub repository Expensify/expensify-plugin, folder skills/flux-analysis
 - Summary: Expensify's own skill comparing spend across two periods, naming the biggest movers by category and vendor.
 
 ### expensify-spend-brief
@@ -35,5 +35,5 @@
 - Trust badges: READ-ONLY
   - READ-ONLY: Reads spend through Expensify's MCP server and reports; it changes nothing.
 - Licence: mit
-- Upstream: https://github.com/Expensify/expensify-plugin/tree/main/skills/spend-brief
+- Upstream: GitHub repository Expensify/expensify-plugin, folder skills/spend-brief
 - Summary: Expensify's own skill for a plain-English spend summary for a period: totals by category, person and vendor, with anomalies flagged.

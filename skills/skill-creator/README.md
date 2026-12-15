@@ -12,7 +12,7 @@ Guidance for authoring skills — structure, progressive disclosure, bundled res
 |---|---|
 | Publisher | Anthropic |
 | Type | Skill |
-| Stage | 0 — Setup |
+| Stage | 0 — Getting connected |
 | Works with | any |
 | Source | [`anthropics/skills/skills/skill-creator`](https://github.com/anthropics/skills/tree/main/skills/skill-creator) |
 | License | `proprietary-anthropic` |

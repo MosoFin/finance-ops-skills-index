@@ -104,7 +104,7 @@ marked stale and a human re-reads it. The list is cheap — the grade is the pro
 
 Ordered by when you need it, not alphabetically.
 
-### 0 · Setup
+### 0 · Getting connected
 
 *Once per client, before any close*
 

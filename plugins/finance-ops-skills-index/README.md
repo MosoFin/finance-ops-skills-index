@@ -2,17 +2,17 @@
 
 # Finance & Ops Skills Index
 
-Find the agent skills that software vendors publish for their own finance and business-operations products — accounting, payments, e-commerce, CRM — and see how far each can be trusted before you install it.
+Find the agent skills that software vendors publish for their own finance and business-operations products — accounting, payments, e-commerce, CRM — and see how far each can be trusted before you use it.
 
 ## What it does
 
-The plugin adds one skill, `finance-ops-skills`. Tell Claude a finance or operations goal — close the month, reconcile the bank, collect overdue invoices, forecast cash — and it first confirms which platforms you use, then answers with a plan: one skill per step that runs on those platforms, and the steps nothing in the index covers yet. It also answers whether skills exist for a platform and whether one is safe to use. Everything comes from a catalog bundled in the plugin: for each skill, the upstream link, who published it (the vendor itself, or a third party), its licence, and what it can do — can it write to your books, can it move money, does it send your prompts to the vendor. Vendors with nothing published are listed as such rather than left out.
+The plugin adds one skill, `finance-ops-skills`. Tell Claude a finance or operations goal — close the month, reconcile the bank, collect overdue invoices, forecast cash — and it first confirms which platforms you use, then answers with a plan: one skill per step that runs on those platforms, and the steps nothing in the index covers yet. It also answers whether skills exist for a platform and whether one is safe to use. Everything comes from a catalog bundled in the plugin: for each skill, the upstream location, who published it (the vendor itself, or a third party), its licence, and what it can do — can it write to your books, can it move money, does it send your prompts to the vendor. Vendors with nothing published are listed as such rather than left out.
 
 Catalog as of **2026-10-27** · 101 skills · 50 vendors.
 
 ## How to use it
 
-Install it, then ask in plain language:
+Add it, then ask in plain language:
 
 - "Help me close September."
 - "We're on Xero and Stripe — what should I use for month-end?"
@@ -22,9 +22,9 @@ Install it, then ask in plain language:
 - "Is there a Stripe skill that moves money, and does it ask first?"
 - "What should I use to reconcile Shopify payouts?"
 
-On claude.ai and in Cowork, add it from **Customize > Plugins**. In Claude Code, follow [Install and manage plugins](https://code.claude.com/docs/en/plugins/install); the marketplace is this repository, [MosoFin/finance-ops-skills-index](https://github.com/MosoFin/finance-ops-skills-index). In other agents, follow that agent's own instructions for adding a skill.
+In the Claude apps and in Cowork, add it from **Customize > Plugins**. In Claude Code, add it from the plugin manager; the marketplace is the GitHub repository MosoFin/finance-ops-skills-index. In other agents, follow that agent's own instructions for adding a skill.
 
-The plugin never installs a vendor skill for you. Follow the upstream link it gives you and install from the vendor.
+The plugin never adds a vendor skill for you. It names where each skill is published, and you add it from the vendor.
 
 ## Disclosure
 
@@ -32,7 +32,7 @@ MosoFin publishes this index and some of the skills it lists. Answers can recomm
 
 ## Data
 
-The plugin sends nothing anywhere. It has no MCP server, no hooks and no scripts, makes no network calls and holds no credentials; it reads only its own bundled Markdown files. The vendor skills it points to are separate software with their own data practices, which the catalog notes where they send telemetry.
+The plugin sends nothing anywhere. It has no MCP server, no hooks and no scripts, makes no network calls and holds no sign-in details; it reads only its own bundled Markdown files. The vendor skills it points to are separate software with their own data practices, which the catalog notes where they send telemetry.
 
 ## Coverage
 
@@ -42,4 +42,4 @@ The full table is in `skills/finance-ops-skills/references/INDEX.md`.
 
 ## Source and licence
 
-Generated from the data files in [MosoFin/finance-ops-skills-index](https://github.com/MosoFin/finance-ops-skills-index), which re-checks every upstream pointer daily. MIT licensed; see `LICENSE`. The vendor skills it lists are licensed by their publishers.
+Generated from the data files in the GitHub repository MosoFin/finance-ops-skills-index, which re-checks every upstream pointer daily. MIT licensed; see `LICENSE`. The vendor skills it lists are licensed by their publishers.

@@ -4,7 +4,7 @@
 
 - Reachability: **costly** — Reachable only at material cost
 - Vertical: ecommerce
-- Vendor skills repository: https://github.com/woocommerce/agent-skills
+- Vendor skills repository: GitHub repository woocommerce/agent-skills
 - Published there: 2 · indexed here: 4 · checked 2026-10-21
 - Repository licence: gpl-2.0
 - Note: WooCommerce's two published skills are developer tools (an Abilities API guide and a stale-PR audit); both are indexed by owner decision. For store data, WooCommerce publishes WooCommerce for Claude (woocommerce/woocommerce-claude), which is indexed, on top of WordPress's official MCP Adapter.
@@ -21,7 +21,7 @@
 - Trust badges: READ-ONLY
   - READ-ONLY: Guides code changes in an extension repository; it does not touch store or ledger data.
 - Licence: gpl-2.0
-- Upstream: https://github.com/woocommerce/agent-skills/tree/trunk/skills/abilities-api-implement
+- Upstream: GitHub repository woocommerce/agent-skills, folder skills/abilities-api-implement
 - Summary: WooCommerce's developer skill for registering WordPress Abilities API capabilities in a WooCommerce extension. For developers building store integrations, not for running a store's books.
 
 ### wc-stale-pr-audit
@@ -34,7 +34,7 @@
 - Trust badges: READ-ONLY
   - READ-ONLY: Produces a private checklist report about pull requests; it changes no store data.
 - Licence: gpl-2.0
-- Upstream: https://github.com/woocommerce/agent-skills/tree/trunk/skills/woocommerce-stale-pr-audit
+- Upstream: GitHub repository woocommerce/agent-skills, folder skills/woocommerce-stale-pr-audit
 - Summary: WooCommerce's maintainer skill for reviewing stale pull requests in WooCommerce's own repository. Listed because WooCommerce publishes it; it is not a store-operations skill.
 
 ### woocommerce-for-claude
@@ -45,11 +45,11 @@
 - Grade current: yes
 - Graded version: SKILL.md sha256:4df9beacae7a8b0a · upstream commit 39714fb0cb95 · checked 2026-10-21
 - Trust badges: READ-ONLY, PII-MINIMISING, HUMAN-APPROVAL
-  - READ-ONLY: Its tools are analytics reads (totals, breakdowns, series, rows). Setup creates a read-only REST API key by default; the merchant can switch it to read and write.
+  - READ-ONLY: Its tools are analytics reads (totals, breakdowns, series, rows). Setup creates a read-only REST access key by default; the merchant can switch it to read and write.
   - PII-MINIMISING: Analytics answers are aggregated by design; individual names, emails and addresses are not surfaced, and row results are pseudonymised.
   - HUMAN-APPROVAL: A query over more than 365 days stops for approval after showing a cost estimate.
 - Licence: gpl-3.0
-- Upstream: https://github.com/woocommerce/woocommerce-claude/tree/trunk
+- Upstream: GitHub repository woocommerce/woocommerce-claude
 - Summary: WooCommerce's own plugin that turns a store into an MCP endpoint for Claude: revenue, orders, refunds, coupons, tax and product analytics from WooCommerce's analytics tables, plus workflow skills such as failed-order triage and payment-method review.
 - Never: Surface individual customer names, emails or addresses in analytics answers.
 
@@ -63,6 +63,6 @@
 - Trust badges: WRITES-DIRECT
   - WRITES-DIRECT: Executes whatever abilities a site registers and marks public, with per-ability permission checks but no built-in confirmation step. Abilities are private by default, so nothing is exposed until the site owner opts in.
 - Licence: gpl-2.0
-- Upstream: https://github.com/WordPress/mcp-adapter/tree/trunk
+- Upstream: GitHub repository WordPress/mcp-adapter
 - Summary: The official WordPress package that exposes a site's registered abilities as MCP tools. WooCommerce for Claude builds on the same layer; what it can do depends entirely on which abilities a site makes public.
 - Never: Expose an ability the site has not marked public.

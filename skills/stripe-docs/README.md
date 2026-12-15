@@ -12,7 +12,7 @@ Use when the user or agent needs to read, search, or look up Stripe documentatio
 |---|---|
 | Publisher | Stripe — the platform vendor's own |
 | Type | Skill |
-| Stage | 0 — Setup |
+| Stage | 0 — Getting connected |
 | Works with | [Stripe](../../connectors/stripe/README.md) |
 | Source | [`stripe/ai/providers/claude/plugin/skills/stripe-docs`](https://github.com/stripe/ai/tree/main/providers/claude/plugin/skills/stripe-docs) |
 | License | `mit` |

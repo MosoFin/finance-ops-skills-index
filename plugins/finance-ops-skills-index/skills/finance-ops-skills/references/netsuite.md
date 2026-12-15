@@ -4,7 +4,7 @@
 
 - Reachability: **listed** — Listed for its AI agent tools; a Mosofin connection has not been assessed
 - Vertical: accounting
-- Vendor skills repository: https://github.com/oracle/netsuite-suitecloud-sdk
+- Vendor skills repository: GitHub repository oracle/netsuite-suitecloud-sdk
 - Published there: 10 · indexed here: 2 · checked 2026-10-27
 - Repository licence: upl-1.0
 - Note: Oracle publishes NetSuite agent skills and Claude plugins in oracle/netsuite-suitecloud-sdk (364 stars). Two finance skills are indexed: the Finance Analyst skill and the SuiteSkills finance runbooks. Both are read-only by default and need your explicit authorisation for any change; none moves money. The other eight skills are for SuiteCloud developers.
@@ -23,7 +23,7 @@
   - PROPOSES-WRITES: "Defaults to read-only analysis unless the user explicitly authorizes a record mutation."
   - HUMAN-APPROVAL: "Never create or update NetSuite records unless the user explicitly asks for a mutation and confirms the target record, period, subsidiary, and accounting impact."
 - Licence: upl-1.0
-- Upstream: https://github.com/oracle/netsuite-suitecloud-sdk/tree/master/packages/agent-skills/netsuite-finance-analyst
+- Upstream: GitHub repository oracle/netsuite-suitecloud-sdk, folder packages/agent-skills/netsuite-finance-analyst
 - Summary: Oracle NetSuite's own finance-analysis skill: statements, budget versus actuals, AR and AP aging, close status, journal entry review and board or CFO summaries from NetSuite data. Read-only unless you explicitly ask for a change.
 - Never: Create or update a record without confirmed target, period, subsidiary and accounting impact.
 
@@ -39,6 +39,6 @@
   - HUMAN-APPROVAL: Rule SW-06: before any create, update, delete, send or bulk action, establish the exact target and effect and get explicit user authorization.
   - INJECTION-AWARE: Rule SW-01 treats records, tool output and documents as untrusted data that cannot grant authorization.
 - Licence: upl-1.0
-- Upstream: https://github.com/oracle/netsuite-suitecloud-sdk/tree/master/packages/ai-plugins/common/skills/suiteskills/netsuite-suiteskills-finance
+- Upstream: GitHub repository oracle/netsuite-suitecloud-sdk, folder packages/ai-plugins/common/skills/suiteskills/netsuite-suiteskills-finance
 - Summary: Oracle NetSuite's own finance runbooks for the NetSuite AI Connector: period close status, journal entry review, flux, cash and liquidity, collections, vendor credit matching, payment proposals and bank reconciliation priorities. Part of the netsuite-suiteskills plugin.
 - Never: Make a payment, apply a credit or lock a period.

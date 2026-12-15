@@ -4,9 +4,9 @@
 
 - Reachability: **listed** — Listed for its AI agent tools; a Mosofin connection has not been assessed
 - Vertical: banking
-- Vendor skills repository: https://github.com/plaid/ai-coding-toolkit
+- Vendor skills repository: GitHub repository plaid/ai-coding-toolkit
 - Published there: 0 · indexed here: 0 · checked 2026-10-27
-- Note: Plaid's GitHub toolkit (plaid/ai-coding-toolkit) is for developers building Plaid integrations and works only on sandbox data, so it is not indexed. Plaid's hosted servers (api.dashboard.plaid.com/mcp and data-partner.mcp.plaid.com/mcp) serve developers and data partners, not a business's own bank data.
+- Note: Plaid's GitHub toolkit (plaid/ai-coding-toolkit) is for developers building Plaid integrations and works only on sandbox data, so it is not indexed. Plaid's hosted servers serve developers and data partners, not a business's own bank data.
 
 ## Indexed skills
 

@@ -12,7 +12,7 @@ The official WordPress package that exposes a site's registered abilities as MCP
 |---|---|
 | Publisher | WordPress — the platform vendor's own |
 | Type | MCP server — tools Claude can call |
-| Stage | 0 — Setup |
+| Stage | 0 — Getting connected |
 | Works with | [WooCommerce](../../connectors/woocommerce/README.md) |
 | Source | [`WordPress/mcp-adapter`](https://github.com/WordPress/mcp-adapter/tree/trunk) |
 | License | `gpl-2.0` |

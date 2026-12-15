@@ -12,7 +12,7 @@ Xero's example agents (LangChain, OpenAI Agents SDK, Google ADK) built on the Xe
 |---|---|
 | Publisher | Xero — the platform vendor's own |
 | Type | Developer toolkit |
-| Stage | 0 — Setup |
+| Stage | 0 — Getting connected |
 | Works with | [Xero](../../connectors/xero/README.md) |
 | Source | [`XeroAPI/xero-agent-toolkit`](https://github.com/XeroAPI/xero-agent-toolkit/tree/main) |
 | License | `mit` |
