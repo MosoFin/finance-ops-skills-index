@@ -8,7 +8,7 @@
 - Published there: 60 · indexed here: 7 · checked 2026-09-20
 - Repository licence: mit
 - Note: The repo ships the same 10 skills under six provider directories; 10 unique. Seven are payments, Connect, billing, tax or paying vendors (stripe-directory). The other three build Stripe apps, provision infrastructure or upgrade SDKs.
-- Vendor-hosted MCP server: https://mcp.stripe.com (run by Stripe, not on GitHub, so not tracked for changes). Stripe's hosted MCP server, named in the stripe/ai README.
+- Vendor-hosted MCP server: yes, run by Stripe. Connect it from the vendor's own instructions. It is not on GitHub, so it is not tracked for changes. Stripe's hosted MCP server, named in the stripe/ai README.
 
 ## Indexed skills
 
@@ -112,10 +112,10 @@
 - Grade current: yes
 - Graded version: SKILL.md sha256:2a085814fdb5f8a4 · upstream commit 9dde68ae5ef3 · checked 2026-09-20
 - Trust badges: MOVES-MONEY, HUMAN-APPROVAL, EVIDENCE-GATED
-  - MOVES-MONEY: `stripe pay` transfers funds from the authenticated Stripe business to another. This and stripe-directory, which hands payments to it, are the entries in the index that move real money.
-  - HUMAN-APPROVAL: The exact command must be shown and confirmed before running, `--agent` or `--json` used first so the transfer can be reviewed, and `-y` withheld until after that review. A transfer also requires the user to have asked for it explicitly.
+  - MOVES-MONEY: Its pay command transfers funds from the authenticated Stripe business to another. This and stripe-directory, which hands payments to it, are the entries in the index that move real money.
+  - HUMAN-APPROVAL: The exact command must be shown and confirmed before running, a review output used first so the transfer can be checked, and the skip-confirmation option withheld until after that review. A transfer also requires the user to have asked for it explicitly.
   - EVIDENCE-GATED: Nothing is guessed — not the handle, financial account, amount, currency or memo. Missing setup stops the transfer and is explained rather than retried, and fee and delivery timing are reported before confirmation rather than assumed free or instant.
 - Licence: mit
 - Upstream: https://github.com/stripe/ai/tree/main/providers/claude/plugin/skills/stripe-pay
 - Summary: Stripe's own skill for payment flows. The merchant-side counterpart to reconciling Stripe settlements and fees against the ledger.
-- Never: Send money unless the user explicitly asked for the transfer. | Pass `-y` or `--yes` before the reviewed transfer is confirmed. | Print a full API key back to the user. | Retry a transfer whose recipient setup is incomplete.
+- Never: Send money unless the user explicitly asked for the transfer. | Skip the confirmation step before the reviewed transfer is confirmed. | Show the full Stripe key to the user. | Retry a transfer whose recipient setup is incomplete.

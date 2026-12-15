@@ -8,7 +8,7 @@
 - Published there: 2 · indexed here: 2 · checked 2026-10-27
 - Repository licence: mit
 - Note: Expensify's own Claude plugin (Expensify/expensify-plugin) has two read-only skills, both indexed: a spend brief and a flux analysis. They run on Expensify's hosted server, which is also read-only.
-- Vendor-hosted MCP server: https://www.expensify.com/mcp (run by Expensify, not on GitHub, so not tracked for changes). Read-only.
+- Vendor-hosted MCP server: yes, run by Expensify. Connect it from the vendor's own instructions. It is not on GitHub, so it is not tracked for changes. Read-only.
 
 ## Indexed skills
 

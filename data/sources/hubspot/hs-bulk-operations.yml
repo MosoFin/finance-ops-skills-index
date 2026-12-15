@@ -3,8 +3,8 @@ title: bulk-operations
 origin: third-party
 authority: first-party
 stage: 2
-summary: Foundation patterns for the `hubspot` CLI — JSONL piping, batch read, pagination,
-  dry-run/digest/confirm for destructive ops, and `hubspot history` for recovery. Every other
+summary: Foundation patterns for the HubSpot CLI — JSONL piping, batch read, pagination,
+  dry-run/digest/confirm for destructive ops, and the CLI's history command for recovery. Every other
   skill builds on this one.
 tiers:
 - PROPOSES-WRITES
@@ -18,9 +18,9 @@ tier_notes:
   HUMAN-APPROVAL: It is where the dry-run, digest and confirm escalation for destructive operations
     is defined. The other HubSpot entries inherit their gating from here, which is why their
     grades depend on this file.
-  AUDIT-TRAIL: '`hubspot history` provides a recovery path after a bulk write.'
-  EVIDENCE-GATED: Instructs that `--help` is authoritative and that where this file contradicts
-    it, `--help` wins and the user is told.
+  AUDIT-TRAIL: The CLI's history command provides a recovery path after a bulk write.
+  EVIDENCE-GATED: Instructs that the CLI's own help is authoritative and that where this file contradicts
+    it, the CLI's help wins and the user is told.
 systems:
 - hubspot
 inputs:
@@ -45,7 +45,7 @@ outputs:
 never:
 - Spawn one CLI process per record — batch reads are native.
 - Run a destructive operation without the dry-run and confirm escalation.
-- Trust this file over `hubspot --help`.
+- Trust this file over the CLI's own help.
 upstream:
   repo: HubSpot/agent-cli-skills
   path: bulk-operations

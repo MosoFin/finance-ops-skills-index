@@ -8,7 +8,7 @@
 - Published there: 29 · indexed here: 5 · checked 2026-10-27
 - Repository licence: mit
 - Note: Ramp publishes 29 agent skills (ramp-public/skills) and a command-line tool. Indexed: spend analysis, spend audit, bill review, expense completion, and the CLI. The skills ask before changing anything; the CLI can approve bills and reimbursements, and can sign in read-only. Travel booking and agent-purchase skills are not indexed.
-- Vendor-hosted MCP server: https://mcp.ramp.com/mcp (run by Ramp, not on GitHub, so not tracked for changes). Ramp's hosted MCP server; the indexed skills also run on it.
+- Vendor-hosted MCP server: yes, run by Ramp. Connect it from the vendor's own instructions. It is not on GitHub, so it is not tracked for changes. Ramp's hosted MCP server; the indexed skills also run on it.
 
 ## Indexed skills
 

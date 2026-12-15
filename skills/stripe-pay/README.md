@@ -21,8 +21,8 @@ Stripe's own skill for payment flows. The merchant-side counterpart to reconcili
 
 ## Why these badges
 
-- **`MOVES-MONEY`** — `stripe pay` transfers funds from the authenticated Stripe business to another. This and stripe-directory, which hands payments to it, are the entries in the index that move real money.
-- **`HUMAN-APPROVAL`** — The exact command must be shown and confirmed before running, `--agent` or `--json` used first so the transfer can be reviewed, and `-y` withheld until after that review. A transfer also requires the user to have asked for it explicitly.
+- **`MOVES-MONEY`** — Its pay command transfers funds from the authenticated Stripe business to another. This and stripe-directory, which hands payments to it, are the entries in the index that move real money.
+- **`HUMAN-APPROVAL`** — The exact command must be shown and confirmed before running, a review output used first so the transfer can be checked, and the skip-confirmation option withheld until after that review. A transfer also requires the user to have asked for it explicitly.
 - **`EVIDENCE-GATED`** — Nothing is guessed — not the handle, financial account, amount, currency or memo. Missing setup stops the transfer and is explained rather than retried, and fee and delivery timing are reported before confirmation rather than assumed free or instant.
 
 ## Inputs
@@ -43,8 +43,8 @@ Stripe's own skill for payment flows. The merchant-side counterpart to reconcili
 ## What it will not do
 
 - Send money unless the user explicitly asked for the transfer.
-- Pass `-y` or `--yes` before the reviewed transfer is confirmed.
-- Print a full API key back to the user.
+- Skip the confirmation step before the reviewed transfer is confirmed.
+- Show the full Stripe key to the user.
 - Retry a transfer whose recipient setup is incomplete.
 
 ## Mosofin connection status

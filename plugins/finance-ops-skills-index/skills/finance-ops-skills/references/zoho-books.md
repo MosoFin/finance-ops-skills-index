@@ -8,7 +8,7 @@
 - Published there: 17 · indexed here: 1 · checked 2026-10-27
 - Repository licence: proprietary
 - Note: Zoho publishes its own Zoho Books plugin, built for Google Antigravity rather than Claude; it is indexed because it shows what the hosted server can do. In Claude, connect Zoho's hosted Books server directly. The plugin confirms every create, update, email and match with you first.
-- Vendor-hosted MCP server: https://books.zohomcp.com/mcp/message (run by Zoho, not on GitHub, so not tracked for changes). Zoho's global Books server, named in Zoho's own plugin. Can create invoices, bills and journals and record payments.
+- Vendor-hosted MCP server: yes, run by Zoho. Connect it from the vendor's own instructions. It is not on GitHub, so it is not tracked for changes. Zoho's global Books server, named in Zoho's own plugin. Can create invoices, bills and journals and record payments.
 
 ## Indexed skills
 

@@ -20,9 +20,9 @@ Seven are revenue operations. The rest are CRM workflow and support.
 - **[HubSpot Sales plugin](../../skills/hubspot-sales-plugin/README.md)** — Plugin · Changes records without asking first · needs HubSpot account sign-in · [source](https://github.com/HubSpot/hubspot-mcp-plugins/tree/main/HubSpot-Sales)
   HubSpot's official Claude plugin on its hosted MCP server (mcp.hubspot.com): contact lookup, call prep, daily brief, follow-up drafting, call logging, contact import and pipeline overview.
 - **[bulk-operations](../../skills/hs-bulk-operations/README.md)** — Skill · Changes records only after you approve · needs object types in this portal · [source](https://github.com/HubSpot/agent-cli-skills/tree/main/bulk-operations)
-  Foundation patterns for the `hubspot` CLI — JSONL piping, batch read, pagination, dry-run/digest/confirm for destructive ops, and `hubspot history` for recovery.
+  Foundation patterns for the HubSpot CLI — JSONL piping, batch read, pagination, dry-run/digest/confirm for destructive ops, and the CLI's history command for recovery.
 - **[crm-data-quality](../../skills/hs-crm-data-quality/README.md)** — Skill · Changes records only after you approve · needs live property schema · [source](https://github.com/HubSpot/agent-cli-skills/tree/main/crm-data-quality)
-  Find incomplete records, normalize field values in bulk, dedupe with `hubspot objects merge`, and audit custom properties.
+  Find incomplete records, normalize field values in bulk, dedupe with the CLI's merge command, and audit custom properties.
 - **[crm-lookup](../../skills/hs-crm-lookup/README.md)** — Skill · Only reads; changes nothing · needs identifier · [source](https://github.com/HubSpot/agent-cli-skills/tree/main/crm-lookup)
   Find a specific CRM record by ID, email, domain, or name fragment, and traverse associations for the full account picture.
 - **[customer-retention](../../skills/hs-customer-retention/README.md)** — Skill · Changes records only after you approve · needs churn-signal properties · [source](https://github.com/HubSpot/agent-cli-skills/tree/main/customer-retention)

@@ -6,7 +6,7 @@
 - Vertical: spend
 - **No vendor-published skills found** as of 2026-10-27.
 - Note: Nothing on GitHub from Brex. Brex runs its own hosted MCP server, in beta.
-- Vendor-hosted MCP server: https://api.brex.com/mcp (run by Brex, not on GitHub, so not tracked for changes). Beta. What it can change is not documented publicly.
+- Vendor-hosted MCP server: yes, run by Brex. Connect it from the vendor's own instructions. It is not on GitHub, so it is not tracked for changes. Beta. What it can change is not documented publicly.
 
 ## Indexed skills
 
