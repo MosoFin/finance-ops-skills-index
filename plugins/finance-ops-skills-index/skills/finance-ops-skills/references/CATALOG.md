@@ -40,7 +40,7 @@ _Once per client, before any close_
 _Tracks the period, runs nothing itself_
 
 - `airwallex-agentos` — runs on: airwallex · by Airwallex — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream GitHub repository airwallex/airwallex-marketplace, folder plugins/airwallex-agentos
-  Airwallex's own Claude plugin (beta): creates invoices and subscriptions from contracts, sets up supplier beneficiaries from invoices, issues corporate cards, and reports multi-currency cash and FX exposure. It cannot send transfers or convert currency; those stay in the Airwallex dashboard.
+  Airwallex's own plugin for Claude (beta): creates invoices and subscriptions from contracts, sets up supplier beneficiaries from invoices, issues corporate cards, and reports multi-currency cash and FX exposure. It cannot send transfers or convert currency; those stay in the Airwallex dashboard.
 - `close` — runs on: any · by Mosofin — independent, not the platform's vendor · READ-ONLY · grade current · Mosofin workspace only — not public
   A stateful month-end checklist for one period. Generates tasks from the client's close calendar, tracks status across sessions, and names the skill that fits the next open task. Tracks and suggests — it runs nothing and posts nothing.
 - `fs-month-end-closer` — runs on: any · by Anthropic · PROPOSES-WRITES · grade current · public — upstream GitHub repository anthropics/financial-services, folder plugins/agent-plugins/month-end-closer
@@ -104,7 +104,7 @@ _Tie the books to the outside world_
 - `hs-quote-to-cash` — runs on: hubspot · by HubSpot — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream GitHub repository HubSpot/agent-cli-skills, folder quote-to-cash
   Build the product catalog, assemble quotes (line items + associations to deals), and track invoices and subscriptions through to revenue.
 - `hubspot-sales-plugin` — runs on: hubspot · by HubSpot — the platform vendor's own · WRITES-DIRECT · grade current · public — upstream GitHub repository HubSpot/hubspot-mcp-plugins, folder HubSpot-Sales
-  HubSpot's official Claude plugin on its hosted MCP server: contact lookup, call prep, daily brief, follow-up drafting, call logging, contact import and pipeline overview.
+  HubSpot's official plugin for Claude on its hosted MCP server: contact lookup, call prep, daily brief, follow-up drafting, call logging, contact import and pipeline overview.
 - `mercury-cash-reconciliation` — runs on: mercury · by Mercury — the platform vendor's own · PROPOSES-WRITES · grade current · public — upstream GitHub repository MercuryTechnologies/mercury-skills, folder skills/mercury-cash-reconciliation
   Mercury's own skill for the bank side of a cash GL reconciliation: pulls an account's period activity from Mercury and lays it out for a reconciliation workbook. The repository has no licence file.
 - `paypal-agent-toolkit` — runs on: paypal · by PayPal — the platform vendor's own · MOVES-MONEY · grade current · public — upstream GitHub repository paypal/agent-toolkit
