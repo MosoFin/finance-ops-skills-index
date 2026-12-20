@@ -134,5 +134,5 @@
   - WRITES-DIRECT: The main skill makes quick field updates and reports the change afterwards. Contact import and call logging show a confirmation before writing.
 - Licence: unclear
 - Upstream: GitHub repository HubSpot/hubspot-mcp-plugins, folder HubSpot-Sales
-- Summary: HubSpot's official Claude plugin on its hosted MCP server: contact lookup, call prep, daily brief, follow-up drafting, call logging, contact import and pipeline overview.
+- Summary: HubSpot's official plugin for Claude on its hosted MCP server: contact lookup, call prep, daily brief, follow-up drafting, call logging, contact import and pipeline overview.
 - Never: Guess a deal stage when more than one could fit; it asks instead.

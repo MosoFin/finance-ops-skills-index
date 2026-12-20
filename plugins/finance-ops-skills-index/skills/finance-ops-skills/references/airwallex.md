@@ -7,7 +7,7 @@
 - Vendor skills repository: GitHub repository airwallex/airwallex-marketplace
 - Published there: 5 · indexed here: 1 · checked 2026-10-27
 - Repository licence: apache-2.0
-- Note: Airwallex's own Claude plugin, AgentOS (beta), is indexed. It creates invoices, beneficiaries and cards after confirming each write, and reports cash and FX exposure. It refuses transfers and currency conversions; those stay in the Airwallex dashboard.
+- Note: Airwallex's own plugin for Claude, AgentOS (beta), is indexed. It creates invoices, beneficiaries and cards after confirming each write, and reports cash and FX exposure. It refuses transfers and currency conversions; those stay in the Airwallex dashboard.
 - Vendor-hosted MCP server: yes, run by Airwallex. Connect it from the vendor's own instructions. It is not on GitHub, so it is not tracked for changes. Airwallex's hosted MCP server; the AgentOS plugin runs on it.
 
 ## Indexed skills
@@ -24,5 +24,5 @@
   - HUMAN-APPROVAL: Defaults to sandbox; "Show the full payload to the user and get confirmation before every write", and confirms the environment before any production write.
 - Licence: apache-2.0
 - Upstream: GitHub repository airwallex/airwallex-marketplace, folder plugins/airwallex-agentos
-- Summary: Airwallex's own Claude plugin (beta): creates invoices and subscriptions from contracts, sets up supplier beneficiaries from invoices, issues corporate cards, and reports multi-currency cash and FX exposure. It cannot send transfers or convert currency; those stay in the Airwallex dashboard.
+- Summary: Airwallex's own plugin for Claude (beta): creates invoices and subscriptions from contracts, sets up supplier beneficiaries from invoices, issues corporate cards, and reports multi-currency cash and FX exposure. It cannot send transfers or convert currency; those stay in the Airwallex dashboard.
 - Never: Send a transfer, payout or FX conversion.

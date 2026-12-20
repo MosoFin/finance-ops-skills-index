@@ -7,7 +7,7 @@
 - Vendor skills repository: GitHub repository Expensify/expensify-plugin
 - Published there: 2 · indexed here: 2 · checked 2026-10-27
 - Repository licence: mit
-- Note: Expensify's own Claude plugin (Expensify/expensify-plugin) has two read-only skills, both indexed: a spend brief and a flux analysis. They run on Expensify's hosted server, which is also read-only.
+- Note: Expensify's own plugin for Claude (Expensify/expensify-plugin) has two read-only skills, both indexed: a spend brief and a flux analysis. They run on Expensify's hosted server, which is also read-only.
 - Vendor-hosted MCP server: yes, run by Expensify. Connect it from the vendor's own instructions. It is not on GitHub, so it is not tracked for changes. Read-only.
 
 ## Indexed skills

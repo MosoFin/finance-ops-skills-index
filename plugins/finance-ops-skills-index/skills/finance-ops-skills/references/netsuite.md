@@ -7,8 +7,8 @@
 - Vendor skills repository: GitHub repository oracle/netsuite-suitecloud-sdk
 - Published there: 10 · indexed here: 2 · checked 2026-10-27
 - Repository licence: upl-1.0
-- Note: Oracle publishes NetSuite agent skills and Claude plugins in oracle/netsuite-suitecloud-sdk (364 stars). Two finance skills are indexed: the Finance Analyst skill and the SuiteSkills finance runbooks. Both are read-only by default and need your explicit authorisation for any change; none moves money. The other eight skills are for SuiteCloud developers.
-- Vendor-hosted MCP server: yes, run by Oracle NetSuite. Connect it from the vendor's own instructions. It is not on GitHub, so it is not tracked for changes. The NetSuite AI Connector; replace <ACCOUNT_ID> with your account id. Address taken from Oracle's documentation, unconfirmed.
+- Note: Oracle publishes NetSuite agent skills and plugins for Claude in oracle/netsuite-suitecloud-sdk (364 stars). Two finance skills are indexed: the Finance Analyst skill and the SuiteSkills finance runbooks. Both are read-only by default and need your explicit authorisation for any change; none moves money. The other eight skills are for SuiteCloud developers.
+- Vendor-hosted MCP server: yes, run by Oracle NetSuite. Connect it from the vendor's own instructions. It is not on GitHub, so it is not tracked for changes. The NetSuite AI Connector. Details from Oracle's documentation, unconfirmed.
 
 ## Indexed skills
 
