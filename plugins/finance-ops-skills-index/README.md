@@ -6,13 +6,13 @@ Find the agent skills that software vendors publish for their own finance and bu
 
 ## What it does
 
-The plugin adds one skill, `finance-ops-skills`. Tell Claude a finance or operations goal — close the month, reconcile the bank, collect overdue invoices, forecast cash — and it first confirms which platforms you use, then answers with a plan: one skill per step that runs on those platforms, and the steps nothing in the index covers yet. It also answers whether skills exist for a platform and whether one is safe to use. Everything comes from a catalog bundled in the plugin: for each skill, the upstream location, who published it (the vendor itself, or a third party), its licence, and what it can do — can it write to your books, can it move money, does it send your prompts to the vendor. Vendors with nothing published are listed as such rather than left out.
+The plugin contains one skill, `finance-ops-skills`. Tell Claude a finance or operations goal — close the month, reconcile the bank, collect overdue invoices, forecast cash — and it first confirms which platforms you use, then answers with a plan: one skill per step that runs on those platforms, and the steps nothing in the index covers yet. It also answers whether skills exist for a platform and whether one is safe to use. Everything comes from a catalog bundled in the plugin: for each skill, the upstream location, who published it (the vendor itself, or a third party), its licence, and what it can do — can it write to your books, can it move money, does it send your prompts to the vendor. Vendors with nothing published are listed as such rather than left out.
 
 Catalog as of **2026-10-27** · 101 skills · 50 vendors.
 
 ## How to use it
 
-Add it, then ask in plain language:
+Ask in plain language:
 
 - "Help me close September."
 - "We're on Xero and Stripe — what should I use for month-end?"
@@ -22,9 +22,7 @@ Add it, then ask in plain language:
 - "Is there a Stripe skill that moves money, and does it ask first?"
 - "What should I use to reconcile Shopify payouts?"
 
-In the Claude apps and in Cowork, add it from **Customize > Plugins**. In Claude Code, add it from the plugin manager; the marketplace is the GitHub repository MosoFin/finance-ops-skills-index. In other agents, follow that agent's own instructions for adding a skill.
-
-The plugin never adds a vendor skill for you. It names where each skill is published, and you add it from the vendor.
+The plugin never sets up a vendor skill for you. It names where each skill is published, and getting it is between you and the vendor.
 
 ## Disclosure
 
