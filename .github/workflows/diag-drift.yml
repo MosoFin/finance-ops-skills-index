@@ -1,0 +1,39 @@
+name: diag-drift (temporary, report-only)
+on:
+  push:
+    branches: [diag/drift-403]
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q -r requirements.txt
+      - name: Unchanged script, report-only
+        env: {GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"}
+        run: |
+          set +e
+          python scripts/check_drift.py
+          echo "exit code: $?"
+  sweep:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q -r requirements.txt
+      - name: Which repositories refuse the token, and why
+        env: {GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"}
+        run: python .github/diag/probe.py
+  quota:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix: {n: [1, 2, 3, 4, 5, 6, 7, 8]}
+    steps:
+      - name: Anonymous API quota left on this runner's address
+        run: curl -s https://api.github.com/rate_limit | python3 -c "import json,sys; c=json.load(sys.stdin)['resources']['core']; print('anonymous quota left', c['remaining'], 'of', c['limit'])"
